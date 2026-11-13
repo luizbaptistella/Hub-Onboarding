@@ -34,6 +34,12 @@
    "rows": 2
   },
   {
+   "id": "beneficio",
+   "title": "Validação de benefícios",
+   "sub": "Etapa 4 de 4 · meia-entrada · Figma 2643:31574",
+   "rows": 9
+  },
+  {
    "id": "area",
    "title": "Área logada",
    "sub": "Meu cadastro, notificações, ajuda e segurança",
@@ -56,6 +62,1082 @@
   "lacuna": "Lacuna (a desenhar)"
  },
  "nodes": [
+  {
+   "code": "BEN-01",
+   "name": "Tipo de ingresso",
+   "lane": "beneficio",
+   "col": 2,
+   "row": 0,
+   "figma": "2643:31749",
+   "type": "screen",
+   "status": "desenhada",
+   "folder": "BEN-01-tipo-de-ingresso",
+   "components": "handoff/BEN-01-tipo-de-ingresso/components.json",
+   "spec": "handoff/BEN-01-tipo-de-ingresso/spec.md",
+   "variants": [
+    {
+     "id": "ben-01--padrao",
+     "label": "Inteira ou meia-entrada",
+     "file": "handoff/BEN-01-tipo-de-ingresso/telas/padrao/screen.html",
+     "figma": "2643:31749"
+    }
+   ],
+   "inputs": 2,
+   "outputs": 1
+  },
+  {
+   "code": "BEN-02",
+   "name": "Categorias de meia-entrada",
+   "lane": "beneficio",
+   "col": 3,
+   "row": 0,
+   "figma": "2643:31726",
+   "type": "screen",
+   "status": "desenhada",
+   "folder": "BEN-02-categorias",
+   "components": "handoff/BEN-02-categorias/components.json",
+   "spec": "handoff/BEN-02-categorias/spec.md",
+   "variants": [
+    {
+     "id": "ben-02--padrao",
+     "label": "Ordem do fluxo",
+     "file": "handoff/BEN-02-categorias/telas/padrao/screen.html",
+     "figma": "2643:31726"
+    },
+    {
+     "id": "ben-02--alternativa",
+     "label": "Ordem alternativa",
+     "file": "handoff/BEN-02-categorias/telas/alternativa/screen.html",
+     "figma": "2643:35845"
+    }
+   ],
+   "inputs": 4,
+   "outputs": 6
+  },
+  {
+   "code": "BEN-03",
+   "name": "Estudante · formato da carteirinha",
+   "lane": "beneficio",
+   "col": 4,
+   "row": 1,
+   "figma": "2643:32379",
+   "type": "screen",
+   "status": "desenhada",
+   "folder": "BEN-03-estudante-formato",
+   "components": "handoff/BEN-03-estudante-formato/components.json",
+   "spec": "handoff/BEN-03-estudante-formato/spec.md",
+   "variants": [
+    {
+     "id": "ben-03--padrao",
+     "label": "Física ou digital",
+     "file": "handoff/BEN-03-estudante-formato/telas/padrao/screen.html",
+     "figma": "2643:32379"
+    }
+   ],
+   "inputs": 1,
+   "outputs": 2
+  },
+  {
+   "code": "BEN-04",
+   "name": "Estudante · passo a passo (carteirinha digital)",
+   "lane": "beneficio",
+   "col": 5,
+   "row": 1,
+   "figma": "2643:32421",
+   "type": "screen",
+   "status": "desenhada",
+   "folder": "BEN-04-estudante-passo-a-passo",
+   "components": "handoff/BEN-04-estudante-passo-a-passo/components.json",
+   "spec": "handoff/BEN-04-estudante-passo-a-passo/spec.md",
+   "variants": [
+    {
+     "id": "ben-04--digital",
+     "label": "Carteirinha digital",
+     "file": "handoff/BEN-04-estudante-passo-a-passo/telas/digital/screen.html",
+     "figma": "2643:32421"
+    }
+   ],
+   "inputs": 1,
+   "outputs": 1
+  },
+  {
+   "code": "BEN-05",
+   "name": "ID Jovem · método de validação",
+   "lane": "beneficio",
+   "col": 4,
+   "row": 2,
+   "figma": "2643:32025",
+   "type": "screen",
+   "status": "desenhada",
+   "folder": "BEN-05-idjovem-metodo",
+   "components": "handoff/BEN-05-idjovem-metodo/components.json",
+   "spec": "handoff/BEN-05-idjovem-metodo/spec.md",
+   "variants": [
+    {
+     "id": "ben-05--padrao",
+     "label": "QR Code ou código",
+     "file": "handoff/BEN-05-idjovem-metodo/telas/padrao/screen.html",
+     "figma": "2643:32025"
+    }
+   ],
+   "inputs": 1,
+   "outputs": 2
+  },
+  {
+   "code": "BEN-06",
+   "name": "ID Jovem · acesse o site",
+   "lane": "beneficio",
+   "col": 5,
+   "row": 2,
+   "figma": "2643:31807",
+   "type": "screen",
+   "status": "desenhada",
+   "folder": "BEN-06-idjovem-acesse-o-site",
+   "components": "handoff/BEN-06-idjovem-acesse-o-site/components.json",
+   "spec": "handoff/BEN-06-idjovem-acesse-o-site/spec.md",
+   "variants": [
+    {
+     "id": "ben-06--padrao",
+     "label": "Acesse o site do ID Jovem",
+     "file": "handoff/BEN-06-idjovem-acesse-o-site/telas/padrao/screen.html",
+     "figma": "2643:31807"
+    }
+   ],
+   "inputs": 1,
+   "outputs": 1
+  },
+  {
+   "code": "BEN-07",
+   "name": "ID Jovem · código de validação",
+   "lane": "beneficio",
+   "col": 6,
+   "row": 2,
+   "figma": "2643:31639",
+   "type": "screen",
+   "status": "desenhada",
+   "folder": "BEN-07-idjovem-codigo",
+   "components": "handoff/BEN-07-idjovem-codigo/components.json",
+   "spec": "handoff/BEN-07-idjovem-codigo/spec.md",
+   "variants": [
+    {
+     "id": "ben-07--vazio",
+     "label": "Vazio",
+     "file": "handoff/BEN-07-idjovem-codigo/telas/vazio/screen.html",
+     "figma": "2643:31639"
+    },
+    {
+     "id": "ben-07--preenchido",
+     "label": "Preenchido",
+     "file": "handoff/BEN-07-idjovem-codigo/telas/preenchido/screen.html",
+     "figma": "2643:31655"
+    },
+    {
+     "id": "ben-07--colar",
+     "label": "Cole o código",
+     "file": "handoff/BEN-07-idjovem-codigo/telas/colar/screen.html",
+     "figma": "2643:31860"
+    }
+   ],
+   "inputs": 1,
+   "outputs": 1
+  },
+  {
+   "code": "BEN-08",
+   "name": "PcD · dados do laudo médico",
+   "lane": "beneficio",
+   "col": 4,
+   "row": 3,
+   "figma": "2643:31941",
+   "type": "screen",
+   "status": "desenhada",
+   "folder": "BEN-08-pcd-laudo",
+   "components": "handoff/BEN-08-pcd-laudo/components.json",
+   "spec": "handoff/BEN-08-pcd-laudo/spec.md",
+   "variants": [
+    {
+     "id": "ben-08--vazio",
+     "label": "Vazio",
+     "file": "handoff/BEN-08-pcd-laudo/telas/vazio/screen.html",
+     "figma": "2643:31941"
+    },
+    {
+     "id": "ben-08--preenchido",
+     "label": "Preenchido",
+     "file": "handoff/BEN-08-pcd-laudo/telas/preenchido/screen.html",
+     "figma": "2643:31982"
+    }
+   ],
+   "inputs": 1,
+   "outputs": 1
+  },
+  {
+   "code": "BEN-09",
+   "name": "Professor · escolha do documento",
+   "lane": "beneficio",
+   "col": 4,
+   "row": 4,
+   "figma": "2643:34418",
+   "type": "screen",
+   "status": "desenhada",
+   "folder": "BEN-09-professor-documento",
+   "components": "handoff/BEN-09-professor-documento/components.json",
+   "spec": "handoff/BEN-09-professor-documento/spec.md",
+   "variants": [
+    {
+     "id": "ben-09--fechado",
+     "label": "Nenhum escolhido",
+     "file": "handoff/BEN-09-professor-documento/telas/fechado/screen.html",
+     "figma": "2643:34418"
+    },
+    {
+     "id": "ben-09--cndb",
+     "label": "CNDB aberta",
+     "file": "handoff/BEN-09-professor-documento/telas/cndb/screen.html",
+     "figma": "2643:34144"
+    },
+    {
+     "id": "ben-09--funcional",
+     "label": "Carteira funcional aberta",
+     "file": "handoff/BEN-09-professor-documento/telas/funcional/screen.html",
+     "figma": "2643:34381"
+    },
+    {
+     "id": "ben-09--holerite",
+     "label": "Holerite aberto",
+     "file": "handoff/BEN-09-professor-documento/telas/holerite/screen.html",
+     "figma": "2643:34401"
+    }
+   ],
+   "inputs": 1,
+   "outputs": 1
+  },
+  {
+   "code": "BEN-10",
+   "name": "Servidor da rede pública · escolha do documento",
+   "lane": "beneficio",
+   "col": 4,
+   "row": 5,
+   "figma": "2643:33331",
+   "type": "screen",
+   "status": "desenhada",
+   "folder": "BEN-10-servidor-documento",
+   "components": "handoff/BEN-10-servidor-documento/components.json",
+   "spec": "handoff/BEN-10-servidor-documento/spec.md",
+   "variants": [
+    {
+     "id": "ben-10--fechado",
+     "label": "Nenhum escolhido",
+     "file": "handoff/BEN-10-servidor-documento/telas/fechado/screen.html",
+     "figma": "2643:33331"
+    },
+    {
+     "id": "ben-10--funcional",
+     "label": "Carteira funcional aberta",
+     "file": "handoff/BEN-10-servidor-documento/telas/funcional/screen.html",
+     "figma": "2643:33364"
+    },
+    {
+     "id": "ben-10--holerite",
+     "label": "Holerite aberto",
+     "file": "handoff/BEN-10-servidor-documento/telas/holerite/screen.html",
+     "figma": "2643:33380"
+    }
+   ],
+   "inputs": 1,
+   "outputs": 1
+  },
+  {
+   "code": "BEN-11",
+   "name": "Dados funcionais",
+   "lane": "beneficio",
+   "col": 5,
+   "row": 4,
+   "figma": "2643:34044",
+   "type": "screen",
+   "status": "desenhada",
+   "folder": "BEN-11-servidor-dados",
+   "components": "handoff/BEN-11-servidor-dados/components.json",
+   "spec": "handoff/BEN-11-servidor-dados/spec.md",
+   "variants": [
+    {
+     "id": "ben-11--quatro-campos",
+     "label": "4 campos",
+     "file": "handoff/BEN-11-servidor-dados/telas/quatro-campos/screen.html",
+     "figma": "2643:34161"
+    },
+    {
+     "id": "ben-11--cinco-campos",
+     "label": "5 campos, com Cargo",
+     "file": "handoff/BEN-11-servidor-dados/telas/cinco-campos/screen.html",
+     "figma": "2643:34227"
+    }
+   ],
+   "inputs": 2,
+   "outputs": 2
+  },
+  {
+   "code": "BEN-13",
+   "name": "Aposentado pelo INSS · número do benefício",
+   "lane": "beneficio",
+   "col": 4,
+   "row": 6,
+   "figma": "2643:34439",
+   "type": "screen",
+   "status": "desenhada",
+   "folder": "BEN-13-aposentado-inss",
+   "components": "handoff/BEN-13-aposentado-inss/components.json",
+   "spec": "handoff/BEN-13-aposentado-inss/spec.md",
+   "variants": [
+    {
+     "id": "ben-13--padrao",
+     "label": "Número do benefício (NB)",
+     "file": "handoff/BEN-13-aposentado-inss/telas/padrao/screen.html",
+     "figma": "2643:34439"
+    }
+   ],
+   "inputs": 1,
+   "outputs": 1
+  },
+  {
+   "code": "BEN-15",
+   "name": "Tutorial da captura do comprovante",
+   "lane": "beneficio",
+   "col": 7,
+   "row": 1,
+   "figma": "2643:32119",
+   "type": "screen",
+   "status": "desenhada",
+   "folder": "BEN-15-tutorial-captura",
+   "components": "handoff/BEN-15-tutorial-captura/components.json",
+   "spec": "handoff/BEN-15-tutorial-captura/spec.md",
+   "variants": [
+    {
+     "id": "ben-15--qr-estudante",
+     "label": "QR Code da carteirinha",
+     "file": "handoff/BEN-15-tutorial-captura/telas/qr-estudante/screen.html",
+     "figma": "2643:32119"
+    },
+    {
+     "id": "ben-15--qr-idjovem",
+     "label": "QR Code do ID Jovem",
+     "file": "handoff/BEN-15-tutorial-captura/telas/qr-idjovem/screen.html",
+     "figma": "2643:31618"
+    },
+    {
+     "id": "ben-15--carteirinha",
+     "label": "Foto da carteirinha",
+     "file": "handoff/BEN-15-tutorial-captura/telas/carteirinha/screen.html",
+     "figma": "2643:32139"
+    },
+    {
+     "id": "ben-15--laudo",
+     "label": "Laudo médico",
+     "file": "handoff/BEN-15-tutorial-captura/telas/laudo/screen.html",
+     "figma": "2643:31833"
+    },
+    {
+     "id": "ben-15--carteira-funcional",
+     "label": "Carteira funcional",
+     "file": "handoff/BEN-15-tutorial-captura/telas/carteira-funcional/screen.html",
+     "figma": "2643:32960"
+    },
+    {
+     "id": "ben-15--holerite",
+     "label": "Holerite",
+     "file": "handoff/BEN-15-tutorial-captura/telas/holerite/screen.html",
+     "figma": "2643:33467"
+    },
+    {
+     "id": "ben-15--cndb",
+     "label": "CNDB (proposta, sem Figma)",
+     "file": "handoff/BEN-15-tutorial-captura/telas/cndb/screen.html"
+    }
+   ],
+   "inputs": 5,
+   "outputs": 2
+  },
+  {
+   "code": "BEN-16",
+   "name": "Câmera do documento",
+   "lane": "beneficio",
+   "col": 8,
+   "row": 1,
+   "figma": "2643:31577",
+   "type": "screen",
+   "status": "desenhada",
+   "folder": "BEN-16-camera-documento",
+   "components": "handoff/BEN-16-camera-documento/components.json",
+   "spec": "handoff/BEN-16-camera-documento/spec.md",
+   "variants": [
+    {
+     "id": "ben-16--enquadrando",
+     "label": "Enquadrando",
+     "file": "handoff/BEN-16-camera-documento/telas/enquadrando/screen.html",
+     "figma": "2643:31577"
+    },
+    {
+     "id": "ben-16--enquadrado",
+     "label": "Enquadrado",
+     "file": "handoff/BEN-16-camera-documento/telas/enquadrado/screen.html",
+     "figma": "2643:31578"
+    },
+    {
+     "id": "ben-16--sem-acesso",
+     "label": "Sem acesso à câmera (sem Figma)",
+     "file": "handoff/BEN-16-camera-documento/telas/sem-acesso/screen.html"
+    }
+   ],
+   "inputs": 2,
+   "outputs": 1
+  },
+  {
+   "code": "BEN-17",
+   "name": "Câmera do QR Code",
+   "lane": "beneficio",
+   "col": 8,
+   "row": 0,
+   "figma": "2643:32162",
+   "type": "screen",
+   "status": "desenhada",
+   "folder": "BEN-17-camera-qr-code",
+   "components": "handoff/BEN-17-camera-qr-code/components.json",
+   "spec": "handoff/BEN-17-camera-qr-code/spec.md",
+   "variants": [
+    {
+     "id": "ben-17--lendo",
+     "label": "Lendo o QR Code",
+     "file": "handoff/BEN-17-camera-qr-code/telas/lendo/screen.html",
+     "figma": "2643:32162"
+    },
+    {
+     "id": "ben-17--sem-qr",
+     "label": "QR Code não lido (nova tentativa)",
+     "file": "handoff/BEN-17-camera-qr-code/telas/sem-qr/screen.html",
+     "figma": "2643:32188"
+    },
+    {
+     "id": "ben-17--lido",
+     "label": "QR Code lido",
+     "file": "handoff/BEN-17-camera-qr-code/telas/lido/screen.html",
+     "figma": "2643:32188"
+    },
+    {
+     "id": "ben-17--sem-rede",
+     "label": "Sem rede no scanner",
+     "file": "handoff/BEN-17-camera-qr-code/telas/sem-rede/screen.html",
+     "figma": "2643:32071"
+    }
+   ],
+   "inputs": 3,
+   "outputs": 1
+  },
+  {
+   "code": "BEN-18",
+   "name": "Conferir a foto",
+   "lane": "beneficio",
+   "col": 9,
+   "row": 1,
+   "figma": "2643:31579",
+   "type": "screen",
+   "status": "desenhada",
+   "folder": "BEN-18-conferir-foto",
+   "components": "handoff/BEN-18-conferir-foto/components.json",
+   "spec": "handoff/BEN-18-conferir-foto/spec.md",
+   "variants": [
+    {
+     "id": "ben-18--documento",
+     "label": "Foto do documento",
+     "file": "handoff/BEN-18-conferir-foto/telas/documento/screen.html",
+     "figma": "2643:31579"
+    },
+    {
+     "id": "ben-18--carteirinha",
+     "label": "Foto da carteirinha",
+     "file": "handoff/BEN-18-conferir-foto/telas/carteirinha/screen.html",
+     "figma": "2643:32103"
+    }
+   ],
+   "inputs": 1,
+   "outputs": 2
+  },
+  {
+   "code": "BEN-19",
+   "name": "Tutorial do upload",
+   "lane": "beneficio",
+   "col": 7,
+   "row": 4,
+   "figma": "2643:32404",
+   "type": "screen",
+   "status": "desenhada",
+   "folder": "BEN-19-upload-tutorial",
+   "components": "handoff/BEN-19-upload-tutorial/components.json",
+   "spec": "handoff/BEN-19-upload-tutorial/spec.md",
+   "variants": [
+    {
+     "id": "ben-19--carteirinha-digital",
+     "label": "Carteirinha digital (PDF)",
+     "file": "handoff/BEN-19-upload-tutorial/telas/carteirinha-digital/screen.html",
+     "figma": "2643:32404"
+    },
+    {
+     "id": "ben-19--identidade",
+     "label": "Documento oficial (PDF)",
+     "file": "handoff/BEN-19-upload-tutorial/telas/identidade/screen.html",
+     "figma": "2643:35037"
+    }
+   ],
+   "inputs": 3,
+   "outputs": 1
+  },
+  {
+   "code": "BEN-20",
+   "name": "Upload do documento",
+   "lane": "beneficio",
+   "col": 8,
+   "row": 4,
+   "figma": "2643:34653",
+   "type": "screen",
+   "status": "desenhada",
+   "folder": "BEN-20-upload-documento",
+   "components": "handoff/BEN-20-upload-documento/components.json",
+   "spec": "handoff/BEN-20-upload-documento/spec.md",
+   "variants": [
+    {
+     "id": "ben-20--vazio",
+     "label": "Área vazia",
+     "file": "handoff/BEN-20-upload-documento/telas/vazio/screen.html",
+     "figma": "2643:34653"
+    },
+    {
+     "id": "ben-20--erro-arquivo",
+     "label": "Arquivo recusado (não é PDF oficial)",
+     "file": "handoff/BEN-20-upload-documento/telas/erro-arquivo/screen.html"
+    },
+    {
+     "id": "ben-20--carteirinha",
+     "label": "Carteirinha digital",
+     "file": "handoff/BEN-20-upload-documento/telas/carteirinha/screen.html",
+     "figma": "2643:32268"
+    },
+    {
+     "id": "ben-20--arquivo",
+     "label": "Arquivo escolhido (sem Figma)",
+     "file": "handoff/BEN-20-upload-documento/telas/arquivo/screen.html"
+    }
+   ],
+   "inputs": 3,
+   "outputs": 2
+  },
+  {
+   "code": "BEN-21",
+   "name": "Conferir o arquivo enviado",
+   "lane": "beneficio",
+   "col": 9,
+   "row": 4,
+   "figma": "2643:34535",
+   "type": "screen",
+   "status": "desenhada",
+   "folder": "BEN-21-conferir-arquivo",
+   "components": "handoff/BEN-21-conferir-arquivo/components.json",
+   "spec": "handoff/BEN-21-conferir-arquivo/spec.md",
+   "variants": [
+    {
+     "id": "ben-21--padrao",
+     "label": "Prévia do arquivo",
+     "file": "handoff/BEN-21-conferir-arquivo/telas/padrao/screen.html",
+     "figma": "2643:34535"
+    }
+   ],
+   "inputs": 2,
+   "outputs": 2
+  },
+  {
+   "code": "BEN-22",
+   "name": "Status · dados recebidos",
+   "lane": "beneficio",
+   "col": 11,
+   "row": 2,
+   "figma": "2643:32569",
+   "type": "screen",
+   "status": "desenhada",
+   "folder": "BEN-22-dados-recebidos",
+   "components": "handoff/BEN-22-dados-recebidos/components.json",
+   "spec": "handoff/BEN-22-dados-recebidos/spec.md",
+   "variants": [
+    {
+     "id": "ben-22--padrao",
+     "label": "Dados recebidos",
+     "file": "handoff/BEN-22-dados-recebidos/telas/padrao/screen.html",
+     "figma": "2643:32569"
+    }
+   ],
+   "inputs": 1,
+   "outputs": 1
+  },
+  {
+   "code": "BEN-23",
+   "name": "Validação em análise",
+   "lane": "beneficio",
+   "col": 16,
+   "row": 2,
+   "figma": "2643:32526",
+   "type": "screen",
+   "status": "desenhada",
+   "folder": "BEN-23-validacao-em-analise",
+   "components": "handoff/BEN-23-validacao-em-analise/components.json",
+   "spec": "handoff/BEN-23-validacao-em-analise/spec.md",
+   "variants": [
+    {
+     "id": "ben-23--processando",
+     "label": "Processando, aguarde nesta página",
+     "file": "handoff/BEN-23-validacao-em-analise/telas/processando/screen.html",
+     "figma": "2643:32550"
+    },
+    {
+     "id": "ben-23--pos-captura",
+     "label": "Em análise após a captura",
+     "file": "handoff/BEN-23-validacao-em-analise/telas/pos-captura/screen.html",
+     "figma": "2643:32526"
+    },
+    {
+     "id": "ben-23--ja-em-andamento",
+     "label": "Já existe validação em andamento",
+     "file": "handoff/BEN-23-validacao-em-analise/telas/ja-em-andamento/screen.html",
+     "figma": "2643:32538"
+    },
+    {
+     "id": "ben-23--consulta",
+     "label": "Resposta da consulta: em análise",
+     "file": "handoff/BEN-23-validacao-em-analise/telas/consulta/screen.html",
+     "figma": "2643:31677"
+    }
+   ],
+   "inputs": 4,
+   "outputs": 1
+  },
+  {
+   "code": "BEN-24",
+   "name": "Benefício reprovado",
+   "lane": "beneficio",
+   "col": 14,
+   "row": 3,
+   "figma": "2643:32470",
+   "type": "screen",
+   "status": "desenhada",
+   "folder": "BEN-24-reprovado",
+   "components": "handoff/BEN-24-reprovado/components.json",
+   "spec": "handoff/BEN-24-reprovado/spec.md",
+   "variants": [
+    {
+     "id": "ben-24--um-motivo",
+     "label": "Um motivo",
+     "file": "handoff/BEN-24-reprovado/telas/um-motivo/screen.html",
+     "figma": "2643:32470"
+    },
+    {
+     "id": "ben-24--varios-motivos",
+     "label": "Vários motivos",
+     "file": "handoff/BEN-24-reprovado/telas/varios-motivos/screen.html",
+     "figma": "2643:32502"
+    },
+    {
+     "id": "ben-24--documento-estudantil",
+     "label": "Falha no documento estudantil",
+     "file": "handoff/BEN-24-reprovado/telas/documento-estudantil/screen.html",
+     "figma": "2643:31630"
+    },
+    {
+     "id": "ben-24--consulta",
+     "label": "Resposta da consulta: reprovado",
+     "file": "handoff/BEN-24-reprovado/telas/consulta/screen.html",
+     "figma": "2643:31691"
+    }
+   ],
+   "inputs": 3,
+   "outputs": 1
+  },
+  {
+   "code": "BEN-25",
+   "name": "Benefício aprovado",
+   "lane": "beneficio",
+   "col": 4,
+   "row": 7,
+   "figma": "2643:31706",
+   "type": "screen",
+   "status": "desenhada",
+   "folder": "BEN-25-aprovado",
+   "components": "handoff/BEN-25-aprovado/components.json",
+   "spec": "handoff/BEN-25-aprovado/spec.md",
+   "variants": [
+    {
+     "id": "ben-25--padrao",
+     "label": "Solicitação aprovada",
+     "file": "handoff/BEN-25-aprovado/telas/padrao/screen.html",
+     "figma": "2643:31706"
+    }
+   ],
+   "inputs": 1,
+   "outputs": 1
+  },
+  {
+   "code": "BEN-26",
+   "name": "Falha de sistema na validação",
+   "lane": "beneficio",
+   "col": 12,
+   "row": 3,
+   "figma": "2643:31632",
+   "type": "screen",
+   "status": "desenhada",
+   "folder": "BEN-26-erro-de-sistema",
+   "components": "handoff/BEN-26-erro-de-sistema/components.json",
+   "spec": "handoff/BEN-26-erro-de-sistema/spec.md",
+   "variants": [
+    {
+     "id": "ben-26--conexao",
+     "label": "Erro de conexão",
+     "file": "handoff/BEN-26-erro-de-sistema/telas/conexao/screen.html",
+     "figma": "2643:31632"
+    },
+    {
+     "id": "ben-26--falhou",
+     "label": "Validação falhou (sem Figma)",
+     "file": "handoff/BEN-26-erro-de-sistema/telas/falhou/screen.html"
+    },
+    {
+     "id": "ben-26--inesperado",
+     "label": "Erro inesperado",
+     "file": "handoff/BEN-26-erro-de-sistema/telas/inesperado/screen.html",
+     "figma": "2643:31627"
+    }
+   ],
+   "inputs": 2,
+   "outputs": 1
+  },
+  {
+   "code": "BEN-27",
+   "name": "Meia-entrada já validada",
+   "lane": "beneficio",
+   "col": 10,
+   "row": 6,
+   "figma": "2643:32623",
+   "type": "screen",
+   "status": "desenhada",
+   "folder": "BEN-27-meia-entrada-validada",
+   "components": "handoff/BEN-27-meia-entrada-validada/components.json",
+   "spec": "handoff/BEN-27-meia-entrada-validada/spec.md",
+   "variants": [
+    {
+     "id": "ben-27--estudante",
+     "label": "Estudante",
+     "file": "handoff/BEN-27-meia-entrada-validada/telas/estudante/screen.html",
+     "figma": "2643:32623"
+    },
+    {
+     "id": "ben-27--idoso",
+     "label": "Idoso",
+     "file": "handoff/BEN-27-meia-entrada-validada/telas/idoso/screen.html",
+     "figma": "2643:32654"
+    },
+    {
+     "id": "ben-27--pcd",
+     "label": "PCD",
+     "file": "handoff/BEN-27-meia-entrada-validada/telas/pcd/screen.html",
+     "figma": "2643:32685"
+    },
+    {
+     "id": "ben-27--professor",
+     "label": "Professor (rede pública)",
+     "file": "handoff/BEN-27-meia-entrada-validada/telas/professor/screen.html",
+     "figma": "2643:32716"
+    },
+    {
+     "id": "ben-27--idjovem",
+     "label": "ID Jovem",
+     "file": "handoff/BEN-27-meia-entrada-validada/telas/idjovem/screen.html",
+     "figma": "2643:32747"
+    },
+    {
+     "id": "ben-27--servidor",
+     "label": "Servidor (rede pública)",
+     "file": "handoff/BEN-27-meia-entrada-validada/telas/servidor/screen.html",
+     "figma": "2643:32778"
+    },
+    {
+     "id": "ben-27--aposentado",
+     "label": "Aposentado",
+     "file": "handoff/BEN-27-meia-entrada-validada/telas/aposentado/screen.html",
+     "figma": "2643:32809"
+    }
+   ],
+   "inputs": 2,
+   "outputs": 1
+  },
+  {
+   "code": "BEN-28",
+   "name": "Cadastro concluído",
+   "lane": "beneficio",
+   "col": 11,
+   "row": 6,
+   "figma": "2643:31596",
+   "type": "screen",
+   "status": "desenhada",
+   "folder": "BEN-28-cadastro-concluido",
+   "components": "handoff/BEN-28-cadastro-concluido/components.json",
+   "spec": "handoff/BEN-28-cadastro-concluido/spec.md",
+   "variants": [
+    {
+     "id": "ben-28--padrao",
+     "label": "Cadastro concluído",
+     "file": "handoff/BEN-28-cadastro-concluido/telas/padrao/screen.html",
+     "figma": "2643:31596"
+    }
+   ],
+   "inputs": 1,
+   "outputs": 2
+  },
+  {
+   "code": "BEN-30",
+   "name": "Benefício expirado",
+   "lane": "beneficio",
+   "col": 13,
+   "row": 5,
+   "figma": null,
+   "type": "screen",
+   "status": "proposta",
+   "folder": "BEN-30-beneficio-expirado",
+   "components": "handoff/BEN-30-beneficio-expirado/components.json",
+   "spec": "handoff/BEN-30-beneficio-expirado/spec.md",
+   "variants": [
+    {
+     "id": "ben-30--padrao",
+     "label": "Benefício expirado (sem Figma)",
+     "file": "handoff/BEN-30-beneficio-expirado/telas/padrao/screen.html"
+    }
+   ],
+   "inputs": 1,
+   "outputs": 1
+  },
+  {
+   "code": "BEN-29",
+   "name": "SMS do resultado (apoio do protótipo)",
+   "lane": "beneficio",
+   "col": 12,
+   "row": 6,
+   "figma": "2643:32840",
+   "type": "screen",
+   "status": "desenhada",
+   "folder": "BEN-29-sms-resultado",
+   "components": "handoff/BEN-29-sms-resultado/components.json",
+   "spec": "handoff/BEN-29-sms-resultado/spec.md",
+   "variants": [
+    {
+     "id": "ben-29--aprovado",
+     "label": "SMS de aprovação",
+     "file": "handoff/BEN-29-sms-resultado/telas/aprovado/screen.html",
+     "figma": "2643:32840"
+    },
+    {
+     "id": "ben-29--reprovado",
+     "label": "SMS de reprovação",
+     "file": "handoff/BEN-29-sms-resultado/telas/reprovado/screen.html",
+     "figma": "2643:32883"
+    }
+   ],
+   "inputs": 1,
+   "outputs": 0
+  },
+  {
+   "code": "DEC-09",
+   "type": "decision",
+   "name": "Veio com direcionamento direto para benefício específico?",
+   "lane": "beneficio",
+   "col": 0,
+   "row": 0,
+   "status": "decisao",
+   "folder": null,
+   "inputs": 1,
+   "outputs": 2
+  },
+  {
+   "code": "DEC-10",
+   "type": "decision",
+   "name": "Possui solicitação de benefício cadastrada?",
+   "lane": "beneficio",
+   "col": 1,
+   "row": 0,
+   "status": "decisao",
+   "folder": null,
+   "inputs": 1,
+   "outputs": 2
+  },
+  {
+   "code": "DEC-11",
+   "type": "decision",
+   "name": "Solicitação aprovada?",
+   "lane": "beneficio",
+   "col": 2,
+   "row": 8,
+   "status": "decisao",
+   "folder": null,
+   "inputs": 1,
+   "outputs": 2
+  },
+  {
+   "code": "DEC-24",
+   "type": "decision",
+   "name": "Benefício expirado?",
+   "lane": "beneficio",
+   "col": 3,
+   "row": 9,
+   "status": "decisao",
+   "folder": null,
+   "inputs": 1,
+   "outputs": 2
+  },
+  {
+   "code": "DEC-12",
+   "type": "decision",
+   "name": "Reprovada?",
+   "lane": "beneficio",
+   "col": 3,
+   "row": 8,
+   "status": "decisao",
+   "folder": null,
+   "inputs": 1,
+   "outputs": 2
+  },
+  {
+   "code": "DEC-13",
+   "type": "decision",
+   "name": "Cadastro concluído?",
+   "lane": "beneficio",
+   "col": 3,
+   "row": 7,
+   "status": "decisao",
+   "folder": null,
+   "inputs": 1,
+   "outputs": 1
+  },
+  {
+   "code": "DEC-14",
+   "type": "decision",
+   "name": "Conexão com a internet está ok?",
+   "lane": "beneficio",
+   "col": 7,
+   "row": 0,
+   "status": "decisao",
+   "folder": null,
+   "inputs": 1,
+   "outputs": 2
+  },
+  {
+   "code": "DEC-15",
+   "type": "decision",
+   "name": "QR Code identificado com sucesso?",
+   "lane": "beneficio",
+   "col": 9,
+   "row": 0,
+   "status": "decisao",
+   "folder": null,
+   "inputs": 1,
+   "outputs": 2
+  },
+  {
+   "code": "DEC-16",
+   "type": "decision",
+   "name": "Rodou com sucesso?",
+   "lane": "beneficio",
+   "col": 10,
+   "row": 2,
+   "status": "decisao",
+   "folder": null,
+   "inputs": 3,
+   "outputs": 2
+  },
+  {
+   "code": "DEC-17",
+   "type": "decision",
+   "name": "Erro de conexão?",
+   "lane": "beneficio",
+   "col": 11,
+   "row": 3,
+   "status": "decisao",
+   "folder": null,
+   "inputs": 1,
+   "outputs": 2
+  },
+  {
+   "code": "DEC-18",
+   "type": "decision",
+   "name": "Análise concluída?",
+   "lane": "beneficio",
+   "col": 12,
+   "row": 2,
+   "status": "decisao",
+   "folder": null,
+   "inputs": 1,
+   "outputs": 2
+  },
+  {
+   "code": "DEC-19",
+   "type": "decision",
+   "name": "Aprovado?",
+   "lane": "beneficio",
+   "col": 13,
+   "row": 2,
+   "status": "decisao",
+   "folder": null,
+   "inputs": 2,
+   "outputs": 2
+  },
+  {
+   "code": "DEC-20",
+   "type": "decision",
+   "name": "Enviado para análise?",
+   "lane": "beneficio",
+   "col": 14,
+   "row": 2,
+   "status": "decisao",
+   "folder": null,
+   "inputs": 1,
+   "outputs": 2
+  },
+  {
+   "code": "DEC-21",
+   "type": "decision",
+   "name": "Já possui uma análise em andamento?",
+   "lane": "beneficio",
+   "col": 15,
+   "row": 2,
+   "status": "decisao",
+   "folder": null,
+   "inputs": 1,
+   "outputs": 2
+  },
+  {
+   "code": "DEC-22",
+   "type": "decision",
+   "name": "Benefício disponível?",
+   "lane": "beneficio",
+   "col": 9,
+   "row": 6,
+   "status": "decisao",
+   "folder": null,
+   "inputs": 1,
+   "outputs": 3
+  },
+  {
+   "code": "DEC-23",
+   "type": "decision",
+   "name": "Entrou por jornada da API?",
+   "lane": "beneficio",
+   "col": 12,
+   "row": 7,
+   "status": "decisao",
+   "folder": null,
+   "inputs": 1,
+   "outputs": 1
+  },
   {
    "code": "ENT-00",
    "name": "Splash",
@@ -778,7 +1860,7 @@
    ],
    "components": "handoff/CAD-08-status-dados-recebidos/components.json",
    "spec": "handoff/CAD-08-status-dados-recebidos/spec.md",
-   "inputs": 3,
+   "inputs": 2,
    "outputs": 2
   },
   {
@@ -800,8 +1882,8 @@
    ],
    "components": null,
    "spec": "handoff/CAD-09-primeiro-acesso-criar-senha/spec.md",
-   "inputs": 1,
-   "outputs": 1
+   "inputs": 3,
+   "outputs": 2
   },
   {
    "code": "CAD-10",
@@ -864,8 +1946,8 @@
    ],
    "components": null,
    "spec": "handoff/CAD-10-criacao-de-senha/spec.md",
-   "inputs": 1,
-   "outputs": 2
+   "inputs": 3,
+   "outputs": 3
   },
   {
    "code": "DOC-01",
@@ -2673,21 +3755,8 @@
    "components": "handoff/BIO-07-status-identidade-enviada/components.json",
    "spec": "handoff/BIO-07-status-identidade-enviada/spec.md",
    "inputs": 1,
-   "outputs": 2,
+   "outputs": 1,
    "figma": "2602:31414"
-  },
-  {
-   "code": "BEN-G1",
-   "type": "gap",
-   "name": "Validação de benefícios",
-   "lane": "biometria",
-   "col": 6,
-   "row": 0,
-   "note": "Etapa 4 de 4. A próxima etapa vem do backend; na implementação atual o fluxo cai na área logada.",
-   "status": "lacuna",
-   "folder": null,
-   "inputs": 1,
-   "outputs": 0
   },
   {
    "code": "BIO-05",
@@ -3203,7 +4272,7 @@
    "components": "handoff/BIO-01-tutorial-da-captura/components.json",
    "spec": "handoff/BIO-01-tutorial-da-captura/spec.md",
    "inputs": 1,
-   "outputs": 1,
+   "outputs": 0,
    "figma": "1774:46320",
    "reuso_de": "BIO-01"
   },
@@ -3285,7 +4354,7 @@
    ],
    "spec": "handoff/FAM-G2-confirmacao-do-verso/spec.md",
    "inputs": 2,
-   "outputs": 0
+   "outputs": 1
   },
   {
    "code": "FAM-G2-0",
@@ -4393,22 +5462,6 @@
    "trigger": "Sair e continuar depois",
    "cond": "",
    "id": "E38"
-  },
-  {
-   "src": "BIO-07",
-   "dst": "AREA-01",
-   "kind": "automatica",
-   "trigger": "10 s ou Continuar agora",
-   "cond": "Provisório até existir a validação de benefícios",
-   "id": "E39"
-  },
-  {
-   "src": "BIO-07",
-   "dst": "BEN-G1",
-   "kind": "lacuna",
-   "trigger": "Próxima etapa definida pelo backend",
-   "cond": "",
-   "id": "E40"
   },
   {
    "src": "AREA-01",
@@ -7137,6 +8190,582 @@
    "kind": "alternativa",
    "trigger": "Tentar novamente",
    "cond": "Brasileiro"
+  },
+  {
+   "id": "E1001",
+   "src": "BIO-07",
+   "dst": "DEC-09",
+   "kind": "principal",
+   "trigger": "Próxima etapa do tenant",
+   "cond": "Palmeiras: benefícios é a etapa 4, logo depois da biometria. Ligação não desenhada no Figma; o nó de partida é \"Usuário direcionado para o módulo de benefícios\". O módulo também abre direto pela API (POST /v1/journeys, com originUrl e returnUrl)"
+  },
+  {
+   "id": "E1002",
+   "src": "DEC-09",
+   "dst": "DEC-10",
+   "kind": "principal",
+   "trigger": "Não",
+   "cond": "O cliente não indicou um benefício específico"
+  },
+  {
+   "id": "E1003",
+   "src": "DEC-09",
+   "dst": "DEC-22",
+   "kind": "principal",
+   "trigger": "Sim · direcionamento direto pela API",
+   "cond": "A API responde direto com benefit APPROVED quando o benefício já está aprovado e válido, sem abrir jornada nova"
+  },
+  {
+   "id": "E1008",
+   "src": "DEC-22",
+   "dst": "BEN-27",
+   "kind": "principal",
+   "trigger": "Sim · benefício aprovado e válido",
+   "cond": "Meia-entrada já validada do público"
+  },
+  {
+   "id": "E1009",
+   "src": "DEC-22",
+   "dst": "BEN-02",
+   "kind": "alternativa",
+   "trigger": "Não · sem benefício aprovado",
+   "cond": "Segue para a escolha da categoria"
+  },
+  {
+   "id": "E1004",
+   "src": "DEC-10",
+   "dst": "BEN-01",
+   "kind": "lacuna",
+   "trigger": "Não",
+   "cond": "Sem conector no Figma"
+  },
+  {
+   "id": "E1005",
+   "src": "DEC-10",
+   "dst": "DEC-11",
+   "kind": "principal",
+   "trigger": "Sim",
+   "cond": "Consulta o status do último benefício (aplica a regra de localidade do tenant)"
+  },
+  {
+   "id": "E1006",
+   "src": "BEN-01",
+   "dst": "BEN-02",
+   "kind": "principal",
+   "trigger": "Comprar meia-entrada",
+   "cond": "Comprar inteira sai do módulo e termina o fluxo. Sem conector no Figma"
+  },
+  {
+   "id": "E1010",
+   "src": "BEN-02",
+   "dst": "BEN-03",
+   "kind": "principal",
+   "trigger": "Estudante",
+   "cond": ""
+  },
+  {
+   "id": "E1011",
+   "src": "BEN-02",
+   "dst": "BEN-08",
+   "kind": "principal",
+   "trigger": "Pessoa com deficiência",
+   "cond": ""
+  },
+  {
+   "id": "E1012",
+   "src": "BEN-02",
+   "dst": "BEN-05",
+   "kind": "principal",
+   "trigger": "Jovem de baixa renda",
+   "cond": ""
+  },
+  {
+   "id": "E1013",
+   "src": "BEN-02",
+   "dst": "BEN-09",
+   "kind": "principal",
+   "trigger": "Professor",
+   "cond": ""
+  },
+  {
+   "id": "E1014",
+   "src": "BEN-02",
+   "dst": "BEN-10",
+   "kind": "principal",
+   "trigger": "Servidor da rede pública de ensino",
+   "cond": ""
+  },
+  {
+   "id": "E1015",
+   "src": "BEN-02",
+   "dst": "BEN-13",
+   "kind": "principal",
+   "trigger": "Aposentado",
+   "cond": "Só aposentado pelo INSS; outros tipos de aposentadoria ficam fora. Sem tela de escolha da origem"
+  },
+  {
+   "id": "E1020",
+   "src": "BEN-03",
+   "dst": "BEN-15",
+   "kind": "principal",
+   "trigger": "Carteirinha Física",
+   "cond": "Tutorial do QR Code da carteirinha (2643:32119). O passo a passo da física, com selfie, saiu do fluxo"
+  },
+  {
+   "id": "E1021",
+   "src": "BEN-03",
+   "dst": "BEN-04",
+   "kind": "alternativa",
+   "trigger": "Carteirinha Digital",
+   "cond": "Variante digital"
+  },
+  {
+   "id": "E1023",
+   "src": "BEN-04",
+   "dst": "BEN-19",
+   "kind": "principal",
+   "trigger": "Continuar",
+   "cond": "Digital: tutorial do upload"
+  },
+  {
+   "id": "E1030",
+   "src": "BEN-05",
+   "dst": "BEN-15",
+   "kind": "principal",
+   "trigger": "Capturar QR Code",
+   "cond": "Tutorial do QR Code do ID Jovem"
+  },
+  {
+   "id": "E1031",
+   "src": "BEN-05",
+   "dst": "BEN-06",
+   "kind": "lacuna",
+   "trigger": "Inserir código ID Jovem",
+   "cond": "Sem conector no Figma"
+  },
+  {
+   "id": "E1032",
+   "src": "BEN-06",
+   "dst": "BEN-07",
+   "kind": "principal",
+   "trigger": "Continuar",
+   "cond": ""
+  },
+  {
+   "id": "E1033",
+   "src": "BEN-07",
+   "dst": "DEC-16",
+   "kind": "principal",
+   "trigger": "Continuar",
+   "cond": "Código preenchido"
+  },
+  {
+   "id": "E1040",
+   "src": "BEN-08",
+   "dst": "BEN-15",
+   "kind": "principal",
+   "trigger": "Continuar",
+   "cond": "Dados do laudo preenchidos: tutorial \"Abra o laudo médico\""
+  },
+  {
+   "id": "E1050",
+   "src": "BEN-09",
+   "dst": "BEN-11",
+   "kind": "principal",
+   "trigger": "Tirar foto ou Fazer upload do documento",
+   "cond": "CNDB, carteira funcional ou holerite; cada um tem duas versões do formulário (foto e upload)"
+  },
+  {
+   "id": "E1051",
+   "src": "BEN-10",
+   "dst": "BEN-11",
+   "kind": "principal",
+   "trigger": "Tirar foto ou Fazer upload do documento",
+   "cond": "Carteira funcional ou holerite (holerite só tem foto)"
+  },
+  {
+   "id": "E1052",
+   "src": "BEN-11",
+   "dst": "BEN-15",
+   "kind": "principal",
+   "trigger": "Continuar",
+   "cond": "Foto: tutorial do holerite ou da carteira funcional"
+  },
+  {
+   "id": "E1053",
+   "src": "BEN-11",
+   "dst": "BEN-19",
+   "kind": "alternativa",
+   "trigger": "Continuar",
+   "cond": "Upload: tutorial do upload"
+  },
+  {
+   "id": "E1054",
+   "src": "BEN-13",
+   "dst": "BEN-19",
+   "kind": "principal",
+   "trigger": "Continuar",
+   "cond": "Envio do PDF oficial da carta de concessão do INSS"
+  },
+  {
+   "id": "E1060",
+   "src": "BEN-15",
+   "dst": "DEC-14",
+   "kind": "principal",
+   "trigger": "Continuar",
+   "cond": "Tutorial do QR Code"
+  },
+  {
+   "id": "E1061",
+   "src": "BEN-15",
+   "dst": "BEN-16",
+   "kind": "principal",
+   "trigger": "Continuar",
+   "cond": "Tutorial de foto do documento ou da carteirinha"
+  },
+  {
+   "id": "E1062",
+   "src": "DEC-14",
+   "dst": "BEN-17",
+   "kind": "principal",
+   "trigger": "Sim",
+   "cond": "Scanner lendo"
+  },
+  {
+   "id": "E1063",
+   "src": "DEC-14",
+   "dst": "BEN-17",
+   "kind": "erro",
+   "trigger": "Não",
+   "cond": "Aviso de rede no scanner"
+  },
+  {
+   "id": "E1064",
+   "src": "BEN-17",
+   "dst": "DEC-15",
+   "kind": "automatica",
+   "trigger": "QR Code lido",
+   "cond": ""
+  },
+  {
+   "id": "E1065",
+   "src": "DEC-15",
+   "dst": "BEN-15",
+   "kind": "principal",
+   "trigger": "Sim",
+   "cond": "Estudante: tutorial da foto da carteirinha"
+  },
+  {
+   "id": "E1066",
+   "src": "DEC-15",
+   "dst": "BEN-17",
+   "kind": "erro",
+   "trigger": "Não · QR não lido na câmera",
+   "cond": "Nova tentativa na própria câmera. A reprovação por QR não identificado vem do backend, depois do envio (DEC-19)"
+  },
+  {
+   "id": "E1067",
+   "src": "BEN-16",
+   "dst": "BEN-18",
+   "kind": "principal",
+   "trigger": "Foto tirada",
+   "cond": "Documento enquadrado; a captura leva à conferência (só foto: câmera)"
+  },
+  {
+   "id": "E1068",
+   "src": "BEN-18",
+   "dst": "BEN-16",
+   "kind": "voltar",
+   "trigger": "Tirar outra foto",
+   "cond": ""
+  },
+  {
+   "id": "E1069",
+   "src": "BEN-18",
+   "dst": "DEC-16",
+   "kind": "principal",
+   "trigger": "Continuar",
+   "cond": ""
+  },
+  {
+   "id": "E1070",
+   "src": "BEN-19",
+   "dst": "BEN-20",
+   "kind": "principal",
+   "trigger": "Continuar",
+   "cond": "Depois de escolher o arquivo na galeria do celular"
+  },
+  {
+   "id": "E1071",
+   "src": "BEN-20",
+   "dst": "BEN-21",
+   "kind": "principal",
+   "trigger": "Enviar documento",
+   "cond": "Documento de identidade"
+  },
+  {
+   "id": "E1072",
+   "src": "BEN-20",
+   "dst": "BEN-21",
+   "kind": "alternativa",
+   "trigger": "Enviar documento",
+   "cond": "Carteirinha digital (PDF oficial): conferência do arquivo, nunca da foto"
+  },
+  {
+   "id": "E1073",
+   "src": "BEN-21",
+   "dst": "BEN-20",
+   "kind": "voltar",
+   "trigger": "Enviar outro arquivo",
+   "cond": ""
+  },
+  {
+   "id": "E1074",
+   "src": "BEN-21",
+   "dst": "DEC-16",
+   "kind": "principal",
+   "trigger": "Continuar",
+   "cond": ""
+  },
+  {
+   "id": "E1080",
+   "src": "DEC-16",
+   "dst": "BEN-22",
+   "kind": "principal",
+   "trigger": "Sim",
+   "cond": ""
+  },
+  {
+   "id": "E1081",
+   "src": "DEC-16",
+   "dst": "DEC-17",
+   "kind": "erro",
+   "trigger": "Não",
+   "cond": ""
+  },
+  {
+   "id": "E1082",
+   "src": "DEC-17",
+   "dst": "BEN-26",
+   "kind": "erro",
+   "trigger": "Sim",
+   "cond": "Erro de conexão"
+  },
+  {
+   "id": "E1083",
+   "src": "DEC-17",
+   "dst": "BEN-26",
+   "kind": "erro",
+   "trigger": "Não",
+   "cond": "Erro inesperado"
+  },
+  {
+   "id": "E1084",
+   "src": "BEN-22",
+   "dst": "DEC-18",
+   "kind": "automatica",
+   "trigger": "Resposta do servidor",
+   "cond": ""
+  },
+  {
+   "id": "E1085",
+   "src": "DEC-18",
+   "dst": "DEC-19",
+   "kind": "principal",
+   "trigger": "Sim",
+   "cond": ""
+  },
+  {
+   "id": "E1086",
+   "src": "DEC-18",
+   "dst": "BEN-23",
+   "kind": "alternativa",
+   "trigger": "Ainda não, demorou mais de 20 s",
+   "cond": "Fica em \"Avaliando as informações preenchidas...\" até o resultado aparecer ali; o resultado também vai por e-mail, SMS e webhook"
+  },
+  {
+   "id": "E1093",
+   "src": "BEN-23",
+   "dst": "DEC-19",
+   "kind": "automatica",
+   "trigger": "Resultado pronto",
+   "cond": "Variante processando: o resultado aparece na própria tela"
+  },
+  {
+   "id": "E1087",
+   "src": "DEC-19",
+   "dst": "BEN-24",
+   "kind": "erro",
+   "trigger": "Reprovada",
+   "cond": "Falha na validação do documento estudantil"
+  },
+  {
+   "id": "E1088",
+   "src": "DEC-19",
+   "dst": "DEC-20",
+   "kind": "principal",
+   "trigger": "Aprovada",
+   "cond": ""
+  },
+  {
+   "id": "E1089",
+   "src": "DEC-20",
+   "dst": "BEN-24",
+   "kind": "erro",
+   "trigger": "Não",
+   "cond": "Benefício reprovado com vários motivos"
+  },
+  {
+   "id": "E1090",
+   "src": "DEC-20",
+   "dst": "DEC-21",
+   "kind": "principal",
+   "trigger": "Sim",
+   "cond": ""
+  },
+  {
+   "id": "E1091",
+   "src": "DEC-21",
+   "dst": "BEN-23",
+   "kind": "principal",
+   "trigger": "Não",
+   "cond": "Em análise após a captura"
+  },
+  {
+   "id": "E1092",
+   "src": "DEC-21",
+   "dst": "BEN-23",
+   "kind": "alternativa",
+   "trigger": "Sim",
+   "cond": "Já existe validação em andamento"
+  },
+  {
+   "id": "E1100",
+   "src": "DEC-11",
+   "dst": "DEC-13",
+   "kind": "principal",
+   "trigger": "Sim",
+   "cond": ""
+  },
+  {
+   "id": "E1101",
+   "src": "DEC-11",
+   "dst": "DEC-12",
+   "kind": "alternativa",
+   "trigger": "Não",
+   "cond": ""
+  },
+  {
+   "id": "E1102",
+   "src": "DEC-13",
+   "dst": "BEN-25",
+   "kind": "principal",
+   "trigger": "Sim",
+   "cond": ""
+  },
+  {
+   "id": "E1103",
+   "src": "DEC-12",
+   "dst": "BEN-24",
+   "kind": "erro",
+   "trigger": "Sim",
+   "cond": "Resposta da consulta: reprovado"
+  },
+  {
+   "id": "E1104",
+   "src": "DEC-12",
+   "dst": "DEC-24",
+   "kind": "alternativa",
+   "trigger": "Não",
+   "cond": "Resposta da consulta: não reprovado"
+  },
+  {
+   "id": "E1105",
+   "src": "DEC-24",
+   "dst": "BEN-30",
+   "kind": "principal",
+   "trigger": "Sim",
+   "cond": "Validade do benefício acabou (status expirado)"
+  },
+  {
+   "id": "E1106",
+   "src": "DEC-24",
+   "dst": "BEN-23",
+   "kind": "alternativa",
+   "trigger": "Não",
+   "cond": "Resposta da consulta: em análise"
+  },
+  {
+   "id": "E1107",
+   "src": "BEN-30",
+   "dst": "BEN-02",
+   "kind": "principal",
+   "trigger": "Enviar novo comprovante",
+   "cond": "Volta à escolha da categoria (o protótipo não guarda a categoria anterior)"
+  },
+  {
+   "id": "E1110",
+   "src": "BEN-25",
+   "dst": "BEN-01",
+   "kind": "principal",
+   "trigger": "Continuar",
+   "cond": "Fecha a validação cadastral; aqui a pessoa escolhe comprar inteira (termina o fluxo) ou meia-entrada (BEN-02)"
+  },
+  {
+   "id": "E1111",
+   "src": "DEC-22",
+   "dst": "BEN-27",
+   "kind": "principal",
+   "trigger": "Um por público",
+   "cond": "Estudante, Idoso, PCD, Professor, ID Jovem, Servidor e Aposentado"
+  },
+  {
+   "id": "E1112",
+   "src": "BEN-27",
+   "dst": "BEN-28",
+   "kind": "principal",
+   "trigger": "Cadastro concluído",
+   "cond": "A API já responde benefit APPROVED, sem abrir jornada nova: não há o que validar"
+  },
+  {
+   "id": "E1113",
+   "src": "BEN-28",
+   "dst": "DEC-23",
+   "kind": "automatica",
+   "trigger": "Fim da jornada",
+   "cond": ""
+  },
+  {
+   "id": "E1115",
+   "src": "DEC-23",
+   "dst": "AREA-01",
+   "kind": "principal",
+   "trigger": "Não · entrou pelo onboarding",
+   "cond": "Vai para a área do cliente"
+  },
+  {
+   "id": "E1114",
+   "src": "BEN-28",
+   "dst": "BEN-29",
+   "kind": "alternativa",
+   "trigger": "Resultado da análise",
+   "cond": "Aprovado ou reprovado: SMS ao usuário"
+  },
+  {
+   "id": "E1120",
+   "src": "BEN-24",
+   "dst": "BEN-02",
+   "kind": "voltar",
+   "trigger": "Tentar novamente",
+   "cond": "Volta à escolha da categoria: o protótipo não guarda o comprovante anterior (ver BEN-24)"
+  },
+  {
+   "id": "E1121",
+   "src": "BEN-26",
+   "dst": "BEN-20",
+   "kind": "voltar",
+   "trigger": "Tentar novamente",
+   "cond": "Erro de sistema refaz o envio do mesmo arquivo; o hub leva ao upload"
   }
  ],
  "decisions": {
@@ -7147,6 +8776,22 @@
   "DEC-05": "Resposta do servidor depois de ENT-02. Sim: abre AREA-01. Não: volta a ENT-01 com o aviso \"Credenciais inválidas\" e os dois campos em vermelho. No protótipo, a senha \"errada\" simula a rejeição.",
   "DEC-06": "Avaliada em REC-02 quando o 6º dígito é digitado. Sim (847291): abre REC-06. Não: erro com as tentativas; código 000000 simula expirado; no 3º erro, bloqueio por 30 minutos.",
   "DEC-07": "Avaliada em REC-04 quando o 6º dígito é digitado. Mesmas regras de DEC-06: Sim (847291) abre REC-06; Não mostra o erro; no 3º erro, bloqueio por 30 minutos.",
-  "DEC-08": "Resposta do provedor (Google, Apple ou Microsoft) depois do login na tela dele, que fica fora do app. Sim, com cadastro: abre ENT-02. Sem cadastro: ENT-03. Cancelado ou erro: ENT-04. No protótipo: Google entra, Apple não tem cadastro e Microsoft falha."
+  "DEC-08": "Resposta do provedor (Google, Apple ou Microsoft) depois do login na tela dele, que fica fora do app. Sim, com cadastro: abre ENT-02. Sem cadastro: ENT-03. Cancelado ou erro: ENT-04. No protótipo: Google entra, Apple não tem cadastro e Microsoft falha.",
+  "DEC-09": "Primeira decisão depois de \"Usuário direcionado para o módulo de benefícios\" (URL /{hash}.{tenant}.ac.ellena.ai/validacao-beneficio). Não: segue para DEC-10. Sim: sem conector no Figma; corresponde ao modo de jornada pré-selecionado (PRESELECTED) da API.",
+  "DEC-10": "Sim: consulta o status do último benefício, aplicando a regra de localidade do tenant, e segue para DEC-11. Não: sem conector no Figma; a pessoa começa pela escolha entre inteira e meia-entrada (BEN-01), que no fluxo de consulta vem depois de \"Sua solicitação foi aprovada\" (BEN-25).",
+  "DEC-11": "Resultado da consulta do último benefício. Sim: DEC-13. Não: DEC-12.",
+  "DEC-12": "Sim: BEN-24 (resposta da consulta). Não: BEN-23 (resposta da consulta, em análise).",
+  "DEC-13": "Sim: BEN-25. Não: sem conector no Figma.",
+  "DEC-14": "Antes de abrir o scanner do QR Code. Sim: scanner lendo. Não: aviso de rede no scanner.",
+  "DEC-15": "Depois da leitura do QR Code. Sim: tutorial da foto da carteirinha (estudante). Não: benefício reprovado com um motivo (\"QR Code não identificado\"). O QR Code é o do próprio documento e é ele que permite validar: documento sem QR Code não é válido e a validação não segue.",
+  "DEC-16": "Resposta do envio das capturas. Sim: BEN-22. Não: DEC-17.",
+  "DEC-17": "Sim: erro de conexão. Não: erro inesperado.",
+  "DEC-18": "Depois de BEN-22. Sim: DEC-19, e o resultado aparece direto. Ainda não, demorou mais de 20 s (seta laranja no Figma): a pessoa fica em \"Avaliando as informações preenchidas...\" (BEN-23, processando) até o resultado aparecer ali. O resultado também vai por e-mail, SMS e webhook ao cliente; quem fecha a página antes do fim recebe a resposta do mesmo jeito (nota do Figma: a validação fica pendente em segundo plano).",
+  "DEC-19": "Validação automática nas bases oficiais. Se ela não aprova, o comprovante vai para análise manual, feita por pessoas na fila de conferência do backoffice. No Figma, \"Reprovada\" leva à falha do documento estudantil (BEN-24) e \"Aprovada\" leva a DEC-20, o que parece o contrário dessa regra (ver mapeamento, ponto 6).",
+  "DEC-20": "Sim: DEC-21. Não: reprovação; o benefício fica como não aprovado e a pessoa vê o motivo para corrigir e tentar de novo (BEN-24).",
+  "DEC-21": "Não: validação em análise após a captura (BEN-23). Sim: \"Você já tem uma validação em andamento\" (BEN-23). Corresponde à regra da API: jornada já aberta devolve a existente.",
+  "DEC-22": "Sem entrada no Figma. A API responde direto com benefit.status APPROVED, sem abrir jornada nova, para quem já tem o benefício aprovado e dentro da validade (o idoso entra aqui, pela idade). Mostra a meia-entrada já validada do público da pessoa (BEN-27, sete variantes) e segue para Cadastro concluído.",
+  "DEC-23": "Depois de Cadastro concluído. Sim: a pessoa volta ao returnUrl informado pelo cliente, que pode ser diferente para cada tipo de ingresso (sem tela aqui). Não (entrou pelo onboarding): vai para a área do cliente (AREA-01).",
+  "DEC-24": "Resposta da consulta do último benefício, quando não está aprovado nem reprovado. Status \"expirado\" da API: a validade acabou. Sim: BEN-30 (proposta, sem Figma). Não: em análise (BEN-23). Sem tela de \"expirado\" no Figma."
  }
 }

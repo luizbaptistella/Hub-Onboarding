@@ -4,6 +4,7 @@ import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import * as hub from '../../mcp-server/src/hub.mjs';
 import { markupHash } from './propostas.mjs';
+import { summaryOf, DEFAULT_DESIGN_SYSTEM } from './design-systems.mjs';
 
 const json = (status, body) => ({ status, type: 'application/json; charset=utf-8', body: JSON.stringify(body) });
 const notFound = (what) => json(404, { error: `${what} não encontrado` });
@@ -54,7 +55,7 @@ async function inlineLocalImages(html, markupFile) {
   return out;
 }
 
-export async function handleApi(handoff, pathname, searchParams, { designSystem, versioning, proposalMode = null } = {}) {
+export async function handleApi(handoff, pathname, searchParams, { designSystems, versioning, proposalMode = null } = {}) {
   const parts = pathname.replace(/^\/api\/?/, '').split('/').filter(Boolean).map(decodeURIComponent);
   const [head, ...rest] = parts;
 
@@ -62,7 +63,20 @@ export async function handleApi(handoff, pathname, searchParams, { designSystem,
 
   if (head === 'info' && !rest.length) return json(200, await hub.hubStats(handoff));
 
-  if (head === 'design-system' && !rest.length) return json(200, designSystem);
+  // Design systems: /api/design-systems lista; /api/design-systems/<id> traz o DS completo; .../<id>/preview a configuração
+  // da prévia (404 quando o DS não tem). /api/design-system (sem id) e /api/design-system/<id> são as rotas antigas.
+  if (head === 'design-systems' && !rest.length) {
+    return json(200, { default: designSystems.defaultId, total: designSystems.list.length, designSystems: designSystems.list.map(summaryOf) });
+  }
+  if (head === 'design-systems' || head === 'design-system') {
+    const [rawId, sub] = rest;
+    const id = head === 'design-system' ? rawId ?? DEFAULT_DESIGN_SYSTEM : rawId;
+    const ds = designSystems.get(id);
+    if (!ds) return notFound(`Design system ${id}`);
+    if (!sub) return json(200, ds);
+    if (sub === 'preview') return ds.preview ? json(200, ds.preview) : notFound(`Prévia do design system ${id}`);
+    return notFound(`Recurso ${sub}`);
+  }
 
   if (head === 'validacao' && !rest.length) {
     if (!versioning) return notFound('Versionamento');

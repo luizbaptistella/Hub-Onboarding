@@ -6,6 +6,7 @@ import path from 'node:path';
 const TOKENS_FILE = 'design-system/tokens-onboarding.css';
 const RULES_FILE = 'design-system/DESIGN-SYSTEM.md';
 const BUNDLE_FILE = 'ds/bundle.js';
+const BUNDLE_CSS_FILE = 'ds/bundle.css';
 const MAX_EXAMPLES = 12;
 
 // Grupos na ordem em que aparecem. O prefixo do nome do token (ex.: --green-800) define o grupo.
@@ -61,6 +62,7 @@ export async function loadDesignSystem({ hubRoot, handoffDir, decisions }) {
     tokens: parseTokens(tokensCss),
     rules: parseRules({ rulesMd, readme, decisions }),
     bundleComponents: parseBundleManifest(bundleJs),
+    bundleNamespace: parseBundleNamespace(bundleJs),
     handoffDir,
   };
 }
@@ -92,12 +94,14 @@ export async function getComponents(ds, componentDocs) {
   return { total: items.length, categories: COMPONENT_CATEGORIES.map(([c]) => c), items };
 }
 
+// Prévia: o bundle do DS (React) renderiza os exemplos em ds-render.html. Sem namespace no manifesto, não há prévia.
 export function buildDesignSystemPayload(ds, components) {
   return {
     sources: { tokens: TOKENS_FILE, bundle: BUNDLE_FILE, components: 'handoff/componentes/', rules: [RULES_FILE, 'handoff/README.md'] },
     tokens: ds.tokens,
     components,
     rules: ds.rules,
+    preview: ds.bundleNamespace ? { namespace: ds.bundleNamespace, script: BUNDLE_FILE, styles: [TOKENS_FILE, BUNDLE_CSS_FILE] } : null,
   };
 }
 
@@ -184,6 +188,17 @@ export function parseBundleManifest(js) {
     return new Set(JSON.parse(m[1]).components.map((c) => c.name));
   } catch {
     return new Set();
+  }
+}
+
+// Nome do objeto global em que o bundle expõe os componentes (ex.: PalmeirasOnboarding), do mesmo manifesto.
+export function parseBundleNamespace(js) {
+  const m = js.match(/@ds-bundle:\s*(\{.*?\})\s*\*\//s);
+  if (!m) return null;
+  try {
+    return JSON.parse(m[1]).namespace ?? null;
+  } catch {
+    return null;
   }
 }
 

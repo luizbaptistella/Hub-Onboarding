@@ -1,6 +1,10 @@
 import { test, before, after } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { createApp } from '../src/server.mjs';
+
+// As contagens vêm do handoff atual: ele cresce a cada leva de telas (ex.: BEN-01 a BEN-27).
+const handoffFlow = JSON.parse(readFileSync(new URL('../../handoff/flow.json', import.meta.url), 'utf8'));
 
 let server, base;
 before(async () => {
@@ -20,7 +24,9 @@ test('página inicial e assets', async () => {
 
 test('API: info, telas, detalhe, componentes, marcação, fluxo', async () => {
   const info = await (await fetch(base + '/api/info')).json();
-  assert.equal(info.screens, 135);
+  assert.equal(info.screens, handoffFlow.nodes.length);
+  assert.ok(info.screens >= 178, 'o handoff não deve perder telas');
+  assert.ok(handoffFlow.nodes.some((n) => n.code === 'BEN-27'));
   const list = await (await fetch(base + '/api/screens?lane=cadastro')).json();
   assert.ok(list.total > 0);
   const screen = await (await fetch(base + '/api/screens/CAD-02')).json();

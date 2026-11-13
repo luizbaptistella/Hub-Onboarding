@@ -133,9 +133,45 @@ Etapa 3 de 4 · validação facial · Figma 1774:46029
 | BIO-03 | Validando a foto | Desenhada | 1774:46292 | [BIO-03-validando-a-foto/](BIO-03-validando-a-foto/spec.md) |
 | BIO-04 | Conferência da foto | Desenhada | 1774:46253 | [BIO-04-conferencia-da-foto/](BIO-04-conferencia-da-foto/spec.md) |
 | BIO-07 | Status · identidade enviada | Desenhada | 2602:31414 | [BIO-07-status-identidade-enviada/](BIO-07-status-identidade-enviada/spec.md) |
-| BEN-G1 | Validação de benefícios | Lacuna, a desenhar | — | Etapa 4 de 4. A próxima etapa vem do backend; na implementação atual o fluxo cai na área logada. |
 | BIO-05 | Bloqueio · 3 tentativas | Sem Figma | — | [BIO-05-bloqueio-3-tentativas/](BIO-05-bloqueio-3-tentativas/spec.md) |
 | BIO-06 | Erro com suporte | Sem Figma | — | [BIO-06-erro-com-suporte/](BIO-06-erro-com-suporte/spec.md) |
+
+## Validação de benefícios
+
+Etapa 4 de 4 · meia-entrada · Figma 2643:31574
+
+Mapa do fluxo, com as lacunas do Figma: [mapeamento-beneficio.md](mapeamento-beneficio.md).
+
+| Código | Tela | Status | Figma | Pasta |
+|---|---|---|---|---|
+| BEN-01 | Tipo de ingresso | Desenhada | 2643:31749 | [BEN-01-tipo-de-ingresso/](BEN-01-tipo-de-ingresso/spec.md) |
+| BEN-02 | Categorias de meia-entrada | Desenhada | 2643:31726 | [BEN-02-categorias/](BEN-02-categorias/spec.md) · 2 telas |
+| BEN-03 | Estudante · formato da carteirinha | Desenhada | 2643:32379 | [BEN-03-estudante-formato/](BEN-03-estudante-formato/spec.md) |
+| BEN-04 | Estudante · passo a passo (carteirinha digital) | Desenhada | 2643:32421 | [BEN-04-estudante-passo-a-passo/](BEN-04-estudante-passo-a-passo/spec.md) |
+| BEN-05 | ID Jovem · método de validação | Desenhada | 2643:32025 | [BEN-05-idjovem-metodo/](BEN-05-idjovem-metodo/spec.md) |
+| BEN-06 | ID Jovem · acesse o site | Desenhada | 2643:31807 | [BEN-06-idjovem-acesse-o-site/](BEN-06-idjovem-acesse-o-site/spec.md) |
+| BEN-07 | ID Jovem · código de validação | Desenhada | 2643:31639 | [BEN-07-idjovem-codigo/](BEN-07-idjovem-codigo/spec.md) · 3 telas |
+| BEN-08 | PcD · dados do laudo médico | Desenhada | 2643:31941 | [BEN-08-pcd-laudo/](BEN-08-pcd-laudo/spec.md) · 2 telas |
+| BEN-09 | Professor · escolha do documento | Desenhada | 2643:34418 | [BEN-09-professor-documento/](BEN-09-professor-documento/spec.md) · 4 telas |
+| BEN-10 | Servidor da rede pública · escolha do documento | Desenhada | 2643:33331 | [BEN-10-servidor-documento/](BEN-10-servidor-documento/spec.md) · 3 telas |
+| BEN-11 | Dados funcionais | Desenhada | 2643:34044 | [BEN-11-servidor-dados/](BEN-11-servidor-dados/spec.md) · 2 telas |
+| BEN-13 | Aposentado pelo INSS · número do benefício | Desenhada | 2643:34439 | [BEN-13-aposentado-inss/](BEN-13-aposentado-inss/spec.md) |
+| BEN-15 | Tutorial da captura do comprovante | Desenhada | 2643:32119 | [BEN-15-tutorial-captura/](BEN-15-tutorial-captura/spec.md) · 7 telas |
+| BEN-16 | Câmera do documento | Desenhada | 2643:31577 | [BEN-16-camera-documento/](BEN-16-camera-documento/spec.md) · 3 telas |
+| BEN-17 | Câmera do QR Code | Desenhada | 2643:32162 | [BEN-17-camera-qr-code/](BEN-17-camera-qr-code/spec.md) · 4 telas |
+| BEN-18 | Conferir a foto | Desenhada | 2643:31579 | [BEN-18-conferir-foto/](BEN-18-conferir-foto/spec.md) · 2 telas |
+| BEN-19 | Tutorial do upload | Desenhada | 2643:32404 | [BEN-19-upload-tutorial/](BEN-19-upload-tutorial/spec.md) · 2 telas |
+| BEN-20 | Upload do documento | Desenhada | 2643:34653 | [BEN-20-upload-documento/](BEN-20-upload-documento/spec.md) · 4 telas |
+| BEN-21 | Conferir o arquivo enviado | Desenhada | 2643:34535 | [BEN-21-conferir-arquivo/](BEN-21-conferir-arquivo/spec.md) |
+| BEN-22 | Status · dados recebidos | Desenhada | 2643:32569 | [BEN-22-dados-recebidos/](BEN-22-dados-recebidos/spec.md) |
+| BEN-23 | Validação em análise | Desenhada | 2643:32526 | [BEN-23-validacao-em-analise/](BEN-23-validacao-em-analise/spec.md) · 4 telas |
+| BEN-24 | Benefício reprovado | Desenhada | 2643:32470 | [BEN-24-reprovado/](BEN-24-reprovado/spec.md) · 4 telas |
+| BEN-25 | Benefício aprovado | Desenhada | 2643:31706 | [BEN-25-aprovado/](BEN-25-aprovado/spec.md) |
+| BEN-26 | Falha de sistema na validação | Desenhada | 2643:31632 | [BEN-26-erro-de-sistema/](BEN-26-erro-de-sistema/spec.md) · 3 telas |
+| BEN-27 | Meia-entrada já validada | Desenhada | 2643:32623 | [BEN-27-meia-entrada-validada/](BEN-27-meia-entrada-validada/spec.md) · 7 telas |
+| BEN-28 | Cadastro concluído | Desenhada | 2643:31596 | [BEN-28-cadastro-concluido/](BEN-28-cadastro-concluido/spec.md) |
+| BEN-30 | Benefício expirado | Proposta (sem Figma) | None | [BEN-30-beneficio-expirado/](BEN-30-beneficio-expirado/spec.md) |
+| BEN-29 | SMS do resultado (apoio do protótipo) | Desenhada | 2643:32840 | [BEN-29-sms-resultado/](BEN-29-sms-resultado/spec.md) · 2 telas |
 
 ## Área logada
 
@@ -190,6 +226,22 @@ Inclusão e gestão de vínculos
 - **DEC-06 · Código SMS correto?** Avaliada em REC-02 quando o 6º dígito é digitado. Sim (847291): abre REC-06. Não: erro com as tentativas; código 000000 simula expirado; no 3º erro, bloqueio por 30 minutos.
 - **DEC-07 · Código e-mail correto?** Avaliada em REC-04 quando o 6º dígito é digitado. Mesmas regras de DEC-06: Sim (847291) abre REC-06; Não mostra o erro; no 3º erro, bloqueio por 30 minutos.
 - **DEC-08 · Login social concluído?** Resposta do provedor (Google, Apple ou Microsoft) depois do login na tela dele, que fica fora do app. Sim, com cadastro: abre ENT-02. Sem cadastro: ENT-03. Cancelado ou erro: ENT-04. No protótipo: Google entra, Apple não tem cadastro e Microsoft falha.
+- **DEC-09 · Veio com direcionamento direto para benefício específico?** Primeira decisão depois de "Usuário direcionado para o módulo de benefícios" (URL /{hash}.{tenant}.ac.ellena.ai/validacao-beneficio). Não: segue para DEC-10. Sim: sem conector no Figma; corresponde ao modo de jornada pré-selecionado (PRESELECTED) da API.
+- **DEC-10 · Possui solicitação de benefício cadastrada?** Sim: consulta o status do último benefício, aplicando a regra de localidade do tenant, e segue para DEC-11. Não: sem conector no Figma; a pessoa começa pela escolha entre inteira e meia-entrada (BEN-01), que no fluxo de consulta vem depois de "Sua solicitação foi aprovada" (BEN-25).
+- **DEC-11 · Solicitação aprovada?** Resultado da consulta do último benefício. Sim: DEC-13. Não: DEC-12.
+- **DEC-12 · Reprovada?** Sim: BEN-24 (resposta da consulta). Não: BEN-23 (resposta da consulta, em análise).
+- **DEC-13 · Cadastro concluído?** Sim: BEN-25. Não: sem conector no Figma.
+- **DEC-14 · Conexão com a internet está ok?** Antes de abrir o scanner do QR Code. Sim: scanner lendo. Não: aviso de rede no scanner.
+- **DEC-15 · QR Code identificado com sucesso?** Depois da leitura do QR Code. Sim: tutorial da foto da carteirinha (estudante). Não: benefício reprovado com um motivo ("QR Code não identificado"). O QR Code é o do próprio documento e é ele que permite validar: documento sem QR Code não é válido e a validação não segue.
+- **DEC-16 · Rodou com sucesso?** Resposta do envio das capturas. Sim: BEN-22. Não: DEC-17.
+- **DEC-17 · Erro de conexão?** Sim: erro de conexão. Não: erro inesperado.
+- **DEC-18 · Análise concluída?** Depois de BEN-22. Sim: DEC-19, e o resultado aparece direto. Ainda não, demorou mais de 20 s (seta laranja no Figma): a pessoa fica em "Avaliando as informações preenchidas..." (BEN-23, processando) até o resultado aparecer ali. O resultado também vai por e-mail, SMS e webhook ao cliente; quem fecha a página antes do fim recebe a resposta do mesmo jeito (nota do Figma: a validação fica pendente em segundo plano).
+- **DEC-19 · Aprovado?** Validação automática nas bases oficiais. Se ela não aprova, o comprovante vai para análise manual, feita por pessoas na fila de conferência do backoffice. No Figma, "Reprovada" leva à falha do documento estudantil (BEN-24) e "Aprovada" leva a DEC-20, o que parece o contrário dessa regra (ver mapeamento, ponto 6).
+- **DEC-20 · Enviado para análise?** Sim: DEC-21. Não: reprovação; o benefício fica como não aprovado e a pessoa vê o motivo para corrigir e tentar de novo (BEN-24).
+- **DEC-21 · Já possui uma análise em andamento?** Não: validação em análise após a captura (BEN-23). Sim: "Você já tem uma validação em andamento" (BEN-23). Corresponde à regra da API: jornada já aberta devolve a existente.
+- **DEC-22 · Benefício disponível?** Sem entrada no Figma. A API responde direto com benefit.status APPROVED, sem abrir jornada nova, para quem já tem o benefício aprovado e dentro da validade (o idoso entra aqui, pela idade). Mostra a meia-entrada já validada do público da pessoa (BEN-27, sete variantes) e segue para Cadastro concluído.
+- **DEC-23 · Entrou por jornada da API?** Depois de Cadastro concluído. Sim: a pessoa volta ao returnUrl informado pelo cliente, que pode ser diferente para cada tipo de ingresso (sem tela aqui). Não (entrou pelo onboarding): vai para a área do cliente (AREA-01).
+- **DEC-24 · Benefício expirado?** Resposta da consulta do último benefício, quando não está aprovado nem reprovado. Status "expirado" da API: a validade acabou. Sim: BEN-30 (proposta, sem Figma). Não: em análise (BEN-23). Sem tela de "expirado" no Figma.
 
 ## Fluxo completo
 
@@ -241,6 +293,18 @@ flowchart LR
     DOC_53["DOC-53<br/>RG · tutorial da frente"]
     DOC_54["DOC-54<br/>RG · câmera da frente"]
     DOC_55["DOC-55<br/>RG · confirmação da frente"]
+    DOC_56["DOC-56<br/>CIN · tutorial do verso"]
+    DOC_57["DOC-57<br/>CIN · câmera do verso"]
+    DOC_58["DOC-58<br/>CIN · confirmação do verso"]
+    DOC_65["DOC-65<br/>CIN · upload da frente e do verso"]
+    DOC_59["DOC-59<br/>CNH · tutorial do verso"]
+    DOC_60["DOC-60<br/>CNH · câmera do verso"]
+    DOC_61["DOC-61<br/>CNH · confirmação do verso"]
+    DOC_66["DOC-66<br/>CNH · upload da frente e do verso"]
+    DOC_62["DOC-62<br/>RG · tutorial do verso"]
+    DOC_63["DOC-63<br/>RG · câmera do verso"]
+    DOC_64["DOC-64<br/>RG · confirmação do verso"]
+    DOC_67["DOC-67<br/>RG · upload da frente e do verso"]
   end
   subgraph estrangeiro["Documento de identidade · estrangeiro"]
     DOC_02["DOC-02<br/>Seleção do documento · estrangeiro"]
@@ -295,9 +359,54 @@ flowchart LR
     BIO_03["BIO-03<br/>Validando a foto"]
     BIO_04["BIO-04<br/>Conferência da foto"]
     BIO_07["BIO-07<br/>Status · identidade enviada"]
-    BEN_G1["BEN-G1<br/>Validação de benefícios"]:::gap
     BIO_05["BIO-05<br/>Bloqueio · 3 tentativas"]
     BIO_06["BIO-06<br/>Erro com suporte"]
+  end
+  subgraph beneficio["Validação de benefícios"]
+    BEN_01["BEN-01<br/>Tipo de ingresso"]
+    BEN_02["BEN-02<br/>Categorias de meia-entrada"]
+    BEN_03["BEN-03<br/>Estudante · formato da carteirinha"]
+    BEN_04["BEN-04<br/>Estudante · passo a passo (carteirinha digital)"]
+    BEN_05["BEN-05<br/>ID Jovem · método de validação"]
+    BEN_06["BEN-06<br/>ID Jovem · acesse o site"]
+    BEN_07["BEN-07<br/>ID Jovem · código de validação"]
+    BEN_08["BEN-08<br/>PcD · dados do laudo médico"]
+    BEN_09["BEN-09<br/>Professor · escolha do documento"]
+    BEN_10["BEN-10<br/>Servidor da rede pública · escolha do documento"]
+    BEN_11["BEN-11<br/>Dados funcionais"]
+    BEN_13["BEN-13<br/>Aposentado pelo INSS · número do benefício"]
+    BEN_15["BEN-15<br/>Tutorial da captura do comprovante"]
+    BEN_16["BEN-16<br/>Câmera do documento"]
+    BEN_17["BEN-17<br/>Câmera do QR Code"]
+    BEN_18["BEN-18<br/>Conferir a foto"]
+    BEN_19["BEN-19<br/>Tutorial do upload"]
+    BEN_20["BEN-20<br/>Upload do documento"]
+    BEN_21["BEN-21<br/>Conferir o arquivo enviado"]
+    BEN_22["BEN-22<br/>Status · dados recebidos"]
+    BEN_23["BEN-23<br/>Validação em análise"]
+    BEN_24["BEN-24<br/>Benefício reprovado"]
+    BEN_25["BEN-25<br/>Benefício aprovado"]
+    BEN_26["BEN-26<br/>Falha de sistema na validação"]
+    BEN_27["BEN-27<br/>Meia-entrada já validada"]
+    BEN_28["BEN-28<br/>Cadastro concluído"]
+    BEN_30["BEN-30<br/>Benefício expirado"]
+    BEN_29["BEN-29<br/>SMS do resultado (apoio do protótipo)"]
+    DEC_09{"DEC-09<br/>Veio com direcionamento direto para benefício específico?"}
+    DEC_10{"DEC-10<br/>Possui solicitação de benefício cadastrada?"}
+    DEC_11{"DEC-11<br/>Solicitação aprovada?"}
+    DEC_24{"DEC-24<br/>Benefício expirado?"}
+    DEC_12{"DEC-12<br/>Reprovada?"}
+    DEC_13{"DEC-13<br/>Cadastro concluído?"}
+    DEC_14{"DEC-14<br/>Conexão com a internet está ok?"}
+    DEC_15{"DEC-15<br/>QR Code identificado com sucesso?"}
+    DEC_16{"DEC-16<br/>Rodou com sucesso?"}
+    DEC_17{"DEC-17<br/>Erro de conexão?"}
+    DEC_18{"DEC-18<br/>Análise concluída?"}
+    DEC_19{"DEC-19<br/>Aprovado?"}
+    DEC_20{"DEC-20<br/>Enviado para análise?"}
+    DEC_21{"DEC-21<br/>Já possui uma análise em andamento?"}
+    DEC_22{"DEC-22<br/>Benefício disponível?"}
+    DEC_23{"DEC-23<br/>Entrou por jornada da API?"}
   end
   subgraph area["Área logada"]
     AREA_01["AREA-01<br/>Meu cadastro"]
@@ -326,7 +435,6 @@ flowchart LR
     FAM_G2_3["FAM-G2-3<br/>FAM-G2 · Confirmação da frente do documento"]
     FAM_G2_4["FAM-G2-4<br/>FAM-G2 · Captura do verso do documento do familiar"]
     FAM_G2_5["FAM-G2-5<br/>FAM-G2 · Confirmação do verso"]
-    FAM_G2_5 -->|"Salvar e continuar"| FAM_G2_1
     FAM_G2_0["FAM-G2-0<br/>FAM-G2 · Seleção do documento do familiar"]
     FAM_G2_CIN_1["FAM-G2-CIN-1<br/>FAM-G2 · CIN · tutorial da frente do familiar"]
     FAM_G2_CIN_2["FAM-G2-CIN-2<br/>FAM-G2 · CIN · captura da frente do familiar"]
@@ -347,62 +455,6 @@ flowchart LR
   CAD_06 -->|"Continuar"| CAD_07
   CAD_07 -->|"Continuar"| CAD_08
   CAD_08 ==>|"10 s ou Continuar agora"| CAD_09
-  CAD_09 -->|"Continuar"| CAD_10
-  CAD_10 -->|"Confirmar"| DOC_01
-  DOC_01 -->|"CIN · Tirar foto do documento"| DOC_47
-  DOC_47 -->|"Abrir câmera ou Pular"| DOC_48
-  DOC_48 -->|"Foto tirada"| DOC_49
-  DOC_49 -->|"Frente aprovada"| DOC_56
-  DOC_01 -->|"CNH · Tirar foto do documento"| DOC_50
-  DOC_50 -->|"Abrir câmera ou Pular"| DOC_51
-  DOC_51 -->|"Foto tirada"| DOC_52
-  DOC_52 -->|"Frente aprovada"| DOC_59
-  DOC_01 -->|"RG · Tirar foto do documento"| DOC_53
-  DOC_53 -->|"Abrir câmera ou Pular"| DOC_54
-  DOC_54 -->|"Foto tirada"| DOC_55
-  DOC_55 -->|"Frente aprovada"| DOC_62
-  DOC_49 -.->|"Sessão expirada"| DOC_15
-  DOC_52 -.->|"Sessão expirada"| DOC_15
-  DOC_55 -.->|"Sessão expirada"| DOC_15
-  DOC_56 -->|"Abrir câmera ou Pular"| DOC_57
-  DOC_57 -->|"Foto tirada"| DOC_58
-  DOC_58 -->|"Continuar"| DOC_24
-  DOC_59 -->|"Abrir câmera ou Pular"| DOC_60
-  DOC_60 -->|"Foto tirada"| DOC_61
-  DOC_61 -->|"Continuar"| DOC_24
-  DOC_62 -->|"Abrir câmera ou Pular"| DOC_63
-  DOC_63 -->|"Foto tirada"| DOC_64
-  DOC_64 -->|"Continuar"| DOC_24
-  DOC_01 -->|"CIN · Fazer upload do documento"| DOC_65
-  DOC_65 -->|"Enviar documento"| DOC_10
-  DOC_01 -->|"CNH · Fazer upload do documento"| DOC_66
-  DOC_66 -->|"Enviar documento"| DOC_10
-  DOC_01 -->|"RG · Fazer upload do documento"| DOC_67
-  DOC_67 -->|"Enviar documento"| DOC_10
-    DOC_56["DOC-56<br/>CIN · tutorial do verso"]
-    DOC_57["DOC-57<br/>CIN · câmera do verso"]
-    DOC_58["DOC-58<br/>CIN · confirmação do verso"]
-    DOC_59["DOC-59<br/>CNH · tutorial do verso"]
-    DOC_60["DOC-60<br/>CNH · câmera do verso"]
-    DOC_61["DOC-61<br/>CNH · confirmação do verso"]
-    DOC_62["DOC-62<br/>RG · tutorial do verso"]
-    DOC_63["DOC-63<br/>RG · câmera do verso"]
-    DOC_64["DOC-64<br/>RG · confirmação do verso"]
-    DOC_65["DOC-65<br/>CIN · upload da frente e do verso"]
-    DOC_66["DOC-66<br/>CNH · upload da frente e do verso"]
-    DOC_67["DOC-67<br/>RG · upload da frente e do verso"]
-  DOC_49 -.->|"Validação reprovada"| DOC_11
-  DOC_49 -.->|"Sem conexão"| DOC_12
-  DOC_49 -.->|"Demorou mais de 20 s"| DOC_13
-  DOC_49 -.->|"Erro inesperado"| DOC_14
-  DOC_52 -.->|"Validação reprovada"| DOC_11
-  DOC_52 -.->|"Sem conexão"| DOC_12
-  DOC_52 -.->|"Demorou mais de 20 s"| DOC_13
-  DOC_52 -.->|"Erro inesperado"| DOC_14
-  DOC_55 -.->|"Validação reprovada"| DOC_11
-  DOC_55 -.->|"Sem conexão"| DOC_12
-  DOC_55 -.->|"Demorou mais de 20 s"| DOC_13
-  DOC_55 -.->|"Erro inesperado"| DOC_14
   BIO_01 -->|"Continuar no 3º passo"| BIO_02
   BIO_02 -->|"Rosto enquadrado na moldura"| DEC_03
   DEC_03 -->|"Aprovado · contagem 3, 2, 1"| BIO_03
@@ -414,8 +466,6 @@ flowchart LR
   BIO_05 ==>|"Fim do bloqueio de 5 min"| BIO_06
   BIO_05 -.->|"Sair e continuar depois"| ENT_01
   BIO_06 -.->|"Sair e continuar depois"| ENT_01
-  BIO_07 ==>|"10 s ou Continuar agora"| AREA_01
-  BIO_07 -.->|"Próxima etapa definida pelo backend"| BEN_G1
   AREA_01 -->|"Sino de notificações"| AREA_02
   AREA_01 -->|"Ajuda e atendimento"| AJD_01
   AREA_01 -->|"Menu › Segurança"| AREA_03
@@ -451,7 +501,7 @@ flowchart LR
   FAM_G2_CIN_1 -->|"Abrir câmera ou Pular"| FAM_G2_CIN_2
   FAM_G2_CIN_2 -->|"Foto tirada"| FAM_G2_3
   FAM_G2_3 -->|"Salvar e continuar"| FAM_G2_CIN_3
-  CAD_10 -->|"Confirmar"| DOC_02
+  CAD_08 ==>|"10 s ou Continuar agora"| CAD_09
   DOC_02 -->|"CRNM · Tirar foto do documento"| DOC_03
   DOC_03 -->|"Abrir câmera ou Pular"| DOC_04
   DOC_04 -->|"Voltar para a seleção"| DOC_02
@@ -601,6 +651,163 @@ flowchart LR
   REC_04 -.->|"Voltar ao login"| ENT_01
   REC_06 -->|"Salvar senha"| REC_07
   REC_07 -->|"Ir para o login"| ENT_01
+  CAD_09 -->|"Continuar"| CAD_10
+  CAD_10 -->|"Confirmar (carregando concluído)"| DOC_01
+  CAD_10 -->|"Confirmar (carregando concluído)"| DOC_02
+  FAM_G2_5 -->|"Salvar e continuar"| FAM_G2_1
+  DOC_01 -->|"CIN · Tirar foto do documento"| DOC_47
+  DOC_47 -->|"Abrir câmera ou Pular"| DOC_48
+  DOC_48 -->|"Voltar para a seleção"| DOC_01
+  DOC_48 -->|"Foto tirada"| DOC_49
+  DOC_49 -->|"Tirar outra foto ou Voltar"| DOC_48
+  DOC_49 -->|"Continuar"| DOC_56
+  DOC_01 -->|"CNH · Tirar foto do documento"| DOC_50
+  DOC_50 -->|"Abrir câmera ou Pular"| DOC_51
+  DOC_51 -->|"Voltar para a seleção"| DOC_01
+  DOC_51 -->|"Foto tirada"| DOC_52
+  DOC_52 -->|"Tirar outra foto ou Voltar"| DOC_51
+  DOC_52 -->|"Continuar"| DOC_59
+  DOC_01 -->|"RG · Tirar foto do documento"| DOC_53
+  DOC_53 -->|"Abrir câmera ou Pular"| DOC_54
+  DOC_54 -->|"Voltar para a seleção"| DOC_01
+  DOC_54 -->|"Foto tirada"| DOC_55
+  DOC_55 -->|"Tirar outra foto ou Voltar"| DOC_54
+  DOC_55 -->|"Continuar"| DOC_62
+  DOC_49 -.->|"Validação do documento reprovada"| DOC_11
+  DOC_49 -.->|"Sem conexão ao enviar o documento"| DOC_12
+  DOC_49 -.->|"Envio acima de 20 s"| DOC_13
+  DOC_49 -.->|"Erro inesperado no envio"| DOC_14
+  DOC_52 -.->|"Validação do documento reprovada"| DOC_11
+  DOC_52 -.->|"Sem conexão ao enviar o documento"| DOC_12
+  DOC_52 -.->|"Envio acima de 20 s"| DOC_13
+  DOC_52 -.->|"Erro inesperado no envio"| DOC_14
+  DOC_55 -.->|"Validação do documento reprovada"| DOC_11
+  DOC_55 -.->|"Sem conexão ao enviar o documento"| DOC_12
+  DOC_55 -.->|"Envio acima de 20 s"| DOC_13
+  DOC_55 -.->|"Erro inesperado no envio"| DOC_14
+  DOC_49 -.->|"Sessão expirada no envio"| DOC_15
+  DOC_52 -.->|"Sessão expirada no envio"| DOC_15
+  DOC_55 -.->|"Sessão expirada no envio"| DOC_15
+  DOC_56 -->|"Abrir câmera ou Pular"| DOC_57
+  DOC_57 -->|"Voltar para a seleção"| DOC_01
+  DOC_57 -->|"Foto tirada"| DOC_58
+  DOC_58 -->|"Tirar outra foto ou Voltar"| DOC_57
+  DOC_58 -->|"Continuar"| DOC_24
+  DOC_58 -.->|"Validação do documento reprovada"| DOC_11
+  DOC_58 -.->|"Sem conexão ao enviar o documento"| DOC_12
+  DOC_58 -.->|"Envio acima de 20 s"| DOC_13
+  DOC_58 -.->|"Erro inesperado no envio"| DOC_14
+  DOC_58 -.->|"Sessão expirada no envio"| DOC_15
+  DOC_01 -->|"Fazer upload do documento"| DOC_65
+  DOC_65 -->|"Enviar documento"| DOC_10
+  DOC_65 -.->|"Sem conexão ao enviar o documento"| DOC_12
+  DOC_65 -.->|"Envio acima de 20 s"| DOC_13
+  DOC_65 -.->|"Erro inesperado no envio"| DOC_14
+  DOC_65 -.->|"Sessão expirada no envio"| DOC_15
+  DOC_59 -->|"Abrir câmera ou Pular"| DOC_60
+  DOC_60 -->|"Voltar para a seleção"| DOC_01
+  DOC_60 -->|"Foto tirada"| DOC_61
+  DOC_61 -->|"Tirar outra foto ou Voltar"| DOC_60
+  DOC_61 -->|"Continuar"| DOC_24
+  DOC_61 -.->|"Validação do documento reprovada"| DOC_11
+  DOC_61 -.->|"Sem conexão ao enviar o documento"| DOC_12
+  DOC_61 -.->|"Envio acima de 20 s"| DOC_13
+  DOC_61 -.->|"Erro inesperado no envio"| DOC_14
+  DOC_61 -.->|"Sessão expirada no envio"| DOC_15
+  DOC_01 -->|"Fazer upload do documento"| DOC_66
+  DOC_66 -->|"Enviar documento"| DOC_10
+  DOC_66 -.->|"Sem conexão ao enviar o documento"| DOC_12
+  DOC_66 -.->|"Envio acima de 20 s"| DOC_13
+  DOC_66 -.->|"Erro inesperado no envio"| DOC_14
+  DOC_66 -.->|"Sessão expirada no envio"| DOC_15
+  DOC_62 -->|"Abrir câmera ou Pular"| DOC_63
+  DOC_63 -->|"Voltar para a seleção"| DOC_01
+  DOC_63 -->|"Foto tirada"| DOC_64
+  DOC_64 -->|"Tirar outra foto ou Voltar"| DOC_63
+  DOC_64 -->|"Continuar"| DOC_24
+  DOC_64 -.->|"Validação do documento reprovada"| DOC_11
+  DOC_64 -.->|"Sem conexão ao enviar o documento"| DOC_12
+  DOC_64 -.->|"Envio acima de 20 s"| DOC_13
+  DOC_64 -.->|"Erro inesperado no envio"| DOC_14
+  DOC_64 -.->|"Sessão expirada no envio"| DOC_15
+  DOC_01 -->|"Fazer upload do documento"| DOC_67
+  DOC_67 -->|"Enviar documento"| DOC_10
+  DOC_67 -.->|"Sem conexão ao enviar o documento"| DOC_12
+  DOC_67 -.->|"Envio acima de 20 s"| DOC_13
+  DOC_67 -.->|"Erro inesperado no envio"| DOC_14
+  DOC_67 -.->|"Sessão expirada no envio"| DOC_15
+  DOC_11 -->|"Tentar novamente"| DOC_01
+  DOC_12 -->|"Tentar novamente"| DOC_01
+  DOC_13 -->|"Tentar novamente"| DOC_01
+  DOC_14 -->|"Tentar novamente"| DOC_01
+  BIO_07 -->|"Próxima etapa do tenant"| DEC_09
+  DEC_09 -->|"Não"| DEC_10
+  DEC_09 -->|"Sim · direcionamento direto pela API"| DEC_22
+  DEC_22 -->|"Sim · benefício aprovado e válido"| BEN_27
+  DEC_22 -->|"Não · sem benefício aprovado"| BEN_02
+  DEC_10 -.->|"Não"| BEN_01
+  DEC_10 -->|"Sim"| DEC_11
+  BEN_01 -->|"Comprar meia-entrada"| BEN_02
+  BEN_02 -->|"Estudante"| BEN_03
+  BEN_02 -->|"Pessoa com deficiência"| BEN_08
+  BEN_02 -->|"Jovem de baixa renda"| BEN_05
+  BEN_02 -->|"Professor"| BEN_09
+  BEN_02 -->|"Servidor da rede pública de ensino"| BEN_10
+  BEN_02 -->|"Aposentado"| BEN_13
+  BEN_03 -->|"Carteirinha Física"| BEN_15
+  BEN_03 -->|"Carteirinha Digital"| BEN_04
+  BEN_04 -->|"Continuar"| BEN_19
+  BEN_05 -->|"Capturar QR Code"| BEN_15
+  BEN_05 -.->|"Inserir código ID Jovem"| BEN_06
+  BEN_06 -->|"Continuar"| BEN_07
+  BEN_07 -->|"Continuar"| DEC_16
+  BEN_08 -->|"Continuar"| BEN_15
+  BEN_09 -->|"Tirar foto ou Fazer upload do documento"| BEN_11
+  BEN_10 -->|"Tirar foto ou Fazer upload do documento"| BEN_11
+  BEN_11 -->|"Continuar"| BEN_15
+  BEN_11 -->|"Continuar"| BEN_19
+  BEN_13 -->|"Continuar"| BEN_19
+  BEN_15 -->|"Continuar"| DEC_14
+  BEN_15 -->|"Continuar"| BEN_16
+  DEC_14 -->|"Sim"| BEN_17
+  DEC_14 -.->|"Não"| BEN_17
+  BEN_17 ==>|"QR Code lido"| DEC_15
+  DEC_15 -->|"Sim"| BEN_15
+  DEC_15 -.->|"Não · QR não lido na câmera"| BEN_17
+  BEN_16 -->|"Foto tirada"| BEN_18
+  BEN_18 -->|"Continuar"| DEC_16
+  BEN_19 -->|"Continuar"| BEN_20
+  BEN_20 -->|"Enviar documento"| BEN_21
+  BEN_20 -->|"Enviar documento"| BEN_21
+  BEN_21 -->|"Continuar"| DEC_16
+  DEC_16 -->|"Sim"| BEN_22
+  DEC_16 -.->|"Não"| DEC_17
+  DEC_17 -.->|"Sim"| BEN_26
+  DEC_17 -.->|"Não"| BEN_26
+  BEN_22 ==>|"Resposta do servidor"| DEC_18
+  DEC_18 -->|"Sim"| DEC_19
+  DEC_18 -->|"Ainda não, demorou mais de 20 s"| BEN_23
+  BEN_23 ==>|"Resultado pronto"| DEC_19
+  DEC_19 -.->|"Reprovada"| BEN_24
+  DEC_19 -->|"Aprovada"| DEC_20
+  DEC_20 -.->|"Não"| BEN_24
+  DEC_20 -->|"Sim"| DEC_21
+  DEC_21 -->|"Não"| BEN_23
+  DEC_21 -->|"Sim"| BEN_23
+  DEC_11 -->|"Sim"| DEC_13
+  DEC_11 -->|"Não"| DEC_12
+  DEC_13 -->|"Sim"| BEN_25
+  DEC_12 -.->|"Sim"| BEN_24
+  DEC_12 -->|"Não"| DEC_24
+  DEC_24 -->|"Sim"| BEN_30
+  DEC_24 -->|"Não"| BEN_23
+  BEN_30 -->|"Enviar novo comprovante"| BEN_02
+  BEN_25 -->|"Continuar"| BEN_01
+  DEC_22 -->|"Um por público"| BEN_27
+  BEN_27 -->|"Cadastro concluído"| BEN_28
+  BEN_28 ==>|"Fim da jornada"| DEC_23
+  DEC_23 -->|"Não · entrou pelo onboarding"| AREA_01
+  BEN_28 -->|"Resultado da análise"| BEN_29
   classDef gap stroke-dasharray: 5 5
 ```
 
@@ -643,8 +850,6 @@ _O diagrama omite as ligações de Voltar; elas estão na tabela abaixo._
 | E36 | BIO-05 | BIO-06 | Fim do bloqueio de 5 min | — | Automática (timer) |
 | E37 | BIO-05 | ENT-01 | Sair e continuar depois | — | Sair do fluxo |
 | E38 | BIO-06 | ENT-01 | Sair e continuar depois | — | Sair do fluxo |
-| E39 | BIO-07 | AREA-01 | 10 s ou Continuar agora | Provisório até existir a validação de benefícios | Automática (timer) |
-| E40 | BIO-07 | BEN-G1 | Próxima etapa definida pelo backend | — | Lacuna (a desenhar) |
 | E41 | AREA-01 | AREA-02 | Sino de notificações | — | Caminho alternativo |
 | E42 | AREA-01 | AJD-01 | Ajuda e atendimento | — | Caminho alternativo |
 | E43 | AREA-01 | AREA-03 | Menu › Segurança | — | Caminho alternativo |
@@ -829,7 +1034,6 @@ _O diagrama omite as ligações de Voltar; elas estão na tabela abaixo._
 | E605 | FAM-G2-0 | FAM-G2-CIN-1 | Tirar foto ou Fazer upload | CIN escolhida | Caminho principal |
 | E606 | FAM-G2-CIN-3 | FAM-G2-3 | Voltar | — | Voltar |
 | E607 | FAM-G2-CIN-3 | FAM-G2-5 | Foto tirada | Confirmação do verso | Caminho principal |
-| E800 | FAM-G2-5 | FAM-G2-1 | Salvar e continuar | Documento antes da facial; reutiliza BIO-01 sem mudanças | Caminho principal |
 | E608 | FAM-G2-0 | FAM-13 | Voltar | Se veio de FAM-13 | Voltar |
 | E609 | FAM-G2-0 | FAM-14 | Voltar | Se veio de FAM-14 | Voltar |
 | E610 | FAM-18 | ENT-01 | Entrar na minha conta | — | Caminho principal |
@@ -881,6 +1085,12 @@ _O diagrama omite as ligações de Voltar; elas estão na tabela abaixo._
 | E740 | REC-06 | REC-07 | Salvar senha | Os 4 requisitos cumpridos e senhas iguais | Caminho principal |
 | E741 | REC-06 | ENT-01 | Voltar | O código já foi usado: não volta a REC-04 | Voltar |
 | E742 | REC-07 | ENT-01 | Ir para o login | Sem login automático | Caminho principal |
+| E850 | CAD-09 | CAD-10 | Continuar | — | Caminho principal |
+| E851 | CAD-09 | CAD-08 | Voltar | — | Voltar |
+| E852 | CAD-10 | DOC-01 | Confirmar (carregando concluído) | Usuário brasileiro · 4 requisitos, confirmação igual e sem bloqueio | Caminho principal |
+| E853 | CAD-10 | DOC-02 | Confirmar (carregando concluído) | Usuário estrangeiro · 4 requisitos, confirmação igual e sem bloqueio | Caminho principal |
+| E854 | CAD-10 | CAD-09 | Voltar | — | Voltar |
+| E800 | FAM-G2-5 | FAM-G2-1 | Salvar e continuar | Documento antes da facial; reutiliza BIO-01 sem mudanças | Caminho principal |
 | E855 | DOC-01 | DOC-47 | CIN · Tirar foto do documento | CIN escolhido | Caminho principal |
 | E856 | DOC-47 | DOC-01 | Voltar no passo 1 | — | Voltar |
 | E857 | DOC-47 | DOC-48 | Abrir câmera ou Pular | — | Caminho principal |
@@ -920,11 +1130,6 @@ _O diagrama omite as ligações de Voltar; elas estão na tabela abaixo._
 | E903 | DOC-49 | DOC-15 | Sessão expirada no envio | Token de sessão inválido (CIN) | Erro ou nova tentativa |
 | E904 | DOC-52 | DOC-15 | Sessão expirada no envio | Token de sessão inválido (CNH) | Erro ou nova tentativa |
 | E905 | DOC-55 | DOC-15 | Sessão expirada no envio | Token de sessão inválido (RG) | Erro ou nova tentativa |
-| E850 | CAD-09 | CAD-10 | Continuar | — | Caminho principal |
-| E851 | CAD-09 | CAD-08 | Voltar | — | Voltar |
-| E852 | CAD-10 | DOC-01 | Confirmar (carregando concluído) | Usuário brasileiro · 4 requisitos, confirmação igual e sem bloqueio | Caminho principal |
-| E853 | CAD-10 | DOC-02 | Confirmar (carregando concluído) | Usuário estrangeiro · 4 requisitos, confirmação igual e sem bloqueio | Caminho principal |
-| E854 | CAD-10 | CAD-09 | Voltar | — | Voltar |
 | E906 | DOC-56 | DOC-49 | Voltar no passo 1 | — | Voltar |
 | E907 | DOC-56 | DOC-57 | Abrir câmera ou Pular | — | Caminho principal |
 | E908 | DOC-57 | DOC-56 | Voltar | — | Voltar |
@@ -986,3 +1191,75 @@ _O diagrama omite as ligações de Voltar; elas estão na tabela abaixo._
 | E964 | DOC-12 | DOC-01 | Tentar novamente | Brasileiro | Caminho alternativo |
 | E965 | DOC-13 | DOC-01 | Tentar novamente | Brasileiro | Caminho alternativo |
 | E966 | DOC-14 | DOC-01 | Tentar novamente | Brasileiro | Caminho alternativo |
+| E1001 | BIO-07 | DEC-09 | Próxima etapa do tenant | Palmeiras: benefícios é a etapa 4, logo depois da biometria. Ligação não desenhada no Figma; o nó de partida é "Usuário direcionado para o módulo de benefícios". O módulo também abre direto pela API (POST /v1/journeys, com originUrl e returnUrl) | Caminho principal |
+| E1002 | DEC-09 | DEC-10 | Não | O cliente não indicou um benefício específico | Caminho principal |
+| E1003 | DEC-09 | DEC-22 | Sim · direcionamento direto pela API | A API responde direto com benefit APPROVED quando o benefício já está aprovado e válido, sem abrir jornada nova | Caminho principal |
+| E1008 | DEC-22 | BEN-27 | Sim · benefício aprovado e válido | Meia-entrada já validada do público | Caminho principal |
+| E1009 | DEC-22 | BEN-02 | Não · sem benefício aprovado | Segue para a escolha da categoria | Caminho alternativo |
+| E1004 | DEC-10 | BEN-01 | Não | Sem conector no Figma | Lacuna (a desenhar) |
+| E1005 | DEC-10 | DEC-11 | Sim | Consulta o status do último benefício (aplica a regra de localidade do tenant) | Caminho principal |
+| E1006 | BEN-01 | BEN-02 | Comprar meia-entrada | Comprar inteira sai do módulo e termina o fluxo. Sem conector no Figma | Caminho principal |
+| E1010 | BEN-02 | BEN-03 | Estudante | — | Caminho principal |
+| E1011 | BEN-02 | BEN-08 | Pessoa com deficiência | — | Caminho principal |
+| E1012 | BEN-02 | BEN-05 | Jovem de baixa renda | — | Caminho principal |
+| E1013 | BEN-02 | BEN-09 | Professor | — | Caminho principal |
+| E1014 | BEN-02 | BEN-10 | Servidor da rede pública de ensino | — | Caminho principal |
+| E1015 | BEN-02 | BEN-13 | Aposentado | Só aposentado pelo INSS; outros tipos de aposentadoria ficam fora. Sem tela de escolha da origem | Caminho principal |
+| E1020 | BEN-03 | BEN-15 | Carteirinha Física | Tutorial do QR Code da carteirinha (2643:32119). O passo a passo da física, com selfie, saiu do fluxo | Caminho principal |
+| E1021 | BEN-03 | BEN-04 | Carteirinha Digital | Variante digital | Caminho alternativo |
+| E1023 | BEN-04 | BEN-19 | Continuar | Digital: tutorial do upload | Caminho principal |
+| E1030 | BEN-05 | BEN-15 | Capturar QR Code | Tutorial do QR Code do ID Jovem | Caminho principal |
+| E1031 | BEN-05 | BEN-06 | Inserir código ID Jovem | Sem conector no Figma | Lacuna (a desenhar) |
+| E1032 | BEN-06 | BEN-07 | Continuar | — | Caminho principal |
+| E1033 | BEN-07 | DEC-16 | Continuar | Código preenchido | Caminho principal |
+| E1040 | BEN-08 | BEN-15 | Continuar | Dados do laudo preenchidos: tutorial "Abra o laudo médico" | Caminho principal |
+| E1050 | BEN-09 | BEN-11 | Tirar foto ou Fazer upload do documento | CNDB, carteira funcional ou holerite; cada um tem duas versões do formulário (foto e upload) | Caminho principal |
+| E1051 | BEN-10 | BEN-11 | Tirar foto ou Fazer upload do documento | Carteira funcional ou holerite (holerite só tem foto) | Caminho principal |
+| E1052 | BEN-11 | BEN-15 | Continuar | Foto: tutorial do holerite ou da carteira funcional | Caminho principal |
+| E1053 | BEN-11 | BEN-19 | Continuar | Upload: tutorial do upload | Caminho alternativo |
+| E1054 | BEN-13 | BEN-19 | Continuar | Envio do PDF oficial da carta de concessão do INSS | Caminho principal |
+| E1060 | BEN-15 | DEC-14 | Continuar | Tutorial do QR Code | Caminho principal |
+| E1061 | BEN-15 | BEN-16 | Continuar | Tutorial de foto do documento ou da carteirinha | Caminho principal |
+| E1062 | DEC-14 | BEN-17 | Sim | Scanner lendo | Caminho principal |
+| E1063 | DEC-14 | BEN-17 | Não | Aviso de rede no scanner | Erro ou nova tentativa |
+| E1064 | BEN-17 | DEC-15 | QR Code lido | — | Automática (timer) |
+| E1065 | DEC-15 | BEN-15 | Sim | Estudante: tutorial da foto da carteirinha | Caminho principal |
+| E1066 | DEC-15 | BEN-17 | Não · QR não lido na câmera | Nova tentativa na própria câmera. A reprovação por QR não identificado vem do backend, depois do envio (DEC-19) | Erro ou nova tentativa |
+| E1067 | BEN-16 | BEN-18 | Foto tirada | Documento enquadrado; a captura leva à conferência (só foto: câmera) | Caminho principal |
+| E1068 | BEN-18 | BEN-16 | Tirar outra foto | — | Voltar |
+| E1069 | BEN-18 | DEC-16 | Continuar | — | Caminho principal |
+| E1070 | BEN-19 | BEN-20 | Continuar | Depois de escolher o arquivo na galeria do celular | Caminho principal |
+| E1071 | BEN-20 | BEN-21 | Enviar documento | Documento de identidade | Caminho principal |
+| E1072 | BEN-20 | BEN-21 | Enviar documento | Carteirinha digital (PDF oficial): conferência do arquivo, nunca da foto | Caminho alternativo |
+| E1073 | BEN-21 | BEN-20 | Enviar outro arquivo | — | Voltar |
+| E1074 | BEN-21 | DEC-16 | Continuar | — | Caminho principal |
+| E1080 | DEC-16 | BEN-22 | Sim | — | Caminho principal |
+| E1081 | DEC-16 | DEC-17 | Não | — | Erro ou nova tentativa |
+| E1082 | DEC-17 | BEN-26 | Sim | Erro de conexão | Erro ou nova tentativa |
+| E1083 | DEC-17 | BEN-26 | Não | Erro inesperado | Erro ou nova tentativa |
+| E1084 | BEN-22 | DEC-18 | Resposta do servidor | — | Automática (timer) |
+| E1085 | DEC-18 | DEC-19 | Sim | — | Caminho principal |
+| E1086 | DEC-18 | BEN-23 | Ainda não, demorou mais de 20 s | Fica em "Avaliando as informações preenchidas..." até o resultado aparecer ali; o resultado também vai por e-mail, SMS e webhook | Caminho alternativo |
+| E1093 | BEN-23 | DEC-19 | Resultado pronto | Variante processando: o resultado aparece na própria tela | Automática (timer) |
+| E1087 | DEC-19 | BEN-24 | Reprovada | Falha na validação do documento estudantil | Erro ou nova tentativa |
+| E1088 | DEC-19 | DEC-20 | Aprovada | — | Caminho principal |
+| E1089 | DEC-20 | BEN-24 | Não | Benefício reprovado com vários motivos | Erro ou nova tentativa |
+| E1090 | DEC-20 | DEC-21 | Sim | — | Caminho principal |
+| E1091 | DEC-21 | BEN-23 | Não | Em análise após a captura | Caminho principal |
+| E1092 | DEC-21 | BEN-23 | Sim | Já existe validação em andamento | Caminho alternativo |
+| E1100 | DEC-11 | DEC-13 | Sim | — | Caminho principal |
+| E1101 | DEC-11 | DEC-12 | Não | — | Caminho alternativo |
+| E1102 | DEC-13 | BEN-25 | Sim | — | Caminho principal |
+| E1103 | DEC-12 | BEN-24 | Sim | Resposta da consulta: reprovado | Erro ou nova tentativa |
+| E1104 | DEC-12 | DEC-24 | Não | Resposta da consulta: não reprovado | Caminho alternativo |
+| E1105 | DEC-24 | BEN-30 | Sim | Validade do benefício acabou (status expirado) | Caminho principal |
+| E1106 | DEC-24 | BEN-23 | Não | Resposta da consulta: em análise | Caminho alternativo |
+| E1107 | BEN-30 | BEN-02 | Enviar novo comprovante | Volta à escolha da categoria (o protótipo não guarda a categoria anterior) | Caminho principal |
+| E1110 | BEN-25 | BEN-01 | Continuar | Fecha a validação cadastral; aqui a pessoa escolhe comprar inteira (termina o fluxo) ou meia-entrada (BEN-02) | Caminho principal |
+| E1111 | DEC-22 | BEN-27 | Um por público | Estudante, Idoso, PCD, Professor, ID Jovem, Servidor e Aposentado | Caminho principal |
+| E1112 | BEN-27 | BEN-28 | Cadastro concluído | A API já responde benefit APPROVED, sem abrir jornada nova: não há o que validar | Caminho principal |
+| E1113 | BEN-28 | DEC-23 | Fim da jornada | — | Automática (timer) |
+| E1115 | DEC-23 | AREA-01 | Não · entrou pelo onboarding | Vai para a área do cliente | Caminho principal |
+| E1114 | BEN-28 | BEN-29 | Resultado da análise | Aprovado ou reprovado: SMS ao usuário | Caminho alternativo |
+| E1120 | BEN-24 | BEN-02 | Tentar novamente | Volta à escolha da categoria: o protótipo não guarda o comprovante anterior (ver BEN-24) | Voltar |
+| E1121 | BEN-26 | BEN-20 | Tentar novamente | Erro de sistema refaz o envio do mesmo arquivo; o hub leva ao upload | Voltar |

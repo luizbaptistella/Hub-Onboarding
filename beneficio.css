@@ -1,0 +1,52 @@
+/* Telas de validação de benefício do hub (BEN-01 em diante, meia-entrada).
+   Só layout das páginas e das peças fora do DS. Os componentes do DS vêm de ds/bundle.css e não são alterados aqui.
+   Reusa a moldura .est-* de acesso.css. */
+
+/* Lista de categorias e de tipos de ingresso */
+.ben-options { display: flex; flex-direction: column; gap: var(--space-stack-related); }
+.ben-note { display: flex; gap: var(--space-200); align-items: flex-start; padding: var(--space-200) var(--space-300); border-radius: var(--radius-md, 6px); background: var(--bg-subtle, #eeeef0); color: var(--text-subtle, #55555f); font: 400 14px/20px var(--font-body); }
+.ben-note .po-icon { flex: none; font-size: 20px; }
+
+/* Ingresso: dois cartões grandes (inteira e meia-entrada) */
+.ben-ticket { display: flex; flex-direction: column; gap: var(--space-200); padding: var(--space-300); border-radius: var(--radius-lg, 8px); border: 1px solid var(--border-default); background: var(--bg-surface); }
+.ben-ticket-bold { background: var(--bg-brand-bold, #00522e); border-color: transparent; color: var(--text-on-brand, #fff); }
+.ben-ticket-bold .ben-ticket-title, .ben-ticket-bold .ben-ticket-text { color: inherit; }
+.ben-ticket-kicker { font: 800 12px/16px var(--font-body); letter-spacing: .08em; text-transform: uppercase; color: #c9ff63; margin: 0; }
+.ben-ticket-title { font: 700 28px/32px var(--font-body); margin: 0; color: var(--text-brand, #02472a); }
+.ben-ticket-text { font: 400 14px/20px var(--font-body); margin: 0; color: var(--text-subtle, #55555f); }
+
+/* Banner da meia-entrada validada */
+.ben-banner { display: flex; flex-direction: column; gap: var(--space-200); padding: var(--space-400) var(--space-300); border-radius: var(--radius-lg, 12px); background: var(--bg-brand-bold, #00522e); color: #fff; }
+.ben-banner-badge { align-self: flex-start; padding: 2px 10px; border-radius: 6px; background: #aff062; color: #0b3d22; font: 800 12px/18px var(--font-body); letter-spacing: .06em; }
+.ben-banner-who { margin: 0; font: 800 36px/40px var(--font-body); text-transform: uppercase; }
+.ben-banner-pct { margin: 0; font: 800 56px/56px var(--font-body); color: #aff062; }
+.ben-banner-pct small { font-size: 28px; }
+.ben-banner-text { margin: 0; font: 400 14px/20px var(--font-body); }
+
+/* Motivos da reprovação e linhas de apoio */
+.ben-motivos { display: flex; flex-direction: column; gap: 8px; font: 400 14px/20px var(--font-body); color: var(--text-default); }
+.ben-motivos-title { margin: 0; font-weight: 600; }
+.ben-motivos ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; }
+
+/* Campo de rádio em linha (esfera do órgão) */
+.ben-field { display: flex; flex-direction: column; gap: var(--space-stack-section); }
+
+/* SMS do resultado: mock do sistema, não implementar */
+.ben-sms-text { margin: 0 0 8px; }
+.ben-sms-text:last-of-type { margin-bottom: 0; }
+
+/* Regras de layout que as telas de documento (estrangeiro) trazem inline no screen.html e que acesso.css não tem. */
+/* Tutorial ocupa a altura da tela e o botão do passo fica no rodapé (layout da página; o componente do DS não muda). */
+.est-device > .po-tutorial-carousel, .po-tutorial-carousel .po-tutorial-slide, .po-tutorial-carousel .po-tutorial, .po-tutorial-carousel .po-tutorial-body { flex: 1 1 auto; }
+.po-tutorial-carousel .po-tutorial-body > .po-btn { margin-top: auto; }
+/* Prévia da foto: estica entre o título e os botões. */
+.est-photo { flex: 1 1 auto; min-height: 0; display: flex; }
+.est-photo > * { flex: 1 1 auto; height: 100%; }
+/* Câmera: ocupa a altura da tela abaixo da barra de status; a foto faz o papel do vídeo. */
+.est-statusbar-dark { background: var(--camera-bg); color: var(--camera-fg); }
+.est-device-camera { height: 812px; min-height: 0; background: var(--camera-bg); }
+.est-device-camera > .po-camera { flex: 1 1 auto; min-height: 0; }
+.est-camera-feed { cursor: pointer; }
+/* Tela de status: barra de status branca sobre o verde da marca. */
+.est-statusbar-light { background: transparent; color: #ffffff; }
+.est-device > .po-status-screen { flex: 1 1 auto; }

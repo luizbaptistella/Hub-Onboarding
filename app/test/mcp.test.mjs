@@ -1,6 +1,10 @@
 import { test, before, after } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { createApp } from '../src/server.mjs';
+
+// As contagens vêm do handoff atual: ele cresce a cada leva de telas (ex.: BEN-01 a BEN-27).
+const flow = JSON.parse(readFileSync(new URL('../../handoff/flow.json', import.meta.url), 'utf8'));
 
 const TOKEN = 'token-mcp-teste-123';
 const PASSWORD = 'senha-mcp-teste-123';
@@ -50,7 +54,9 @@ test('/mcp responde initialize, lista ferramentas e chama hub_info com o token',
 
   const call = await rpc({ jsonrpc: '2.0', id: 3, method: 'tools/call', params: { name: 'hub_info', arguments: {} } });
   assert.equal(call.json.result.isError, undefined);
-  assert.match(call.json.result.content[0].text, /135/);
+  const info = JSON.parse(call.json.result.content[0].text);
+  assert.equal(info.screens, flow.nodes.length);
+  assert.equal(info.edges, flow.edges.length);
 });
 
 test('/mcp rejeita método não suportado sem derrubar o servidor', async () => {

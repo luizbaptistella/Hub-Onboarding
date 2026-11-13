@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Componentes do DS · render</title>
-<!-- Renderiza componentes reais do DS Palmeiras · Onboarding (ds/bundle.js, copiado do artefato do DS) com as props de uma tela.
-     Usado pela ficha técnica do hub: window.dsRender(itens, opções). -->
+<!-- Renderiza componentes reais de um design system do hub com as props de uma tela.
+     Uso: ds-render.html?ds=<id>. Bundle, CSS e nome do namespace vêm de /api/design-systems/<id>/preview.
+     Depois de carregar, expõe window.dsRender(itens, opções); window.dsReady indica que está pronto
+     e window.dsError traz o motivo quando não há prévia para o id. -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto:wght@400;500&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block">
-<link rel="stylesheet" href="design-system/tokens-onboarding.css">
-<link rel="stylesheet" href="ds/bundle.css">
 <style>
   html, body { margin: 0 !important; padding: 0 !important; background: var(--bg-page, #f8f9fa); color: var(--text-default, inherit); font-family: "Inter", system-ui, sans-serif; }
   #root { display: flex; flex-direction: column; gap: 14px; padding: 12px; }
@@ -23,11 +23,10 @@
 <div id="root"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
-<script src="ds/bundle.js"></script>
 <script>
 (function () {
   "use strict";
-  var h = React.createElement, root = null;
+  var h = React.createElement, root = null, namespace = null;
   var Boundary = (function () {
     function B(p) { React.Component.call(this, p); this.state = { error: null }; }
     B.prototype = Object.create(React.Component.prototype);
@@ -47,9 +46,9 @@
   // itens: [{ key, label, component, props, width }]
   window.dsRender = function (items, opts) {
     opts = opts || {};
-    // Tema de cor (palmeiras, palmeiras-dark, flamengo, flamengo-dark): os blocos [data-theme] de tokens-onboarding.css trocam as cores.
+    // Tema de cor: os blocos [data-theme] do CSS do DS trocam as cores. Cada DS define os seus.
     if (opts.theme) document.documentElement.setAttribute("data-theme", opts.theme);
-    var P = window.PalmeirasOnboarding;
+    var P = namespace && window[namespace];
     if (!root) root = ReactDOM.createRoot(document.getElementById("root"));
     var cells = items.map(function (it, i) {
       var C = P && P[it.component];
@@ -63,7 +62,46 @@
     root.render(h(React.Fragment, null, cells));
     return new Promise(function (res) { requestAnimationFrame(function () { requestAnimationFrame(function () { res(document.body.scrollHeight); }); }); });
   };
-  window.dsReady = Boolean(window.PalmeirasOnboarding && window.React && window.ReactDOM);
+  window.dsReady = false;
+  window.dsError = null;
+
+  function fail(msg) {
+    window.dsError = msg;
+    var box = document.createElement("div");
+    box.className = "err";
+    box.textContent = msg;
+    document.getElementById("root").replaceChildren(box);
+  }
+  function loadScript(src) {
+    return new Promise(function (ok, bad) {
+      var s = document.createElement("script");
+      s.src = src;
+      s.onload = ok;
+      s.onerror = function () { bad(new Error("Não carregou " + src)); };
+      document.head.appendChild(s);
+    });
+  }
+
+  var id = new URLSearchParams(location.search).get("ds") || "";
+  fetch("/api/design-systems/" + encodeURIComponent(id) + "/preview", { credentials: "same-origin" })
+    .then(function (r) {
+      if (!r.ok) throw new Error("Design system " + (id || "(sem id)") + " sem prévia (" + r.status + ").");
+      return r.json();
+    })
+    .then(function (cfg) {
+      cfg.styles.forEach(function (href) {
+        var l = document.createElement("link");
+        l.rel = "stylesheet";
+        l.href = href;
+        document.head.appendChild(l);
+      });
+      return loadScript(cfg.script).then(function () {
+        if (!window[cfg.namespace]) throw new Error("O bundle de " + id + " não expôs " + cfg.namespace + ".");
+        namespace = cfg.namespace;
+        window.dsReady = true;
+      });
+    })
+    .catch(function (err) { fail(String(err && err.message || err)); });
 })();
 </script>
 </body>

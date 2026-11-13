@@ -23,6 +23,6 @@ O git é a fonte única. O hub só lê e mostra o que já está nele, em dois lu
 | Variável | Para quê |
 |---|---|
 | `GITHUB_TOKEN` | Token *fine-grained*, só neste repositório: *Contents* e *Pull requests*. Leitura basta para o histórico e a aba Em validação; as propostas do modo de edição (ver `handoff/PROPOSTAS.md`) precisam de escrita. Sem ele, o hub usa o git local, que não conhece PRs. |
-| `GITHUB_REPO` | `dono/repositório`. Padrão: `luizbaptistella/Hub-Onboarding`. |
+| `GITHUB_REPO` | `dono/repositório`. No Render: `ellena-ai/ellena-product-hub` (definido no `render.yaml`). Sem a variável, o hub usa o remote `origin` do git local. |
 
 O token fica só no servidor; a interface recebe apenas título, autor, datas, links e códigos de tela.

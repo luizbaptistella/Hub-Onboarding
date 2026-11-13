@@ -357,32 +357,41 @@ async function renderDocs() {
   );
 }
 
-// ── Design System: tokens, componentes e regras (dados de /api/design-system) ──
+// ── Design systems: um por vez, escolhido no seletor (API /api/design-systems) ──
 
-let dsData = null;
-const loadDs = async () => (dsData ??= await api('/api/design-system'));
 const DS_TABS = [['tokens', 'Tokens'], ['componentes', 'Componentes'], ['regras', 'Regras']];
+const DS_TAB_KEYS = DS_TABS.map(([key]) => key);
+let dsIndex = null; // { default, designSystems: [resumo de cada DS] }
+const dsCache = new Map(); // id → DS completo (tokens, componentes, regras e prévia)
+const loadDsIndex = async () => (dsIndex ??= await api('/api/design-systems'));
+const loadDs = async (id) => {
+  if (!dsCache.has(id)) dsCache.set(id, await api(`/api/design-systems/${encodeURIComponent(id)}`));
+  return dsCache.get(id);
+};
 // Cor só vai para o estilo se for um valor de cor válido; o resto do texto nunca vira HTML.
 const COLOR_VALUE = /^(#[0-9a-f]{3,8}|rgba?\(|hsla?\()/i;
 
-// Tema de cor do DS (Palmeiras ou Flamengo, claro ou escuro): vale para os tokens e para as prévias. Fica no navegador.
-const DS_THEME_KEY = 'ds-tema';
-let dsTheme = (() => { try { return localStorage.getItem(DS_THEME_KEY) || 'palmeiras'; } catch { return 'palmeiras'; } })();
-function setDsTheme(id) {
-  dsTheme = id;
-  try { localStorage.setItem(DS_THEME_KEY, id); } catch { /* sem armazenamento: a escolha vale só nesta página */ }
+// Tema de cor de cada DS (ex.: Palmeiras ou Flamengo, claro ou escuro). Fica no navegador, guardado por DS.
+const themeKey = (id) => `ds-tema:${id}`;
+function themeOf(ds) {
+  let saved = null;
+  try { saved = localStorage.getItem(themeKey(ds.id)); } catch { /* sem armazenamento: vale o padrão */ }
+  return (ds.tokens.themes ?? []).some((t) => t.id === saved) ? saved : ds.defaultTheme;
+}
+function setThemeOf(ds, id) {
+  try { localStorage.setItem(themeKey(ds.id), id); } catch { /* sem armazenamento: a escolha vale só nesta página */ }
 }
 // Cópia dos tokens com o valor resolvido do tema escolhido.
-function tokensForTheme(tokens) {
-  const values = tokens.themes?.find((t) => t.id === dsTheme)?.values ?? {};
+function tokensForTheme(tokens, theme) {
+  const values = tokens.themes?.find((t) => t.id === theme)?.values ?? {};
   return { ...tokens, groups: tokens.groups.map((g) => ({ ...g, items: g.items.map((t) => {
     const v = values[t.name.slice(2)];
     return v && v !== t.resolved ? { ...t, resolved: v } : t;
   }) })) };
 }
-function themeBar(tokens, onPick) {
-  return el('div', { class: 'ds-themes', role: 'group', 'aria-label': 'Tema de cor do design system' },
-    (tokens.themes ?? []).map((t) => el('button', { type: 'button', 'aria-pressed': String(t.id === dsTheme), onclick: () => onPick(t.id) }, t.name)));
+function themeBar(ds, current, onPick) {
+  return el('div', { class: 'ds-themes', role: 'group', 'aria-label': `Tema de cor de ${ds.name}` },
+    (ds.tokens.themes ?? []).map((t) => el('button', { type: 'button', 'aria-pressed': String(t.id === current), onclick: () => onPick(t.id) }, t.name)));
 }
 
 // Esconde os itens que não contêm o texto (e os grupos que ficam vazios).
@@ -394,18 +403,18 @@ function filterItems(root, q, groupSelector) {
   }
 }
 
-// Monta o ds-render.html (React + bundle do DS) num iframe. Resolve com a altura do conteúdo.
-function mountRender(frame, items, opts) {
+// Monta o ds-render.html do DS indicado (?ds=<id>) num iframe. Resolve com a altura do conteúdo.
+function mountRender(frame, ctx, items, opts) {
   return new Promise((resolve, reject) => {
     frame.addEventListener('load', async () => {
       const w = frame.contentWindow;
-      for (let t = 0; t < 50 && !(w && w.dsReady); t++) await new Promise((r) => setTimeout(r, 100));
-      if (!w || !w.dsReady) return reject(new Error('DS não carregou'));
-      const h = await w.dsRender(items, { ...opts, theme: dsTheme });
+      for (let t = 0; t < 100 && w && !w.dsReady && !w.dsError; t++) await new Promise((r) => setTimeout(r, 100));
+      if (!w || !w.dsReady) return reject(new Error(w?.dsError || 'DS não carregou'));
+      const h = await w.dsRender(items, { ...opts, theme: ctx.theme });
       frame.style.height = `${h + 4}px`;
       resolve(h);
     }, { once: true });
-    frame.src = '/hub/ds-render.html';
+    frame.src = `/hub/ds-render.html?ds=${encodeURIComponent(ctx.ds.id)}`;
   });
 }
 
@@ -441,20 +450,21 @@ function tokensView(tokens) {
 }
 
 // ── Componentes: barra lateral com miniaturas + canvas/documentação (estilo Storybook) ──
+// Só quando o DS tem prévia (ctx.ds.preview). Sem prévia, a aba lista os componentes por categoria (catalogueView).
 
 const usageOf = (c) => (c.instances == null ? 'sem uso mapeado' : `${c.screens} tela(s) · ${c.instances} instância(s)`);
 
 // Miniatura: primeiro exemplo do componente, reduzido por CSS. Carrega só quando entra na tela.
-function thumb(c) {
-  const ex = c.examples[0];
+function thumb(ctx, c) {
+  const ex = c.examples?.[0];
   if (!c.inBundle || !ex) return el('span', { class: 'sb-thumb' }, noPreview());
   const frame = el('iframe', { class: 'sb-frame', title: `Miniatura de ${c.name}`, tabindex: '-1', 'aria-hidden': 'true', loading: 'lazy' });
-  mountRender(frame, [{ key: 0, label: '', component: c.name, props: ex.props, width: 300 }], { captions: false })
+  mountRender(frame, ctx, [{ key: 0, label: '', component: c.name, props: ex.props, width: 300 }], { captions: false })
     .catch(() => frame.replaceWith(noPreview()));
   return el('span', { class: 'sb-thumb' }, frame);
 }
 
-function sidebar(components, selected, mode) {
+function sidebar(ctx, components, selected, mode) {
   const suffix = mode === 'docs' ? '/docs' : '';
   const search = el('input', { type: 'search', class: 'sb-search', placeholder: 'Buscar componente', 'aria-label': 'Buscar componente' });
   const list = el('nav', { class: 'sb-list', 'aria-label': 'Componentes do DS' });
@@ -464,21 +474,21 @@ function sidebar(components, selected, mode) {
     list.append(el('div', { class: 'sb-group' }, el('div', { class: 'sb-cat' }, cat),
       items.map((c) => el('a', {
         class: 'sb-item',
-        href: `#/ds/componentes/${encodeURIComponent(c.name)}${suffix}`,
+        href: `#/ds/${ctx.ds.id}/componentes/${encodeURIComponent(c.name)}${suffix}`,
         'data-search': c.name.toLowerCase(),
         'aria-current': c.name === selected.name ? 'page' : null,
-      }, thumb(c), el('span', { class: 'sb-name' }, c.name)))));
+      }, thumb(ctx, c), el('span', { class: 'sb-name' }, c.name)))));
   }
   search.addEventListener('input', () => filterItems(list, search.value.trim().toLowerCase(), '.sb-group'));
   return el('aside', { class: 'sb-side' }, search, list);
 }
 
-function canvasView(c) {
+function canvasView(ctx, c) {
   if (!c.inBundle) return el('p', { class: 'muted' }, 'Este componente não está no bundle do DS. Veja a documentação.');
-  if (!c.examples.length) return el('p', { class: 'muted' }, 'Sem exemplos renderizáveis. Veja a documentação.');
+  if (!c.examples?.length) return el('p', { class: 'muted' }, 'Sem exemplos renderizáveis. Veja a documentação.');
   const width = Math.max(260, Math.min(343, (view.clientWidth || 375) - 48));
   const frame = el('iframe', { class: 'ds-frame', title: `Canvas de ${c.name}` });
-  mountRender(frame, c.examples.map((ex, i) => ({ key: i, label: ex.label, component: c.name, props: ex.props, width })), { captions: true })
+  mountRender(frame, ctx, c.examples.map((ex, i) => ({ key: i, label: ex.label, component: c.name, props: ex.props, width })), { captions: true })
     .catch(() => frame.replaceWith(el('p', { class: 'muted' }, 'Prévia indisponível: o React ou o bundle do DS não carregou.')));
   return el('div', { class: 'sb-canvas' }, frame);
 }
@@ -499,18 +509,29 @@ function docsView(c) {
     c.sections.map((s) => rulesSection(s.title, s.blocks.map(docBlock))));
 }
 
-function componentsStory(components, name, mode) {
+function componentsStory(ctx, components, name, mode) {
   const selected = components.items.find((c) => c.name === name) ?? components.items[0];
   const head = el('header', { class: 'sb-head' },
     el('div', {}, el('h2', { class: 'sb-title' }, selected.name), el('p', { class: 'sub' }, `${selected.category} · ${usageOf(selected)}`)),
     selected.jsx ? el('code', { class: 'sb-jsx' }, selected.jsx) : null);
   const modes = el('nav', { class: 'tabs' }, [['Canvas', ''], ['Documentação', '/docs']].map(([label, suffix]) => el('a', {
-    href: `#/ds/componentes/${encodeURIComponent(selected.name)}${suffix}`,
+    href: `#/ds/${ctx.ds.id}/componentes/${encodeURIComponent(selected.name)}${suffix}`,
     'aria-current': (suffix === '/docs') === (mode === 'docs') ? 'page' : null,
   }, label)));
   return el('div', { class: 'sb' },
-    sidebar(components, selected, mode),
-    el('section', { class: 'sb-main' }, head, modes, mode === 'docs' ? docsView(selected) : canvasView(selected)));
+    sidebar(ctx, components, selected, mode),
+    el('section', { class: 'sb-main' }, head, modes, mode === 'docs' ? docsView(selected) : canvasView(ctx, selected)));
+}
+
+// Componentes sem prévia: lista por categoria, com o arquivo de origem. Filtrável pelo campo da página.
+function catalogueView(components) {
+  return el('div', { class: 'ds-body' }, components.categories.map((cat) => {
+    const items = components.items.filter((i) => i.category === cat);
+    return el('details', { class: 'ds-group', open: true },
+      el('summary', {}, el('span', {}, cat), el('span', { class: 'count' }, String(items.length))),
+      el('div', { class: 'bo-comps' }, items.map((i) => el('div', { class: 'bo-comp', 'data-search': `${i.name} ${i.file ?? ''}`.toLowerCase() },
+        el('code', {}, i.name), el('span', { class: 'muted small' }, i.file ?? '')))));
+  }));
 }
 
 // ── Regras ─────────────────────────────────────────────────────────────
@@ -519,55 +540,81 @@ function rulesSection(title, content) {
   return el('section', { class: 'ds-section' }, el('h2', { class: 'lane' }, title), content);
 }
 
+// Os títulos das três seções vêm do registro do DS (rules.labels), porque cada DS fala de um jeito.
 function rulesView(rules) {
   const none = el('p', { class: 'muted' }, 'Nenhuma.');
+  const labels = rules.labels ?? {};
   return el('div', { class: 'ds-body' },
-    rulesSection('Convenções do handoff', rules.conventions.length
+    rulesSection(labels.conventions ?? 'Convenções', rules.conventions.length
       ? el('ul', { class: 'plain' }, rules.conventions.map((t) => el('li', { 'data-search': t.toLowerCase() }, t)))
       : none),
-    rulesSection('Pontos de atenção do DS', rules.attention.length
+    rulesSection(labels.attention ?? 'Pontos de atenção', rules.attention.length
       ? rules.attention.map((a) => el('div', { class: 'rule', 'data-search': `${a.title} ${a.body}`.toLowerCase() },
         el('span', { class: 'rule-n' }, String(a.n)),
         el('div', {}, a.title ? el('strong', {}, a.title) : null, el('div', { class: 'muted' }, a.body))))
       : none),
-    rulesSection('Decisões do fluxo', rules.decisions.length
+    rulesSection(labels.decisions ?? 'Decisões', rules.decisions.length
       ? rules.decisions.map((d) => el('div', { class: 'rule', 'data-search': `${d.id} ${d.text}`.toLowerCase() },
         el('code', { class: 'rule-n code' }, d.id), el('div', {}, d.text)))
       : none));
 }
 
-async function renderDesignSystem(tab, componentName, mode) {
+// ── Página do Design System: seletor de DS, abas e conteúdo do DS escolhido ──
+
+async function renderDesignSystem(dsId, tab, componentName, docs) {
   view.replaceChildren(el('p', { class: 'muted' }, 'Carregando…'));
-  let ds;
+  let index, ds;
   try {
-    ds = await loadDs();
+    index = await loadDsIndex();
+    const id = dsId ?? index.default;
+    if (!index.designSystems.some((d) => d.id === id)) {
+      view.replaceChildren(el('h1', {}, 'Design System'), el('p', { class: 'error' }, `Design system não encontrado: ${id}`),
+        el('p', {}, el('a', { href: `#/ds/${index.default}` }, 'Abrir o design system padrão')));
+      return;
+    }
+    ds = await loadDs(id);
   } catch (err) {
     view.replaceChildren(el('p', { class: 'error' }, err.message));
     return;
   }
+  const ctx = { ds, theme: themeOf(ds) };
   const counts = {
     tokens: ds.tokens.total,
     componentes: ds.components.total,
     regras: ds.rules.conventions.length + ds.rules.attention.length + ds.rules.decisions.length,
   };
-  const current = DS_TABS.some(([key]) => key === tab) ? tab : 'tokens';
+  const current = DS_TAB_KEYS.includes(tab) ? tab : 'tokens';
+  const storybook = current === 'componentes' && Boolean(ds.preview);
+  const mode = docs ? 'docs' : 'canvas';
   const body = el('div', {});
-  const filter = el('input', { type: 'search', class: 'ds-filter', placeholder: 'Filtrar tokens por nome ou valor', 'aria-label': 'Filtrar tokens' });
+  const filter = el('input', { type: 'search', class: 'ds-filter', placeholder: 'Filtrar tokens, componentes e regras', 'aria-label': 'Filtrar' });
   filter.addEventListener('input', () => filterItems(body, filter.value.trim().toLowerCase(), '.ds-group'));
 
-  if (current === 'componentes') body.append(componentsStory(ds.components, componentName, mode === 'docs' ? 'docs' : 'canvas'));
+  if (current === 'componentes') body.append(ds.preview ? componentsStory(ctx, ds.components, componentName, mode) : catalogueView(ds.components));
   else if (current === 'regras') body.append(rulesView(ds.rules));
-  else body.append(tokensView(tokensForTheme(ds.tokens)));
+  else body.append(tokensView(tokensForTheme(ds.tokens, ctx.theme)));
 
-  view.replaceChildren(...[
+  const select = el('select', { 'aria-label': 'Escolher design system', onchange: (e) => { location.hash = `#/ds/${e.target.value}/${current}`; } },
+    index.designSystems.map((d) => el('option', { value: d.id }, d.name)));
+  select.value = ds.id;
+
+  view.replaceChildren(
     el('h1', {}, 'Design System'),
-    el('p', { class: 'sub' }, `Palmeiras · Onboarding${ds.tokens.version ? ` · DS publicado ${ds.tokens.version}` : ''}`),
-    el('nav', { class: 'tabs' }, DS_TABS.map(([key, label]) => el('a', { href: `#/ds/${key}`, 'aria-current': key === current ? 'page' : null },
-      label, el('span', { class: 'count' }, String(counts[key]))))),
-    themeBar(ds.tokens, (id) => { setDsTheme(id); renderDesignSystem(tab, componentName, mode); }),
-    current === 'tokens' ? filter : null,
+    el('p', { class: 'sub' }, [ds.name, ds.version ? `DS publicado ${ds.version}` : null].filter(Boolean).join(' · ')),
+    el('label', { class: 'ds-switch' }, el('span', {}, 'Design system'), select),
+    el('nav', { class: 'tabs' }, DS_TABS.map(([key, label]) => el('a', { href: `#/ds/${ds.id}/${key}`, 'aria-current': key === current ? 'page' : null },
+      label, counts[key] == null ? null : el('span', { class: 'count' }, String(counts[key]))))),
+    ctx.ds.tokens.themes?.length ? themeBar(ds, ctx.theme, (id) => { setThemeOf(ds, id); renderDesignSystem(ds.id, current, componentName, docs); }) : null,
+    storybook ? null : filter,
     body,
-  ].filter(Boolean));
+  );
+}
+
+// Rotas: #/ds, #/ds/<aba>, #/ds/<id>/<aba>/<componente>/<docs>. Antes do id vem nada ou o id do DS; nome de aba nunca é id.
+function routeDs(parts) {
+  const dsId = parts.length && !DS_TAB_KEYS.includes(parts[0]) ? parts.shift() : null;
+  const [tab = 'tokens', componentName, docs] = parts;
+  return renderDesignSystem(dsId, tab, componentName, docs);
 }
 
 function route() {
@@ -576,8 +623,8 @@ function route() {
   if (m) return renderScreen(m[1]);
   if (hash === '/docs') return renderDocs();
   if (hash === '/validacao') return renderPending();
-  const ds = hash.match(/^\/ds(?:\/(tokens|componentes|regras))?(?:\/([^/]+))?(?:\/(docs))?$/);
-  if (ds) return renderDesignSystem(ds[1] ?? 'tokens', ds[2], ds[3]);
+  const ds = hash.match(/^\/ds(?:\/(.*))?$/);
+  if (ds) return routeDs((ds[1] ?? '').split('/').filter(Boolean));
   return renderList();
 }
 

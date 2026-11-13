@@ -54,7 +54,7 @@ As ações sem destino que dependem de script (envio de formulário, timers) est
 ## 6. Comportamento
 
 - StatusScreen com Cadastro, Documento e Biometria feitos e Validação de benefícios como atual.
-- Contagem de 10 s e depois a próxima etapa (na implementação atual, AREA-01). Continuar agora adianta. Pausa com a aba oculta.
+- Contagem de 10 s e depois a próxima etapa: Validação de benefícios (BEN-01 / DEC-09, a etapa 4 do Palmeiras). Continuar agora adianta. Pausa com a aba oculta.
 
 ## 7. Entradas (de onde se chega)
 
@@ -66,8 +66,7 @@ As ações sem destino que dependem de script (envio de formulário, timers) est
 
 | Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [AREA-01 · Meu cadastro](../AREA-01-meu-cadastro/spec.md) | 10 s ou Continuar agora | Provisório até existir a validação de benefícios | Automática (timer) |
-| BEN-G1 · Validação de benefícios | Próxima etapa definida pelo backend | — | Lacuna (a desenhar) |
+| [BEN-01 · Tipo de ingresso](../BEN-01-tipo-de-ingresso/spec.md) | 10 s ou Continuar agora | Etapa 4 de 4 do Palmeiras (decisão do produto, 2026-11-12). A consulta do último benefício é a entrada (DEC-09) | Automática (timer) |
 
 ## 9. Dados
 
@@ -77,7 +76,7 @@ Visão geral: [dados.md](../dados.md).
 
 ## 10. Lacunas e perguntas
 
-- Tela de validação de benefícios (BEN-G1).
+- Destino trocado de AREA-01 para benefícios (2026-11-12). Confirmar se o timer de 10 s se mantém antes de benefícios.
 
 ## 11. Critérios de aceite
 

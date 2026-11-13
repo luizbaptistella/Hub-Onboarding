@@ -1,0 +1,86 @@
+{
+ "screen": "BEN-06",
+ "ds": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU",
+ "markup": "handoff/BEN-06-idjovem-acesse-o-site/telas/padrao/screen.html",
+ "instances": [
+  {
+   "component": "Tutorial",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > section:nth-of-type(1)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Tutorial/README.md",
+   "unknownProps": null,
+   "id": 1,
+   "dsProps": {
+    "label": "Como pegar o código do ID Jovem",
+    "title": "Validação de benefício",
+    "steps": [
+     {
+      "title": "Acesse o site do ID Jovem",
+      "description": "Entre no site do ID Jovem, faça login com seus dados e copie o código exibido na sua conta.",
+      "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
+      "imageAlt": ""
+     }
+    ],
+    "continueLabel": "Continuar",
+    "finishLabel": "Continuar"
+   },
+   "behavior": {
+    "eventos": "onExit, onFinish"
+   },
+   "jsx": "<Tutorial label=\"Como pegar o código do ID Jovem\" title=\"Validação de benefício\" steps={[{ title: \"Acesse o site do ID Jovem\", description: \"Entre no site do ID Jovem, faça login com seus dados e copie o código exibido na sua conta.\", image: \"file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg\", imageAlt: \"\" }]} continueLabel=\"Continuar\" finishLabel=\"Continuar\" onExit={() => {}} onFinish={() => {}} />",
+   "states": [],
+   "propOptions": {},
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "label": "Como pegar o código do ID Jovem",
+      "title": "Validação de benefício",
+      "steps": [
+       {
+        "title": "Acesse o site do ID Jovem",
+        "description": "Entre no site do ID Jovem, faça login com seus dados e copie o código exibido na sua conta.",
+        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
+        "imageAlt": ""
+       }
+      ],
+      "continueLabel": "Continuar",
+      "finishLabel": "Continuar",
+      "onExit": "(fn)",
+      "onFinish": "(fn)"
+     }
+    }
+   ]
+  },
+  {
+   "component": "Barra de status do celular",
+   "ds": false,
+   "local": true,
+   "inDs": false,
+   "selector": "#est-root .est-statusbar",
+   "parent": null,
+   "hidden": false,
+   "note": "Mock do sistema operacional (hora, sinal, Wi-Fi, bateria). Não implementar.",
+   "readme": null,
+   "dsProps": {},
+   "behavior": null,
+   "unknownProps": null,
+   "jsx": null,
+   "states": [],
+   "propOptions": {},
+   "renderStates": [],
+   "id": 2
+  }
+ ],
+ "onlyInVariants": [],
+ "conditional": [],
+ "localClasses": [
+  "est-statusbar"
+ ],
+ "source": "Captura da renderização real (build-tools/estrangeiro/capture.js) cruzada com ds-index.d.ts."
+}

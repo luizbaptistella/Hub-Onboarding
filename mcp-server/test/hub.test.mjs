@@ -2,17 +2,22 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { readFileSync } from 'node:fs';
 import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js';
 import * as hub from '../src/hub.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const handoffDir = path.join(root, 'handoff');
+// As contagens vêm do handoff atual: ele cresce a cada leva de telas (ex.: BEN-01 a BEN-27).
+const flow = JSON.parse(readFileSync(path.join(handoffDir, 'flow.json'), 'utf8'));
 
 test('carrega o flow e indexa telas, ligações e decisões', async () => {
   const h = await hub.loadHub(handoffDir);
-  assert.equal(h.nodes.length, 115);
-  assert.equal(h.edges.length, 278);
+  assert.equal(h.nodes.length, flow.nodes.length);
+  assert.equal(h.edges.length, flow.edges.length);
+  assert.ok(h.nodes.length >= 178, 'o handoff não deve perder telas');
+  assert.ok(h.nodes.some((n) => n.code === 'BEN-27'));
   assert.ok(h.componentDocs.length >= 30);
 });
 

@@ -1,6 +1,10 @@
 import { test, before, after } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { createApp } from '../src/server.mjs';
+
+// As contagens vêm do handoff atual: ele cresce a cada leva de telas e decisões (ex.: DEC-09 a DEC-24, do Benefício).
+const flow = JSON.parse(readFileSync(new URL('../../handoff/flow.json', import.meta.url), 'utf8'));
 import { parseTokens, parseSections, parseJsx, examplesFromJsx, examplesOf, parseBundleManifest, parseRules } from '../src/ds.mjs';
 
 let server, base;
@@ -111,7 +115,8 @@ test('API /api/design-system: tokens, componentes com exemplos e regras reais', 
   const social = ds.components.items.find((c) => c.name === 'SocialButton');
   assert.equal(social.examples[0].props.provider, 'google');
   assert.equal(ds.components.items.filter((c) => c.examples.length === 0).length, 0);
-  assert.equal(ds.rules.decisions.length, 8);
+  assert.deepEqual(ds.rules.decisions.map((d) => d.id), Object.keys(flow.decisions).sort((a, b) => a.localeCompare(b, 'pt-BR', { numeric: true })));
+  assert.ok(ds.rules.decisions.some((d) => d.id === 'DEC-24'));
   assert.ok(ds.rules.attention.length > 0);
   assert.ok(ds.rules.conventions.some((c) => /Precedência/.test(c)));
 });

@@ -1,0 +1,2076 @@
+{
+ "fonte": "Figma apbNVzymCikALAJtrz0Zjp, section 2643:31574 Onboarding / Meia entrada",
+ "nos": {
+  "2643:33735": {
+   "tipo": "frame",
+   "nome": "Professor-02",
+   "leitura": "Professor-02 (tutorial: abrir o holerite, cópia)"
+  },
+  "2643:32623": {
+   "tipo": "frame",
+   "nome": "meia-entrada-validada",
+   "leitura": "meia-entrada-validada (Estudante) · PARCIAL"
+  },
+  "2643:31636": {
+   "tipo": "shape-with-text",
+   "nome": "Cadastro concluído?",
+   "leitura": null
+  },
+  "2643:31627": {
+   "tipo": "instance",
+   "nome": ".Guide/Unexpected-error",
+   "leitura": ".Guide/Unexpected-error (erro inesperado)"
+  },
+  "2643:32550": {
+   "tipo": "frame",
+   "nome": "status-em-analise-pos-captura",
+   "leitura": "status-em-analise-pos-captura (segunda versão, com alerta e card de status) · PARCIAL"
+  },
+  "2643:34631": {
+   "tipo": "frame",
+   "nome": "iPhone 14 Plus - 1181",
+   "leitura": "iPhone 14 Plus - 1181 (conferência de legibilidade do documento enviado)"
+  },
+  "2643:34345": {
+   "tipo": "frame",
+   "nome": "formulario-servidor-rede-publica",
+   "leitura": "formulario-servidor-rede-publica (dados funcionais, 4 campos)"
+  },
+  "2643:35299": {
+   "tipo": "frame",
+   "nome": " onboarding/ID/CIN/upload/intro-02",
+   "leitura": "onboarding/ID/CIN/upload/intro-02 (tutorial CIN frente — placeholder + tarja, cópia)"
+  },
+  "2643:33124": {
+   "tipo": "frame",
+   "nome": "PCD-03",
+   "leitura": "PCD-03 (tutorial \"Enquadre a carteira\" — Professor)"
+  },
+  "2643:32840": {
+   "tipo": "frame",
+   "nome": "sms-otp-template",
+   "leitura": "sms-otp-template (SMS de aprovação)"
+  },
+  "2643:33695": {
+   "tipo": "frame",
+   "nome": "Professor-03",
+   "leitura": "Professor-03 (tutorial: enquadrar o holerite)"
+  },
+  "2643:33404": {
+   "tipo": "instance",
+   "nome": "Professor-04",
+   "leitura": "Professor-04 (scanner de documento, enquadramento — variação)"
+  },
+  "2643:31804": {
+   "tipo": "shape-with-text",
+   "nome": "Consulta status do último benefício (aplica regra de localidade do tenant)",
+   "leitura": null
+  },
+  "2643:32470": {
+   "tipo": "frame",
+   "nome": "status-reprovado-1-motivo",
+   "leitura": "status-reprovado-1-motivo (benefício não validado, 1 motivo)"
+  },
+  "2643:35140": {
+   "tipo": "frame",
+   "nome": " onboarding/ID/CIN/upload/intro-02",
+   "leitura": "onboarding/ID/CIN/upload/intro-02 (tutorial CIN frente — imagem marcada como placeholder)"
+  },
+  "2643:32159": {
+   "tipo": "shape-with-text",
+   "nome": "Conexão com a internet está ok?",
+   "leitura": null
+  },
+  "2643:32421": {
+   "tipo": "frame",
+   "nome": "iPhone 14 Plus - 1175",
+   "leitura": "iPhone 14 Plus - 1175 (passo a passo da carteirinha digital)"
+  },
+  "2643:31807": {
+   "tipo": "frame",
+   "nome": "Professor-02",
+   "leitura": "Professor-02 (escolha de como validar)"
+  },
+  "2643:32960": {
+   "tipo": "frame",
+   "nome": "PCD-02",
+   "leitura": "PCD-02 (tutorial \"Abra a carteira funcional\" — Professor)"
+  },
+  "2643:34554": {
+   "tipo": "frame",
+   "nome": "iPhone 14 Plus - 1177",
+   "leitura": "iPhone 14 Plus - 1177 (conferência de legibilidade do documento enviado)"
+  },
+  "2643:31578": {
+   "tipo": "instance",
+   "nome": "PCD-06",
+   "leitura": "PCD-06 (documento enquadrado)"
+  },
+  "2643:31577": {
+   "tipo": "instance",
+   "nome": "PCD-04",
+   "leitura": "PCD-04 (scanner de documento)"
+  },
+  "2643:31594": {
+   "tipo": "shape-with-text",
+   "nome": "Resultado da análise",
+   "leitura": null
+  },
+  "2643:35504": {
+   "tipo": "frame",
+   "nome": " onboarding/ID/CIN/upload/intro-03",
+   "leitura": "onboarding/ID/CIN/upload/intro-03 (tutorial CIN, edição — placeholder, cópia)"
+  },
+  "2643:32569": {
+   "tipo": "frame",
+   "nome": "Tela de status",
+   "leitura": "Tela de status (dados cadastrais recebidos, jornada de 4 etapas)"
+  },
+  "2643:33424": {
+   "tipo": "instance",
+   "nome": "Professor-06",
+   "leitura": "Professor-06 (documento enquadrado, cópia)"
+  },
+  "2643:35221": {
+   "tipo": "frame",
+   "nome": " onboarding/ID/CIN/upload/intro-02",
+   "leitura": "onboarding/ID/CIN/upload/intro-02 (tutorial CIN frente — placeholder + tarja)"
+  },
+  "2643:31706": {
+   "tipo": "frame",
+   "nome": "screen-sucesso",
+   "leitura": "screen-sucesso"
+  },
+  "2643:31982": {
+   "tipo": "frame",
+   "nome": "laudo-medico-formulario",
+   "leitura": "laudo-medico-formulario (versão preenchida)"
+  },
+  "2643:34653": {
+   "tipo": "frame",
+   "nome": "iPhone 14 Plus - 1182",
+   "leitura": "iPhone 14 Plus - 1182 (upload de documento, área vazia)"
+  },
+  "2643:34078": {
+   "tipo": "frame",
+   "nome": "formulario-servidor-rede-publica",
+   "leitura": "formulario-servidor-rede-publica (dados funcionais, cópia)"
+  },
+  "2643:32248": {
+   "tipo": "frame",
+   "nome": "iPhone 14 Plus - 1172",
+   "leitura": "iPhone 14 Plus - 1172 (revisão da foto da carteirinha)"
+  },
+  "2643:31673": {
+   "tipo": "shape-with-text",
+   "nome": "Usuário direcionado para o módulo de benefícios",
+   "leitura": null
+  },
+  "2643:31619": {
+   "tipo": "shape-with-text",
+   "nome": "Rodou com sucesso?",
+   "leitura": null
+  },
+  "2643:31675": {
+   "tipo": "shape-with-text",
+   "nome": "Reprovada?",
+   "leitura": null
+  },
+  "2643:32778": {
+   "tipo": "frame",
+   "nome": "meia-entrada-validada",
+   "leitura": "meia-entrada-validada (Servidor público) · PARCIAL"
+  },
+  "2643:34144": {
+   "tipo": "frame",
+   "nome": "Professor",
+   "leitura": "Professor (NÃO LIDA)"
+  },
+  "2643:33992": {
+   "tipo": "frame",
+   "nome": "Professor-03",
+   "leitura": "Professor-03 (tutorial: enquadrar o holerite, cópia)"
+  },
+  "2643:33410": {
+   "tipo": "frame",
+   "nome": "Professor-08",
+   "leitura": "Professor-08 (revisão da foto)"
+  },
+  "2643:33493": {
+   "tipo": "frame",
+   "nome": "Professor-08",
+   "leitura": "Professor-08 (revisão da foto, cópia)"
+  },
+  "2643:32747": {
+   "tipo": "frame",
+   "nome": "meia-entrada-validada",
+   "leitura": "meia-entrada-validada (PCD) · PARCIAL"
+  },
+  "2643:32565": {
+   "tipo": "shape-with-text",
+   "nome": "Já possui uma análise em andamento?",
+   "leitura": null
+  },
+  "2643:31941": {
+   "tipo": "frame",
+   "nome": "laudo-medico-formulario",
+   "leitura": "laudo-medico-formulario (versão vazia)"
+  },
+  "2643:31691": {
+   "tipo": "frame",
+   "nome": "status-reprovado",
+   "leitura": "status-reprovado"
+  },
+  "2643:34307": {
+   "tipo": "frame",
+   "nome": "formulario-servidor-rede-publica",
+   "leitura": "formulario-servidor-rede-publica (dados funcionais, 5 campos com Cargo)"
+  },
+  "2643:33042": {
+   "tipo": "frame",
+   "nome": "PCD-02",
+   "leitura": "PCD-02 (tutorial \"Abra o holerite\" — Professor/servidor)"
+  },
+  "2643:34478": {
+   "tipo": "frame",
+   "nome": "aposentado/servidor/01-dados",
+   "leitura": "aposentado/servidor/01-dados (dados do órgão, vazio)"
+  },
+  "2643:32103": {
+   "tipo": "frame",
+   "nome": "iPhone 14 Plus - 1171",
+   "leitura": "iPhone 14 Plus - 1171 (dica de foto legível)"
+  },
+  "2643:33401": {
+   "tipo": "instance",
+   "nome": "Professor-04",
+   "leitura": "Professor-04 (scanner de documento, enquadramento — variação)"
+  },
+  "2643:33403": {
+   "tipo": "instance",
+   "nome": "Professor-04",
+   "leitura": "Professor-04 (scanner de documento, enquadramento — variação)"
+  },
+  "2643:34044": {
+   "tipo": "frame",
+   "nome": "formulario-servidor-rede-publica",
+   "leitura": "formulario-servidor-rede-publica (dados funcionais, vazio)"
+  },
+  "2643:34844": {
+   "tipo": "frame",
+   "nome": "iPhone 14 Plus - 1185",
+   "leitura": "iPhone 14 Plus - 1185 (upload de documento, área vazia)"
+  },
+  "2643:33407": {
+   "tipo": "instance",
+   "nome": "Professor-06",
+   "leitura": "Professor-06 (documento enquadrado)"
+  },
+  "2643:35092": {
+   "tipo": "frame",
+   "nome": " onboarding/ID/CIN/upload/intro-03",
+   "leitura": "onboarding/ID/CIN/upload/intro-03 (tutorial CIN, passo de edição)"
+  },
+  "2643:35659": {
+   "tipo": "frame",
+   "nome": "PCD-02",
+   "leitura": "PCD-02 (capturar QR Code da carteirinha de estudante)"
+  },
+  "2643:34161": {
+   "tipo": "frame",
+   "nome": "formulario-servidor-rede-publica",
+   "leitura": "formulario-servidor-rede-publica (dados funcionais, 4 campos, vazio)"
+  },
+  "2643:32502": {
+   "tipo": "frame",
+   "nome": "status-reprovado-multiplos-motivos",
+   "leitura": "status-reprovado-multiplos-motivos (benefício não validado, vários motivos)"
+  },
+  "2643:31576": {
+   "tipo": "instance",
+   "nome": "IDJovem-05",
+   "leitura": "IDJovem-05 (QR lido)"
+  },
+  "2643:31726": {
+   "tipo": "frame",
+   "nome": "meia-entrada / 2 · categorias",
+   "leitura": null
+  },
+  "2643:33331": {
+   "tipo": "frame",
+   "nome": "Servidor público",
+   "leitura": "Servidor público (escolha do documento — servidor de rede pública de ensino)"
+  },
+  "2643:34439": {
+   "tipo": "frame",
+   "nome": "aposentado/inss/01-dados",
+   "leitura": "aposentado/inss/01-dados (número do benefício INSS)"
+  },
+  "2643:32931": {
+   "tipo": "instance",
+   "nome": "PCD-06",
+   "leitura": "PCD-06 (documento enquadrado — duplicata)"
+  },
+  "2643:35700": {
+   "tipo": "frame",
+   "nome": "PCD-02",
+   "leitura": "PCD-02 (capturar QR Code — cópia)"
+  },
+  "2643:32526": {
+   "tipo": "frame",
+   "nome": "status-em-analise-pos-captura",
+   "leitura": "status-em-analise-pos-captura (validação em análise após a captura)"
+  },
+  "2643:33439": {
+   "tipo": "frame",
+   "nome": "Professor-08",
+   "leitura": "Professor-08 (revisão da foto, cópia)"
+  },
+  "2643:33801": {
+   "tipo": "frame",
+   "nome": "Professor-03",
+   "leitura": "Professor-03 (tutorial: enquadrar o holerite, com placeholder)"
+  },
+  "2643:34268": {
+   "tipo": "frame",
+   "nome": "formulario-servidor-rede-publica",
+   "leitura": "formulario-servidor-rede-publica (dados funcionais, 5 campos com Cargo)"
+  },
+  "2643:32946": {
+   "tipo": "frame",
+   "nome": "PCD-08",
+   "leitura": "PCD-08 (revisão da foto — duplicata)"
+  },
+  "2643:32538": {
+   "tipo": "frame",
+   "nome": "status-em-analise-fluxo-nova-validacao",
+   "leitura": "status-em-analise-fluxo-nova-validacao (já existe validação em andamento)"
+  },
+  "2643:34906": {
+   "tipo": "frame",
+   "nome": "iPhone 14 Plus - 1186",
+   "leitura": "iPhone 14 Plus - 1186 (upload de documento, área vazia)"
+  },
+  "2643:35680": {
+   "tipo": "frame",
+   "nome": "PCD-02",
+   "leitura": "PCD-02 (capturar QR Code — cópia)"
+  },
+  "2643:32379": {
+   "tipo": "frame",
+   "nome": "IDJovem-02",
+   "leitura": "IDJovem-02 (escolha do formato da carteirinha)"
+  },
+  "2643:35037": {
+   "tipo": "frame",
+   "nome": " onboarding/ID/CIN/upload/intro-02",
+   "leitura": "onboarding/ID/CIN/upload/intro-02 (tutorial CIN frente, passo 01)"
+  },
+  "2643:32071": {
+   "tipo": "frame",
+   "nome": "iPhone 14 Plus - 1170",
+   "leitura": "iPhone 14 Plus - 1170 (erro de rede no scanner)"
+  },
+  "2643:31618": {
+   "tipo": "instance",
+   "nome": "IDJovem-03",
+   "leitura": "IDJovem-03 (captura do QR da carteirinha)"
+  },
+  "2643:34111": {
+   "tipo": "frame",
+   "nome": "formulario-servidor-rede-publica",
+   "leitura": "formulario-servidor-rede-publica (NÃO LIDA)"
+  },
+  "2643:34717": {
+   "tipo": "sticky",
+   "nome": "Usuário seleciona o arquivo da galeria de fotos do seu celular.",
+   "leitura": null
+  },
+  "2643:33235": {
+   "tipo": "frame",
+   "nome": "PCD-03",
+   "leitura": "PCD-03 (tutorial \"Enquadre o holerite\" — Professor)"
+  },
+  "2643:34782": {
+   "tipo": "frame",
+   "nome": "iPhone 14 Plus - 1184",
+   "leitura": "iPhone 14 Plus - 1184 (upload de documento, área vazia)"
+  },
+  "2643:32685": {
+   "tipo": "frame",
+   "nome": "meia-entrada-validada",
+   "leitura": "meia-entrada-validada (Professor) · PARCIAL"
+  },
+  "2643:32883": {
+   "tipo": "frame",
+   "nome": "sms-otp-template",
+   "leitura": "sms-otp-template (SMS de reprovação)"
+  },
+  "2643:34535": {
+   "tipo": "frame",
+   "nome": "iPhone 14 Plus - 1176",
+   "leitura": "iPhone 14 Plus - 1176 (conferência de legibilidade do documento enviado)"
+  },
+  "2643:35401": {
+   "tipo": "frame",
+   "nome": " onboarding/ID/CIN/upload/intro-03",
+   "leitura": "onboarding/ID/CIN/upload/intro-03 (tutorial CIN, edição — cópia)"
+  },
+  "2643:34651": {
+   "tipo": "sticky",
+   "nome": "Usuário seleciona o arquivo da galeria de fotos do seu celular.",
+   "leitura": null
+  },
+  "2643:35845": {
+   "tipo": "frame",
+   "nome": "meia-entrada / 2 · categorias",
+   "leitura": "meia-entrada / 2 · categorias (seleção da categoria de meia-entrada, 375×835)"
+  },
+  "2643:33533": {
+   "tipo": "frame",
+   "nome": "Professor-02",
+   "leitura": "Professor-02 (tutorial: abrir o holerite, com placeholder)"
+  },
+  "2643:34719": {
+   "tipo": "frame",
+   "nome": "iPhone 14 Plus - 1183",
+   "leitura": "iPhone 14 Plus - 1183 (upload de documento, área vazia)"
+  },
+  "2643:35747": {
+   "tipo": "frame",
+   "nome": "tela-qrcode-01",
+   "leitura": "tela-qrcode-01 (câmera: enquadrar QR Code — cópia)"
+  },
+  "2643:32929": {
+   "tipo": "instance",
+   "nome": "PCD-04",
+   "leitura": "PCD-04 (scanner de documento, enquadramento — duplicata)"
+  },
+  "2643:35799": {
+   "tipo": "frame",
+   "nome": "tela-qrcode-02",
+   "leitura": "tela-qrcode-02 (câmera: QR Code lido com sucesso)"
+  },
+  "2643:33405": {
+   "tipo": "instance",
+   "nome": "Professor-06",
+   "leitura": "Professor-06 (documento enquadrado)"
+  },
+  "2643:34381": {
+   "tipo": "frame",
+   "nome": "Professor",
+   "leitura": "Professor (escolha do documento, \"Carteira funcional\" expandida)"
+  },
+  "2643:31637": {
+   "tipo": "shape-with-text",
+   "nome": "Veio com direcionamento direto para benefício específico?",
+   "leitura": null
+  },
+  "2643:33364": {
+   "tipo": "frame",
+   "nome": "Servidor público",
+   "leitura": "Servidor público (escolha do documento — Carteira funcional aberta)"
+  },
+  "2643:33467": {
+   "tipo": "frame",
+   "nome": "Professor-02",
+   "leitura": "Professor-02 (tutorial: abrir o holerite)"
+  },
+  "2643:31596": {
+   "tipo": "frame",
+   "nome": "iPhone 14 Plus - 1169",
+   "leitura": "iPhone 14 Plus - 1169 (cadastro concluído)"
+  },
+  "2643:33761": {
+   "tipo": "frame",
+   "nome": "Professor-03",
+   "leitura": "Professor-03 (tutorial: enquadrar o holerite, cópia)"
+  },
+  "2643:34650": {
+   "tipo": "sticky",
+   "nome": "Usuário seleciona o arquivo da galeria de fotos do seu celular.",
+   "leitura": null
+  },
+  "2643:31622": {
+   "tipo": "shape-with-text",
+   "nome": "Análise concluída?",
+   "leitura": null
+  },
+  "2643:31677": {
+   "tipo": "frame",
+   "nome": "Screen - Em Analise",
+   "leitura": "Screen - Em Analise"
+  },
+  "2643:31860": {
+   "tipo": "frame",
+   "nome": "Professor-03",
+   "leitura": "Professor-03 (código do ID Jovem)"
+  },
+  "2643:32404": {
+   "tipo": "frame",
+   "nome": "onboarding/ID/CNH/upload/intro-02",
+   "leitura": "onboarding/ID/CNH/upload/intro-02 (tutorial de upload)"
+  },
+  "2643:32266": {
+   "tipo": "sticky",
+   "nome": "Usuário seleciona o arquivo da galeria de fotos do seu celular.",
+   "leitura": null
+  },
+  "2643:33425": {
+   "tipo": "frame",
+   "nome": "Professor-08",
+   "leitura": "Professor-08 (revisão da foto, cópia)"
+  },
+  "2643:31634": {
+   "tipo": "shape-with-text",
+   "nome": "Possui solicitação de benefício cadastrada?",
+   "leitura": null
+  },
+  "2643:32496": {
+   "tipo": "shape-with-text",
+   "nome": "QR Code identificado com sucesso?",
+   "leitura": null
+  },
+  "2643:35720": {
+   "tipo": "frame",
+   "nome": "tela-qrcode-01",
+   "leitura": "tela-qrcode-01 (câmera: enquadrar QR Code)"
+  },
+  "2643:31632": {
+   "tipo": "instance",
+   "nome": ".Guide/Connection-error",
+   "leitura": ".Guide/Connection-error (erro de conexão)"
+  },
+  "2716:32357": {
+   "tipo": "frame",
+   "nome": "Servidor público",
+   "leitura": "Servidor público (\"Como você se aposentou?\" — INSS aberto)"
+  },
+  "2643:34574": {
+   "tipo": "frame",
+   "nome": "iPhone 14 Plus - 1178",
+   "leitura": "iPhone 14 Plus - 1178 (conferência de legibilidade do documento enviado)"
+  },
+  "2643:31891": {
+   "tipo": "frame",
+   "nome": "PCD-03",
+   "leitura": "PCD-03 (enquadrar o laudo)"
+  },
+  "2643:35814": {
+   "tipo": "frame",
+   "nome": "tela-qrcode-02",
+   "leitura": "tela-qrcode-02 (QR Code lido — cópia)"
+  },
+  "2643:34194": {
+   "tipo": "frame",
+   "nome": "formulario-servidor-rede-publica",
+   "leitura": "formulario-servidor-rede-publica (dados funcionais, vazio)"
+  },
+  "2643:32332": {
+   "tipo": "frame",
+   "nome": "iPhone 14 Plus - 1174",
+   "leitura": "iPhone 14 Plus - 1174 (passo a passo da carteirinha física)"
+  },
+  "2643:34418": {
+   "tipo": "frame",
+   "nome": "Professor",
+   "leitura": "Professor (escolha do documento, nenhuma selecionada)"
+  },
+  "2643:34458": {
+   "tipo": "frame",
+   "nome": "aposentado/inss/01-dados",
+   "leitura": "aposentado/inss/01-dados (número do benefício INSS)"
+  },
+  "2643:34652": {
+   "tipo": "sticky",
+   "nome": "Usuário seleciona o arquivo da galeria de fotos do seu celular.",
+   "leitura": null
+  },
+  "2643:31621": {
+   "tipo": "shape-with-text",
+   "nome": "Aprovado?",
+   "leitura": null
+  },
+  "2643:31593": {
+   "tipo": "sticky",
+   "nome": "Usuário redirecionado para a área do cliente",
+   "leitura": null
+  },
+  "2643:32202": {
+   "tipo": "frame",
+   "nome": "tela-carteirinha-01",
+   "leitura": "tela-carteirinha-01 (câmera enquadrando a carteirinha)"
+  },
+  "2643:35773": {
+   "tipo": "frame",
+   "nome": "tela-qrcode-01",
+   "leitura": "tela-qrcode-01 (câmera: enquadrar QR Code — cópia)"
+  },
+  "2643:34612": {
+   "tipo": "frame",
+   "nome": "iPhone 14 Plus - 1180",
+   "leitura": "iPhone 14 Plus - 1180 (conferência de legibilidade do documento enviado)"
+  },
+  "2716:32581": {
+   "tipo": "frame",
+   "nome": "Servidor público",
+   "leitura": "Servidor público (\"Como você se aposentou?\" — opção de servidor aberta)"
+  },
+  "2643:33453": {
+   "tipo": "frame",
+   "nome": "Professor-08",
+   "leitura": "Professor-08 (revisão da foto, cópia)"
+  },
+  "2643:33409": {
+   "tipo": "instance",
+   "nome": "Professor-06",
+   "leitura": "Professor-06 (documento enquadrado, cópia)"
+  },
+  "2643:32930": {
+   "tipo": "instance",
+   "nome": "PCD-06",
+   "leitura": "PCD-06 (documento enquadrado)"
+  },
+  "2643:33220": {
+   "tipo": "frame",
+   "nome": "Image",
+   "leitura": null
+  },
+  "2643:33380": {
+   "tipo": "frame",
+   "nome": "Servidor público",
+   "leitura": "Servidor público (escolha do documento — Holerite aberto)"
+  },
+  "2643:33507": {
+   "tipo": "frame",
+   "nome": "Professor-02",
+   "leitura": "Professor-02 (tutorial: abrir o holerite, cópia)"
+  },
+  "2643:32119": {
+   "tipo": "frame",
+   "nome": "PCD-02",
+   "leitura": "PCD-02 (captura do QR Code da carteirinha de estudante)"
+  },
+  "2643:35828": {
+   "tipo": "frame",
+   "nome": "tela-qrcode-02",
+   "leitura": "tela-qrcode-02 (QR Code lido — cópia)"
+  },
+  "2643:35377": {
+   "tipo": "frame",
+   "nome": " onboarding/ID/CIN/upload/intro-03",
+   "leitura": "onboarding/ID/CIN/upload/intro-03 (tutorial CIN, edição — cópia)"
+  },
+  "2643:35116": {
+   "tipo": "frame",
+   "nome": " onboarding/ID/CIN/upload/intro-02",
+   "leitura": "onboarding/ID/CIN/upload/intro-02 (tutorial CIN frente, passo 01 — cópia)"
+  },
+  "2643:33402": {
+   "tipo": "instance",
+   "nome": "Professor-04",
+   "leitura": "Professor-04 (scanner de documento, enquadramento)"
+  },
+  "2643:32932": {
+   "tipo": "frame",
+   "nome": "PCD-08",
+   "leitura": "PCD-08 (revisão da foto)"
+  },
+  "2643:34593": {
+   "tipo": "frame",
+   "nome": "iPhone 14 Plus - 1179",
+   "leitura": "iPhone 14 Plus - 1179 (conferência de legibilidade do documento enviado)"
+  },
+  "2643:33408": {
+   "tipo": "instance",
+   "nome": "Professor-06",
+   "leitura": "Professor-06 (documento enquadrado, cópia)"
+  },
+  "2643:31833": {
+   "tipo": "frame",
+   "nome": "PCD-02",
+   "leitura": "PCD-02 (laudo ou documento, passo \"Abra o laudo médico\")"
+  },
+  "2643:31635": {
+   "tipo": "shape-with-text",
+   "nome": "Benefício disponível",
+   "leitura": null
+  },
+  "2643:32809": {
+   "tipo": "frame",
+   "nome": "meia-entrada-validada",
+   "leitura": "meia-entrada-validada (sucesso, variante Aposentado)"
+  },
+  "2643:31630": {
+   "tipo": "instance",
+   "nome": ".Guide/Doc-Student",
+   "leitura": ".Guide/Doc-Student (falha na validação do documento estudantil)"
+  },
+  "2643:31620": {
+   "tipo": "shape-with-text",
+   "nome": "Erro de conexão?",
+   "leitura": null
+  },
+  "2643:31722": {
+   "tipo": "shape-with-text",
+   "nome": "/{hash}.{tenant}.ac.ellena.ai/validacao-beneficio",
+   "leitura": null
+  },
+  "2643:34715": {
+   "tipo": "sticky",
+   "nome": "Usuário seleciona o arquivo da galeria de fotos do seu celular.",
+   "leitura": null
+  },
+  "2643:32025": {
+   "tipo": "frame",
+   "nome": "IDJovem-02",
+   "leitura": "IDJovem-02 (escolha do método)"
+  },
+  "2643:34716": {
+   "tipo": "sticky",
+   "nome": "Usuário seleciona o arquivo da galeria de fotos do seu celular.",
+   "leitura": null
+  },
+  "2643:35581": {
+   "tipo": "frame",
+   "nome": " onboarding/ID/CIN/upload/intro-03",
+   "leitura": "onboarding/ID/CIN/upload/intro-03 (tutorial CIN, edição — placeholder, cópia)"
+  },
+  "2643:32654": {
+   "tipo": "frame",
+   "nome": "meia-entrada-validada",
+   "leitura": "meia-entrada-validada (Idoso) · PARCIAL"
+  },
+  "2643:33896": {
+   "tipo": "frame",
+   "nome": "Professor-03",
+   "leitura": "Professor-03 (tutorial: enquadrar o holerite, com placeholder, cópia)"
+  },
+  "2643:35065": {
+   "tipo": "frame",
+   "nome": " onboarding/ID/CIN/upload/intro-02",
+   "leitura": "onboarding/ID/CIN/upload/intro-02 (tutorial CIN frente, passo 01 — variante)"
+  },
+  "2643:35425": {
+   "tipo": "frame",
+   "nome": " onboarding/ID/CIN/upload/intro-03",
+   "leitura": "onboarding/ID/CIN/upload/intro-03 (tutorial CIN, edição — imagem placeholder)"
+  },
+  "2643:32524": {
+   "tipo": "shape-with-text",
+   "nome": "Enviado para análise?",
+   "leitura": null
+  },
+  "2643:32268": {
+   "tipo": "frame",
+   "nome": "iPhone 14 Plus - 1173",
+   "leitura": "iPhone 14 Plus - 1173 (upload da carteirinha de estudante)"
+  },
+  "2643:32188": {
+   "tipo": "frame",
+   "nome": "tela-qrcode-02",
+   "leitura": "tela-qrcode-02 (QR Code lido)"
+  },
+  "2643:32139": {
+   "tipo": "frame",
+   "nome": "PCD-03",
+   "leitura": "PCD-03 (tutorial da foto da carteirinha de estudante)"
+  },
+  "2643:32928": {
+   "tipo": "instance",
+   "nome": "PCD-04",
+   "leitura": "PCD-04 (scanner de documento, enquadramento)"
+  },
+  "2643:32229": {
+   "tipo": "frame",
+   "nome": "tela-carteirinha-01",
+   "leitura": "tela-carteirinha-01 (carteirinha enquadrada)"
+  },
+  "2643:31674": {
+   "tipo": "shape-with-text",
+   "nome": "Solicitação aprovada?",
+   "leitura": null
+  },
+  "2643:34227": {
+   "tipo": "frame",
+   "nome": "formulario-servidor-rede-publica",
+   "leitura": "formulario-servidor-rede-publica (dados funcionais, 5 campos com Cargo)"
+  },
+  "2643:32162": {
+   "tipo": "frame",
+   "nome": "tela-qrcode-01",
+   "leitura": "tela-qrcode-01 (câmera lendo o QR Code)"
+  },
+  "2643:31579": {
+   "tipo": "frame",
+   "nome": "PCD-08",
+   "leitura": "PCD-08 (revisão da foto)"
+  },
+  "2643:34401": {
+   "tipo": "frame",
+   "nome": "Professor",
+   "leitura": "Professor (escolha do documento, \"Holerite\" expandida)"
+  },
+  "2643:31575": {
+   "tipo": "instance",
+   "nome": "IDJovem-04",
+   "leitura": "IDJovem-04 (scanner de QR)"
+  },
+  "2643:33347": {
+   "tipo": "frame",
+   "nome": "Servidor público",
+   "leitura": "Servidor público (\"Como você se aposentou?\" — aposentado)"
+  },
+  "2643:33406": {
+   "tipo": "instance",
+   "nome": "Professor-04",
+   "leitura": "Professor-04 (scanner de documento)"
+  },
+  "2643:31655": {
+   "tipo": "frame",
+   "nome": "IDJovem-07",
+   "leitura": "IDJovem-07 (código preenchido)"
+  },
+  "2643:34968": {
+   "tipo": "frame",
+   "nome": "iPhone 14 Plus - 1187",
+   "leitura": "iPhone 14 Plus - 1187 (upload do CIN pela galeria)"
+  },
+  "2643:33614": {
+   "tipo": "frame",
+   "nome": "Professor-02",
+   "leitura": "Professor-02 (tutorial: abrir o holerite, com placeholder, cópia)"
+  },
+  "2643:34506": {
+   "tipo": "frame",
+   "nome": "aposentado/servidor/01-dados",
+   "leitura": "aposentado/servidor/01-dados (dados do órgão, vazio)"
+  },
+  "2643:32716": {
+   "tipo": "frame",
+   "nome": "meia-entrada-validada",
+   "leitura": "meia-entrada-validada (ID Jovem) · PARCIAL"
+  },
+  "2643:31639": {
+   "tipo": "frame",
+   "nome": "IDJovem-06",
+   "leitura": "IDJovem-06"
+  }
+ },
+ "ligacoes": [
+  {
+   "conn": "2643:31595",
+   "src": "2643:31593",
+   "dst": "2643:31594",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:31617",
+   "src": "2643:31596",
+   "dst": "2643:31593",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:31623",
+   "src": "2643:31622",
+   "dst": "2643:31621",
+   "label": "Sim",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:31625",
+   "src": "2643:31579",
+   "dst": "2643:31619",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:31626",
+   "src": "2643:31576",
+   "dst": "2643:31619",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:31628",
+   "src": "2643:31619",
+   "dst": "2643:31620",
+   "label": "Não",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:31631",
+   "src": "2643:31621",
+   "dst": "2643:31630",
+   "label": "Reprovada",
+   "origem": "conector",
+   "nota": "direção corrigida (rótulo sai da decisão)"
+  },
+  {
+   "conn": "2643:31633",
+   "src": "2643:31620",
+   "dst": "2643:31632",
+   "label": "Sim",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:31638",
+   "src": "2643:31637",
+   "dst": "2643:31634",
+   "label": "Não",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:31676",
+   "src": "2643:31674",
+   "dst": "2643:31675",
+   "label": "Não",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:31690",
+   "src": "2643:31675",
+   "dst": "2643:31677",
+   "label": "Não",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:31719",
+   "src": "2643:31674",
+   "dst": "2643:31636",
+   "label": "Sim",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:31720",
+   "src": "2643:31636",
+   "dst": "2643:31706",
+   "label": "Sim",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:31721",
+   "src": "2643:31675",
+   "dst": "2643:31691",
+   "label": "Sim",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:31723",
+   "src": "2643:31673",
+   "dst": "2643:31722",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:31724",
+   "src": "2643:31722",
+   "dst": "2643:31637",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:31805",
+   "src": "2643:31804",
+   "dst": "2643:31674",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:31806",
+   "src": "2643:31634",
+   "dst": "2643:31804",
+   "label": "Sim",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:31932",
+   "src": "2643:31833",
+   "dst": "2643:31891",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:31933",
+   "src": "2643:31891",
+   "dst": "2643:31577",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32023",
+   "src": "2643:31982",
+   "dst": "2643:31833",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32024",
+   "src": "2643:31941",
+   "dst": "2643:31982",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32063",
+   "src": "2643:32025",
+   "dst": "2643:31618",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32064",
+   "src": "2643:31618",
+   "dst": "2643:31575",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32065",
+   "src": "2643:31807",
+   "dst": "2643:31860",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32066",
+   "src": "2643:31860",
+   "dst": "2643:31639",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32067",
+   "src": "2643:31639",
+   "dst": "2643:31655",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32068",
+   "src": "2643:31575",
+   "dst": "2643:31576",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32118",
+   "src": "2643:32103",
+   "dst": "2643:31619",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32160",
+   "src": "2643:32159",
+   "dst": "2643:32071",
+   "label": "Não",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32161",
+   "src": "2643:32119",
+   "dst": "2643:32159",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32244",
+   "src": "2643:32229",
+   "dst": "2643:32103",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32245",
+   "src": "2643:32202",
+   "dst": "2643:32229",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32246",
+   "src": "2643:32159",
+   "dst": "2643:32162",
+   "label": "Sim",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32247",
+   "src": "2643:32162",
+   "dst": "2643:32188",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32330",
+   "src": "2643:32268",
+   "dst": "2643:32248",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32331",
+   "src": "2643:32266",
+   "dst": "2643:32268",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32378",
+   "src": "2643:32332",
+   "dst": "2643:32119",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32402",
+   "src": "2643:32379",
+   "dst": "2643:32332",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32403",
+   "src": "2643:31726",
+   "dst": "2643:32379",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32420",
+   "src": "2643:32404",
+   "dst": "2643:32266",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32466",
+   "src": "2643:31726",
+   "dst": "2643:31941",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32467",
+   "src": "2643:32421",
+   "dst": "2643:32404",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32468",
+   "src": "2643:32379",
+   "dst": "2643:32421",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32469",
+   "src": "2643:31655",
+   "dst": "2643:31619",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32497",
+   "src": "2643:32496",
+   "dst": "2643:32139",
+   "label": "Sim",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32498",
+   "src": "2643:32248",
+   "dst": "2643:31619",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32499",
+   "src": "2643:32496",
+   "dst": "2643:32470",
+   "label": "Não",
+   "origem": "conector",
+   "nota": "direção corrigida (rótulo sai da decisão)"
+  },
+  {
+   "conn": "2643:32500",
+   "src": "2643:32139",
+   "dst": "2643:32202",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32501",
+   "src": "2643:32188",
+   "dst": "2643:32496",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32525",
+   "src": "2643:32524",
+   "dst": "2643:32502",
+   "label": "Não",
+   "origem": "conector",
+   "nota": "direção corrigida (rótulo sai da decisão)"
+  },
+  {
+   "conn": "2643:32563",
+   "src": "2643:31622",
+   "dst": "2643:32550",
+   "label": "Ainda não, demorou mais de 20 segundos",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32564",
+   "src": "2643:31621",
+   "dst": "2643:32524",
+   "label": "Aprovada",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32566",
+   "src": "2643:32565",
+   "dst": "2643:32526",
+   "label": "Não",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32567",
+   "src": "2643:32565",
+   "dst": "2643:32538",
+   "label": "Sim",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32568",
+   "src": "2643:32524",
+   "dst": "2643:32565",
+   "label": "Sim",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32621",
+   "src": "2643:32569",
+   "dst": "2643:31622",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32622",
+   "src": "2643:31619",
+   "dst": "2643:32569",
+   "label": "Sim",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32653",
+   "src": "2643:31635",
+   "dst": "2643:32623",
+   "label": "Estudante",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32684",
+   "src": "2643:31635",
+   "dst": "2643:32654",
+   "label": "Idoso",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32715",
+   "src": "2643:31635",
+   "dst": "2643:32685",
+   "label": "Professor",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32746",
+   "src": "2643:31635",
+   "dst": "2643:32716",
+   "label": "ID Jovem",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32777",
+   "src": "2643:31635",
+   "dst": "2643:32747",
+   "label": "PCD",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32808",
+   "src": "2643:31635",
+   "dst": "2643:32778",
+   "label": "Servidor público",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32839",
+   "src": "2643:31635",
+   "dst": "2643:32809",
+   "label": "Aposentado",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32926",
+   "src": "2643:31594",
+   "dst": "2643:32883",
+   "label": "Reprovado",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:32927",
+   "src": "2643:31594",
+   "dst": "2643:32840",
+   "label": "Aprovado",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:33397",
+   "src": "2643:33331",
+   "dst": "2643:33364",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:33399",
+   "src": "2643:33331",
+   "dst": "2643:33380",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:33991",
+   "src": "2643:33467",
+   "dst": "2643:33695",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34032",
+   "src": "2643:33507",
+   "dst": "2643:33761",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34033",
+   "src": "2643:33533",
+   "dst": "2643:33801",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34034",
+   "src": "2643:33614",
+   "dst": "2643:33896",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34035",
+   "src": "2643:33695",
+   "dst": "2643:33401",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34036",
+   "src": "2643:33401",
+   "dst": "2643:33405",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34037",
+   "src": "2643:33405",
+   "dst": "2643:33410",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34038",
+   "src": "2643:33735",
+   "dst": "2643:33992",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34039",
+   "src": "2643:33761",
+   "dst": "2643:33403",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34040",
+   "src": "2643:33403",
+   "dst": "2643:33407",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34041",
+   "src": "2643:33407",
+   "dst": "2643:33425",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34042",
+   "src": "2643:33801",
+   "dst": "2643:33402",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32748",
+   "src": "2643:33402",
+   "dst": "2643:33408",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32753",
+   "src": "2643:33408",
+   "dst": "2643:33439",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34043",
+   "src": "2643:33896",
+   "dst": "2643:33404",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32803",
+   "src": "2643:33404",
+   "dst": "2643:33409",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32808",
+   "src": "2643:33409",
+   "dst": "2643:33453",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34077",
+   "src": "2643:33406",
+   "dst": "2643:33424",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32818",
+   "src": "2643:33424",
+   "dst": "2643:33493",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32813",
+   "src": "2643:33992",
+   "dst": "2643:33406",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34265",
+   "src": "2643:33364",
+   "dst": "2643:34227",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34266",
+   "src": "2643:34227",
+   "dst": "2643:32960",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34267",
+   "src": "2643:32960",
+   "dst": "2643:33124",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32773",
+   "src": "2643:33124",
+   "dst": "2643:33220",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32778",
+   "src": "2643:32928",
+   "dst": "2643:32930",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32783",
+   "src": "2643:32930",
+   "dst": "2643:32932",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34306",
+   "src": "2643:33364",
+   "dst": "2643:34268",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34378",
+   "src": "2643:34144",
+   "dst": "2643:34044",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34379",
+   "src": "2643:34144",
+   "dst": "2643:34111",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34380",
+   "src": "2643:34044",
+   "dst": "2643:33467",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34398",
+   "src": "2643:34381",
+   "dst": "2643:34078",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34399",
+   "src": "2643:34078",
+   "dst": "2643:33507",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34400",
+   "src": "2643:34381",
+   "dst": "2643:34161",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34435",
+   "src": "2643:31726",
+   "dst": "2643:34418",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34436",
+   "src": "2643:34418",
+   "dst": "2643:34144",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34437",
+   "src": "2643:34418",
+   "dst": "2643:34381",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34438",
+   "src": "2643:34418",
+   "dst": "2643:34401",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34477",
+   "src": "2643:33347",
+   "dst": "2716:32357",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32678",
+   "src": "2716:32357",
+   "dst": "2643:34439",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32688",
+   "src": "2716:32357",
+   "dst": "2643:34458",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32683",
+   "src": "2643:34439",
+   "dst": "2643:33533",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32693",
+   "src": "2643:34478",
+   "dst": "2643:33614",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32698",
+   "src": "2716:32581",
+   "dst": "2643:34478",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34534",
+   "src": "2643:33347",
+   "dst": "2716:32581",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:34781",
+   "src": "2643:34653",
+   "dst": "2643:34650",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35030",
+   "src": "2643:34719",
+   "dst": "2643:34651",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35031",
+   "src": "2643:34650",
+   "dst": "2643:34535",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35032",
+   "src": "2643:34782",
+   "dst": "2643:34652",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35033",
+   "src": "2643:34844",
+   "dst": "2643:34715",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35034",
+   "src": "2643:34906",
+   "dst": "2643:34716",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35035",
+   "src": "2643:34968",
+   "dst": "2643:34717",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35036",
+   "src": "2643:34651",
+   "dst": "2643:34554",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35060",
+   "src": "2643:34111",
+   "dst": "2643:35037",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35061",
+   "src": "2643:34652",
+   "dst": "2643:34574",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35062",
+   "src": "2643:34715",
+   "dst": "2643:34593",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35063",
+   "src": "2643:34716",
+   "dst": "2643:34612",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35064",
+   "src": "2643:34717",
+   "dst": "2643:34631",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35088",
+   "src": "2643:34161",
+   "dst": "2643:35065",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35089",
+   "src": "2643:34401",
+   "dst": "2643:34194",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35090",
+   "src": "2643:34194",
+   "dst": "2643:33735",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35091",
+   "src": "2643:34401",
+   "dst": "2643:34345",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35114",
+   "src": "2643:35037",
+   "dst": "2643:35092",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35115",
+   "src": "2643:35092",
+   "dst": "2643:34653",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35139",
+   "src": "2643:34345",
+   "dst": "2643:35116",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35217",
+   "src": "2643:34268",
+   "dst": "2643:35140",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35218",
+   "src": "2643:33380",
+   "dst": "2643:34307",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35219",
+   "src": "2643:34307",
+   "dst": "2643:33042",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35220",
+   "src": "2643:33042",
+   "dst": "2643:33235",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32703",
+   "src": "2643:33235",
+   "dst": "2643:32929",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32708",
+   "src": "2643:32929",
+   "dst": "2643:32931",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32743",
+   "src": "2643:32931",
+   "dst": "2643:32946",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32718",
+   "src": "2643:34458",
+   "dst": "2643:35221",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32728",
+   "src": "2643:34506",
+   "dst": "2643:35299",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35400",
+   "src": "2643:35377",
+   "dst": "2643:34719",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35423",
+   "src": "2643:35116",
+   "dst": "2643:35401",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35424",
+   "src": "2643:35401",
+   "dst": "2643:34782",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35502",
+   "src": "2643:35140",
+   "dst": "2643:35425",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35503",
+   "src": "2643:35425",
+   "dst": "2643:34844",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32723",
+   "src": "2643:35504",
+   "dst": "2643:34906",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32713",
+   "src": "2643:35221",
+   "dst": "2643:35504",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32733",
+   "src": "2643:35299",
+   "dst": "2643:35581",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32738",
+   "src": "2643:35581",
+   "dst": "2643:34968",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35679",
+   "src": "2643:33410",
+   "dst": "2643:35659",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32788",
+   "src": "2643:32932",
+   "dst": "2643:35680",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32758",
+   "src": "2643:33439",
+   "dst": "2643:35700",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35746",
+   "src": "2643:35659",
+   "dst": "2643:35720",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32793",
+   "src": "2643:35680",
+   "dst": "2643:35747",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32763",
+   "src": "2643:35700",
+   "dst": "2643:35773",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35813",
+   "src": "2643:35720",
+   "dst": "2643:35799",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32768",
+   "src": "2643:35773",
+   "dst": "2643:35814",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2716:32798",
+   "src": "2643:35747",
+   "dst": "2643:35828",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35844",
+   "src": "2643:31726",
+   "dst": "2643:32025",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35873",
+   "src": "2643:31726",
+   "dst": "2643:35845",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:35878",
+   "src": "2643:31726",
+   "dst": "2643:33331",
+   "label": "",
+   "origem": "conector"
+  },
+  {
+   "conn": "2643:31629",
+   "src": "2643:31620",
+   "dst": "2643:31627",
+   "label": "Não",
+   "origem": "conector (cotovelo, ligado manualmente)"
+  },
+  {
+   "conn": "2643:31934",
+   "src": "2643:31577",
+   "dst": "2643:31578",
+   "label": "",
+   "origem": "conector (cotovelo, ligado manualmente)"
+  },
+  {
+   "conn": "2643:31935",
+   "src": "2643:31578",
+   "dst": "2643:31579",
+   "label": "",
+   "origem": "conector (cotovelo, ligado manualmente)"
+  },
+  {
+   "conn": "2643:32652",
+   "src": "2643:32623",
+   "dst": "2643:31596",
+   "label": "",
+   "origem": "conector (cotovelo, ligado manualmente)"
+  },
+  {
+   "conn": "2643:32683",
+   "src": "2643:32654",
+   "dst": "2643:31596",
+   "label": "",
+   "origem": "conector (cotovelo, ligado manualmente)"
+  },
+  {
+   "conn": "2643:32714",
+   "src": "2643:32685",
+   "dst": "2643:31596",
+   "label": "",
+   "origem": "conector (cotovelo, ligado manualmente)"
+  },
+  {
+   "conn": "2643:32745",
+   "src": "2643:32716",
+   "dst": "2643:31596",
+   "label": "",
+   "origem": "conector (cotovelo, ligado manualmente)"
+  },
+  {
+   "conn": "2643:32776",
+   "src": "2643:32747",
+   "dst": "2643:31596",
+   "label": "",
+   "origem": "conector (cotovelo, ligado manualmente)"
+  },
+  {
+   "conn": "2643:32807",
+   "src": "2643:32778",
+   "dst": "2643:31596",
+   "label": "",
+   "origem": "conector (cotovelo, ligado manualmente)"
+  },
+  {
+   "conn": "2643:32838",
+   "src": "2643:32809",
+   "dst": "2643:31596",
+   "label": "",
+   "origem": "conector (cotovelo, ligado manualmente)"
+  }
+ ]
+}

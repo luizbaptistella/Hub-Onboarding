@@ -1,0 +1,986 @@
+{
+ "screen": "BEN-09",
+ "ds": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU",
+ "markup": "handoff/BEN-09-professor-documento/telas/fechado/screen.html",
+ "instances": [
+  {
+   "component": "AppHeader",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > header:nth-of-type(1)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/AppHeader/README.md",
+   "unknownProps": null,
+   "id": 1,
+   "dsProps": {
+    "back": {
+     "label": "Voltar"
+    },
+    "title": "Validação de benefício",
+    "progress": {
+     "current": 4,
+     "total": 4
+    },
+    "language": false,
+    "help": {
+     "label": "Ajuda"
+    }
+   },
+   "behavior": null,
+   "jsx": "<AppHeader back={{ label: \"Voltar\" }} title=\"Validação de benefício\" progress={{ current: 4, total: 4 }} language={false} help={{ label: \"Ajuda\" }} />",
+   "states": [],
+   "propOptions": {
+    "language": {
+     "options": [
+      "pt-BR",
+      "es",
+      "en"
+     ],
+     "used": "false"
+    },
+    "showBack": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "showHelp": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "back": {
+       "label": "Voltar"
+      },
+      "title": "Validação de benefício",
+      "progress": {
+       "current": 4,
+       "total": 4
+      },
+      "language": false,
+      "help": {
+       "label": "Ajuda"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "component": "PageHeading",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela. No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/PageHeading/README.md",
+   "unknownProps": null,
+   "id": 2,
+   "dsProps": {
+    "tone": "neutral",
+    "title": "Documento professor",
+    "subtitle": "Selecione um dos documentos listados abaixo para continuar com a validação."
+   },
+   "behavior": null,
+   "jsx": "<PageHeading tone=\"neutral\" title=\"Documento professor\" subtitle=\"Selecione um dos documentos listados abaixo para continuar com a validação.\" />",
+   "states": [],
+   "propOptions": {
+    "tone": {
+     "options": [
+      "brand",
+      "neutral"
+     ],
+     "used": "neutral"
+    },
+    "size": {
+     "options": [
+      "md",
+      "sm"
+     ],
+     "used": null
+    },
+    "focusOnMount": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "spaced": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "tone": "neutral",
+      "title": "Documento professor",
+      "subtitle": "Selecione um dos documentos listados abaixo para continuar com a validação."
+     }
+    }
+   ]
+  },
+  {
+   "component": "DocumentOption",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > fieldset:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/DocumentOption/README.md",
+   "unknownProps": null,
+   "id": 3,
+   "dsProps": {
+    "value": "cndb",
+    "title": "CNDB",
+    "description": "Carteira Nacional Docente do Brasil"
+   },
+   "behavior": null,
+   "jsx": "<DocumentOption value=\"cndb\" title=\"CNDB\" description=\"Carteira Nacional Docente do Brasil\" />",
+   "states": [],
+   "propOptions": {
+    "selected": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "expanded": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "value": "cndb",
+      "title": "CNDB",
+      "description": "Carteira Nacional Docente do Brasil"
+     }
+    }
+   ]
+  },
+  {
+   "component": "DocumentOption",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > fieldset:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/DocumentOption/README.md",
+   "unknownProps": null,
+   "id": 4,
+   "dsProps": {
+    "value": "funcional",
+    "title": "Carteira funcional",
+    "description": "Carteira funcional de professor"
+   },
+   "behavior": null,
+   "jsx": "<DocumentOption value=\"funcional\" title=\"Carteira funcional\" description=\"Carteira funcional de professor\" />",
+   "states": [],
+   "propOptions": {
+    "selected": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "expanded": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "value": "funcional",
+      "title": "Carteira funcional",
+      "description": "Carteira funcional de professor"
+     }
+    }
+   ]
+  },
+  {
+   "component": "DocumentOption",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > fieldset:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/DocumentOption/README.md",
+   "unknownProps": null,
+   "id": 5,
+   "dsProps": {
+    "value": "holerite",
+    "title": "Holerite",
+    "description": "Contracheque do mês atual ou do anterior"
+   },
+   "behavior": null,
+   "jsx": "<DocumentOption value=\"holerite\" title=\"Holerite\" description=\"Contracheque do mês atual ou do anterior\" />",
+   "states": [],
+   "propOptions": {
+    "selected": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "expanded": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "value": "holerite",
+      "title": "Holerite",
+      "description": "Contracheque do mês atual ou do anterior"
+     }
+    }
+   ]
+  },
+  {
+   "component": "LegalFooter",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > div:nth-of-type(2) > footer:nth-of-type(1)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/LegalFooter/README.md",
+   "unknownProps": null,
+   "id": 6,
+   "dsProps": {},
+   "behavior": null,
+   "jsx": "<LegalFooter />",
+   "states": [],
+   "propOptions": {},
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {}
+    }
+   ]
+  },
+  {
+   "component": "Barra de status do celular",
+   "ds": false,
+   "local": true,
+   "inDs": false,
+   "selector": "#est-root .est-statusbar",
+   "parent": null,
+   "hidden": false,
+   "note": "Mock do sistema operacional (hora, sinal, Wi-Fi, bateria). Não implementar.",
+   "readme": null,
+   "dsProps": {},
+   "behavior": null,
+   "unknownProps": null,
+   "jsx": null,
+   "states": [],
+   "propOptions": {},
+   "renderStates": [],
+   "id": 7
+  }
+ ],
+ "onlyInVariants": [
+  {
+   "component": "RadioGroup",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > fieldset:nth-of-type(1)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/RadioGroup/README.md",
+   "unknownProps": null,
+   "id": 1001,
+   "variant": "Nenhum escolhido",
+   "dsProps": {
+    "legend": "Qual documento você vai enviar?",
+    "hideLegend": true,
+    "value": ""
+   },
+   "behavior": {
+    "eventos": "onChange"
+   },
+   "jsx": "<RadioGroup legend=\"Qual documento você vai enviar?\" hideLegend value=\"\" onChange={() => {}} />",
+   "states": [
+    "Nenhum escolhido",
+    "CNDB aberta",
+    "Carteira funcional aberta",
+    "Holerite aberto"
+   ],
+   "propOptions": {
+    "hideLegend": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": "true"
+    },
+    "optional": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "disabled": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nenhum escolhido",
+     "props": {
+      "legend": "Qual documento você vai enviar?",
+      "hideLegend": true,
+      "value": "",
+      "onChange": "(fn)"
+     }
+    },
+    {
+     "label": "CNDB aberta",
+     "props": {
+      "legend": "Qual documento você vai enviar?",
+      "hideLegend": true,
+      "value": "cndb",
+      "onChange": "(fn)"
+     }
+    },
+    {
+     "label": "Carteira funcional aberta",
+     "props": {
+      "legend": "Qual documento você vai enviar?",
+      "hideLegend": true,
+      "value": "funcional",
+      "onChange": "(fn)"
+     }
+    },
+    {
+     "label": "Holerite aberto",
+     "props": {
+      "legend": "Qual documento você vai enviar?",
+      "hideLegend": true,
+      "value": "holerite",
+      "onChange": "(fn)"
+     }
+    }
+   ]
+  },
+  {
+   "component": "RadioGroup",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > fieldset:nth-of-type(1)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/RadioGroup/README.md",
+   "unknownProps": null,
+   "id": 1002,
+   "variant": "CNDB aberta",
+   "dsProps": {
+    "legend": "Qual documento você vai enviar?",
+    "hideLegend": true,
+    "value": "cndb"
+   },
+   "behavior": {
+    "eventos": "onChange"
+   },
+   "jsx": "<RadioGroup legend=\"Qual documento você vai enviar?\" hideLegend value=\"cndb\" onChange={() => {}} />",
+   "states": [
+    "Nenhum escolhido",
+    "CNDB aberta",
+    "Carteira funcional aberta",
+    "Holerite aberto"
+   ],
+   "propOptions": {
+    "hideLegend": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": "true"
+    },
+    "optional": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "disabled": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nenhum escolhido",
+     "props": {
+      "legend": "Qual documento você vai enviar?",
+      "hideLegend": true,
+      "value": "",
+      "onChange": "(fn)"
+     }
+    },
+    {
+     "label": "CNDB aberta",
+     "props": {
+      "legend": "Qual documento você vai enviar?",
+      "hideLegend": true,
+      "value": "cndb",
+      "onChange": "(fn)"
+     }
+    },
+    {
+     "label": "Carteira funcional aberta",
+     "props": {
+      "legend": "Qual documento você vai enviar?",
+      "hideLegend": true,
+      "value": "funcional",
+      "onChange": "(fn)"
+     }
+    },
+    {
+     "label": "Holerite aberto",
+     "props": {
+      "legend": "Qual documento você vai enviar?",
+      "hideLegend": true,
+      "value": "holerite",
+      "onChange": "(fn)"
+     }
+    }
+   ]
+  },
+  {
+   "component": "RadioGroup",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > fieldset:nth-of-type(1)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/RadioGroup/README.md",
+   "unknownProps": null,
+   "id": 1003,
+   "variant": "Carteira funcional aberta",
+   "dsProps": {
+    "legend": "Qual documento você vai enviar?",
+    "hideLegend": true,
+    "value": "funcional"
+   },
+   "behavior": {
+    "eventos": "onChange"
+   },
+   "jsx": "<RadioGroup legend=\"Qual documento você vai enviar?\" hideLegend value=\"funcional\" onChange={() => {}} />",
+   "states": [
+    "Nenhum escolhido",
+    "CNDB aberta",
+    "Carteira funcional aberta",
+    "Holerite aberto"
+   ],
+   "propOptions": {
+    "hideLegend": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": "true"
+    },
+    "optional": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "disabled": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nenhum escolhido",
+     "props": {
+      "legend": "Qual documento você vai enviar?",
+      "hideLegend": true,
+      "value": "",
+      "onChange": "(fn)"
+     }
+    },
+    {
+     "label": "CNDB aberta",
+     "props": {
+      "legend": "Qual documento você vai enviar?",
+      "hideLegend": true,
+      "value": "cndb",
+      "onChange": "(fn)"
+     }
+    },
+    {
+     "label": "Carteira funcional aberta",
+     "props": {
+      "legend": "Qual documento você vai enviar?",
+      "hideLegend": true,
+      "value": "funcional",
+      "onChange": "(fn)"
+     }
+    },
+    {
+     "label": "Holerite aberto",
+     "props": {
+      "legend": "Qual documento você vai enviar?",
+      "hideLegend": true,
+      "value": "holerite",
+      "onChange": "(fn)"
+     }
+    }
+   ]
+  },
+  {
+   "component": "RadioGroup",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > fieldset:nth-of-type(1)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/RadioGroup/README.md",
+   "unknownProps": null,
+   "id": 1004,
+   "variant": "Holerite aberto",
+   "dsProps": {
+    "legend": "Qual documento você vai enviar?",
+    "hideLegend": true,
+    "value": "holerite"
+   },
+   "behavior": {
+    "eventos": "onChange"
+   },
+   "jsx": "<RadioGroup legend=\"Qual documento você vai enviar?\" hideLegend value=\"holerite\" onChange={() => {}} />",
+   "states": [
+    "Nenhum escolhido",
+    "CNDB aberta",
+    "Carteira funcional aberta",
+    "Holerite aberto"
+   ],
+   "propOptions": {
+    "hideLegend": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": "true"
+    },
+    "optional": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "disabled": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nenhum escolhido",
+     "props": {
+      "legend": "Qual documento você vai enviar?",
+      "hideLegend": true,
+      "value": "",
+      "onChange": "(fn)"
+     }
+    },
+    {
+     "label": "CNDB aberta",
+     "props": {
+      "legend": "Qual documento você vai enviar?",
+      "hideLegend": true,
+      "value": "cndb",
+      "onChange": "(fn)"
+     }
+    },
+    {
+     "label": "Carteira funcional aberta",
+     "props": {
+      "legend": "Qual documento você vai enviar?",
+      "hideLegend": true,
+      "value": "funcional",
+      "onChange": "(fn)"
+     }
+    },
+    {
+     "label": "Holerite aberto",
+     "props": {
+      "legend": "Qual documento você vai enviar?",
+      "hideLegend": true,
+      "value": "holerite",
+      "onChange": "(fn)"
+     }
+    }
+   ]
+  },
+  {
+   "component": "ActionRow",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > fieldset:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > button:nth-of-type(1)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/ActionRow/README.md",
+   "unknownProps": null,
+   "id": 1005,
+   "variant": "CNDB aberta",
+   "dsProps": {
+    "icon": "camera",
+    "children": "Tirar foto do documento"
+   },
+   "behavior": {
+    "eventos": "onClick"
+   },
+   "jsx": "<ActionRow icon=\"camera\" onClick={() => {}}>Tirar foto do documento</ActionRow>",
+   "states": [],
+   "propOptions": {
+    "icon": {
+     "options": [
+      "camera",
+      "upload"
+     ],
+     "used": "camera"
+    },
+    "disabled": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "CNDB aberta",
+     "props": {
+      "icon": "camera",
+      "children": "Tirar foto do documento",
+      "onClick": "(fn)"
+     }
+    }
+   ]
+  },
+  {
+   "component": "ActionRow",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > fieldset:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > button:nth-of-type(2)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/ActionRow/README.md",
+   "unknownProps": null,
+   "id": 1006,
+   "variant": "CNDB aberta",
+   "dsProps": {
+    "icon": "upload",
+    "children": "Fazer upload do documento"
+   },
+   "behavior": {
+    "eventos": "onClick"
+   },
+   "jsx": "<ActionRow icon=\"upload\" onClick={() => {}}>Fazer upload do documento</ActionRow>",
+   "states": [],
+   "propOptions": {
+    "icon": {
+     "options": [
+      "camera",
+      "upload"
+     ],
+     "used": "upload"
+    },
+    "disabled": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "CNDB aberta",
+     "props": {
+      "icon": "upload",
+      "children": "Fazer upload do documento",
+      "onClick": "(fn)"
+     }
+    }
+   ]
+  },
+  {
+   "component": "ActionRow",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > fieldset:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(1)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/ActionRow/README.md",
+   "unknownProps": null,
+   "id": 1007,
+   "variant": "Carteira funcional aberta",
+   "dsProps": {
+    "icon": "camera",
+    "children": "Tirar foto do documento"
+   },
+   "behavior": {
+    "eventos": "onClick"
+   },
+   "jsx": "<ActionRow icon=\"camera\" onClick={() => {}}>Tirar foto do documento</ActionRow>",
+   "states": [],
+   "propOptions": {
+    "icon": {
+     "options": [
+      "camera",
+      "upload"
+     ],
+     "used": "camera"
+    },
+    "disabled": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Carteira funcional aberta",
+     "props": {
+      "icon": "camera",
+      "children": "Tirar foto do documento",
+      "onClick": "(fn)"
+     }
+    }
+   ]
+  },
+  {
+   "component": "ActionRow",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > fieldset:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(2)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/ActionRow/README.md",
+   "unknownProps": null,
+   "id": 1008,
+   "variant": "Carteira funcional aberta",
+   "dsProps": {
+    "icon": "upload",
+    "children": "Fazer upload do documento"
+   },
+   "behavior": {
+    "eventos": "onClick"
+   },
+   "jsx": "<ActionRow icon=\"upload\" onClick={() => {}}>Fazer upload do documento</ActionRow>",
+   "states": [],
+   "propOptions": {
+    "icon": {
+     "options": [
+      "camera",
+      "upload"
+     ],
+     "used": "upload"
+    },
+    "disabled": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Carteira funcional aberta",
+     "props": {
+      "icon": "upload",
+      "children": "Fazer upload do documento",
+      "onClick": "(fn)"
+     }
+    }
+   ]
+  },
+  {
+   "component": "ActionRow",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > fieldset:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > button:nth-of-type(1)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/ActionRow/README.md",
+   "unknownProps": null,
+   "id": 1009,
+   "variant": "Holerite aberto",
+   "dsProps": {
+    "icon": "camera",
+    "children": "Tirar foto do documento"
+   },
+   "behavior": {
+    "eventos": "onClick"
+   },
+   "jsx": "<ActionRow icon=\"camera\" onClick={() => {}}>Tirar foto do documento</ActionRow>",
+   "states": [],
+   "propOptions": {
+    "icon": {
+     "options": [
+      "camera",
+      "upload"
+     ],
+     "used": "camera"
+    },
+    "disabled": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Holerite aberto",
+     "props": {
+      "icon": "camera",
+      "children": "Tirar foto do documento",
+      "onClick": "(fn)"
+     }
+    }
+   ]
+  },
+  {
+   "component": "ActionRow",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > fieldset:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > button:nth-of-type(2)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/ActionRow/README.md",
+   "unknownProps": null,
+   "id": 1010,
+   "variant": "Holerite aberto",
+   "dsProps": {
+    "icon": "upload",
+    "children": "Fazer upload do documento"
+   },
+   "behavior": {
+    "eventos": "onClick"
+   },
+   "jsx": "<ActionRow icon=\"upload\" onClick={() => {}}>Fazer upload do documento</ActionRow>",
+   "states": [],
+   "propOptions": {
+    "icon": {
+     "options": [
+      "camera",
+      "upload"
+     ],
+     "used": "upload"
+    },
+    "disabled": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Holerite aberto",
+     "props": {
+      "icon": "upload",
+      "children": "Fazer upload do documento",
+      "onClick": "(fn)"
+     }
+    }
+   ]
+  }
+ ],
+ "conditional": [],
+ "localClasses": [
+  "est-statusbar"
+ ],
+ "source": "Captura da renderização real (build-tools/estrangeiro/capture.js) cruzada com ds-index.d.ts."
+}
