@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="213" height="270" viewBox="0 0 213 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="grafismo" clip-path="url(#clip0_0_100)">
+<circle id="Arquibancada" cx="138" cy="135" r="124" stroke-width="22" stroke="white" stroke-opacity="0.05"/>
+<mask id="stroke0_0_100" fill="white">
+<path d="M210 135C210 175.869 177.093 209 136.5 209C95.9071 209 63 175.869 63 135C63 94.1309 95.9071 61 136.5 61C177.093 61 210 94.1309 210 135Z"/>
+</mask>
+<ellipse id="Linha de est&#195;&#161;dio" cx="136.5" cy="135" rx="73.5" ry="74" stroke-width="2" stroke="white" stroke-opacity="0.1" mask="url(#stroke0_0_100)"/>
+</g>
+<defs>
+<clipPath id="clip0_0_100">
+<rect width="213" height="270" fill="white"/>
+</clipPath>
+</defs>
+</svg>

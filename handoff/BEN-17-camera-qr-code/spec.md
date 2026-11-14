@@ -23,7 +23,7 @@ Ler o QR Code do documento com a câmera do celular. É a captura por câmera do
 
 | Componente | Instâncias | JSX (exemplo) | Varia entre variantes | Observação |
 |---|---|---|---|---|
-| `CameraCapture` | 4 | `<CameraCapture state="aligning" frame="card" instruction="Enquadre o QR Code na moldura" successMessage="Perfeito!" onBack={() => {}} onCapture={() => {}} onUseUpload={() => {}} onOpenSet…` | state | No app, autoCapture={true} (captura automática decidida). No hub, a captura automática só liga depois do primeiro toque no visor. |
+| `CameraCapture` | 4 | `<CameraCapture state="aligning" frame="card" instruction="Enquadre o QR Code na moldura" successMessage="Perfeito!" onBack={() => {}} onCapture={() => {}} onOpenSettings={() => {}} />` | state | No app, autoCapture={true} (captura automática decidida). No hub, a captura automática só liga depois do primeiro toque no visor. |
 | `Alert` | 2 | `<Alert tone="warning" title="Não conseguimos ler o QR Code">Enquadre o QR Code inteiro na moldura, com boa luz, e tente de novo.</Alert>` | children, title, tone | — |
 
 Peças fora do DS (só implementadas ou propostas para o DS):
@@ -45,14 +45,16 @@ Gerado do mapa do hub (`handoff/flow.json`).
 | 2 | QR Code não lido (nova tentativa) | [`2643:32188`](https://www.figma.com/design/apbNVzymCikALAJtrz0Zjp/?node-id=2643-32188) | [telas/sem-qr](telas/sem-qr/screen.html) |
 | 3 | QR Code lido | [`2643:32188`](https://www.figma.com/design/apbNVzymCikALAJtrz0Zjp/?node-id=2643-32188) | [telas/lido](telas/lido/screen.html) |
 | 4 | Sem rede no scanner | [`2643:32071`](https://www.figma.com/design/apbNVzymCikALAJtrz0Zjp/?node-id=2643-32071) | [telas/sem-rede](telas/sem-rede/screen.html) |
+| 5 | Sem acesso à câmera (proposta, sem Figma) | sem Figma | [telas/sem-acesso](telas/sem-acesso/screen.html) |
 
 ## Comportamento
 
 - "Enquadre o QR Code na moldura". Ao ler, a barra fica verde com "Perfeito!".
 - **QR não lido (`sem-qr`):** a câmera não leu o código. Aparece o aviso "Não conseguimos ler o QR Code" e a pessoa tenta de novo na mesma tela. Isso é tentativa local, não é reprovação.
-- **Sem conexão (`sem-rede`):** aparece "No momento não conseguimos acessar nossa rede. Verifique sua conexão" (DEC-14).
-- **Documento sem QR Code:** não é válido e a validação não segue. Quem reprova por "QR Code não identificado" é o backend, depois do envio (DEC-19 → BEN-24).
-- "Enviar arquivo" na câmera leva ao upload do PDF oficial (BEN-20). É um atalho da câmera, não um caminho de captura.
+- **Sem conexão (`sem-rede`):** aparece a mensagem genérica "Algo deu errado" (decisão do produto: sem detalhar a falha). Não detalha o tipo de erro (DEC-14).
+- **QR do documento:** é lido por OCR, se houver (decisão do produto). Ausência de QR não é reprovação automática: a confirmar. Quem reprova por "QR Code não identificado" é o backend, depois do envio (DEC-19 → BEN-24).
+- **Sem acesso à câmera (`sem-acesso`, proposta sem Figma):** o DS exige o caminho alternativo quando a câmera é negada. A tela mostra "Abrir configurações" (do sistema do celular, sem ação no protótipo) e "Enviar arquivo", que leva ao upload (BEN-20, `carteirinha` para o estudante e `vazio` para os demais). Fora desse estado não há atalho para upload: a câmera só captura.
+- Avisos (`sem-qr` e `sem-rede`) ficam alinhados à margem da página e com `role="alert"`.
 
 ## Entradas e saídas
 
@@ -71,13 +73,14 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 | Para | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
 | DEC-15 | QR Code identificado com sucesso? | QR Code lido | Automática (timer) | — |
+| BEN-20 | Upload do documento | Enviar arquivo | Caminho alternativo | Sem acesso à câmera (proposta sem Figma): upload de PDF, carteirinha para o estudante e documento para os demais |
 
 ## Pendências
 
 - Quatro cópias do Figma (2643:31575, 31576, 32162, 32188) com a mesma estrutura. O estado de QR não lido não está desenhado: a variante `sem-qr` é proposta.
 - As ilustrações do Figma ainda não foram exportadas para o hub: a tela usa imagens de apoio do fluxo de documento (DOC-03, DOC-04 e DOC-05).
 - Nos fluxos de Professor, Servidor e Aposentado a leitura de QR Code vem depois da foto do documento, mas o tutorial copiou o texto da carteirinha de estudante: o QR é o do próprio documento.
-- Tempo limite de leitura não está desenhado. Confirmar se "Enviar arquivo" na câmera deve existir, já que o upload só aceita PDF oficial.
+- Tempo limite de leitura não está desenhado. O atalho "Enviar arquivo" foi removido da câmera do QR (decisão do produto), e também da câmera do documento.
 
 ## Critérios de aceite
 

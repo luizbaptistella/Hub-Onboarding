@@ -1,25 +1,18 @@
-// BEN-26 · Erro de sistema na validação.
-// ResultHero em tom de erro. Figma 2643:31632 (erro de conexão) e 2643:31627 (erro inesperado).
-// O Figma reaproveita os guias da biometria: cabeçalho "Validação facial" e, no erro de conexão, o texto "Infelizmente sua validação foi reprovada...",
-// que não combina com o título. Aqui o cabeçalho é "Validação de benefício" e o texto do erro de conexão é o do DOC-12 (proposta).
-// props.estado = "conexao" | "inesperado".
+// BEN-26 · Falha de sistema (tela genérica).
+// Única tela para qualquer falha do sistema: conexão, erro inesperado, validação que não concluiu. Decisão do produto:
+// não informar o tipo de falha, para não dar pistas a fraudadores. Falha não usa StatusScreen (regra do DS).
+// Tentar novamente volta à escolha da categoria (mesma regra da reprovação; o protótipo não guarda o passo anterior).
 (function () {
   "use strict";
   var P = window.PalmeirasOnboarding, h = React.createElement, B = window.Ben;
 
-  var T = {
-    conexao: { icon: "wifi_off", title: "Erro de conexão", text: "Verifique sua internet e tente de novo. Suas informações foram mantidas." },
-    inesperado: { icon: "error", title: "Erro inesperado", text: "Aconteceu um erro inesperado, por favor tente novamente mais tarde." },
-    falhou: { icon: "error", title: "Não conseguimos concluir a validação", text: "Houve uma falha ao validar seu benefício. Tente de novo; suas fotos e o arquivo foram mantidos." }
-  };
-
-  function Screen(props) {
-    var t = T[props.estado] || T.conexao;
+  function Screen() {
     return B.Page({ help: false, progress: false, fill: true,
-      children: h(P.ResultHero, { tone: "danger", icon: t.icon, title: t.title, description: t.text, focusOnMount: false, documentTitle: false }),
+      children: h(P.ResultHero, { tone: "danger", icon: "error", title: "Algo deu errado",
+        description: "Não conseguimos concluir sua solicitação agora. Tente novamente em alguns minutos.", focusOnMount: false, documentTitle: false }),
       actions: [
-        h(P.Button, { key: "t", variant: "primary", iconEnd: "refresh", onClick: function () {} }, "Tentar novamente"),
-        h(P.Button, { key: "r", variant: "secondary", iconEnd: "report", onClick: function () {} }, "Reportar problema")
+        h(P.Button, { key: "t", variant: "primary", iconEnd: "refresh", onClick: B.nav("BEN-02-categorias", "padrao") }, "Tentar novamente"),
+        h(P.Button, { key: "r", variant: "secondary", iconEnd: "report", onClick: B.nav("AJD-01-ajuda-abrir-chamado", "") }, "Reportar problema")
       ] });
   }
 

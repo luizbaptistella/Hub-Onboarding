@@ -19,13 +19,12 @@ Escolher a categoria de meia-entrada. Na próxima etapa a pessoa envia o comprov
 
 ## Componentes
 
-4 componentes do DS, 11 instâncias, mais 2 peças fora do DS. Todos são renderizados pelo bundle real do DS (`ellena-hub/ds/bundle.js`). Lista para máquina, com props, opções e estados: [components.json](components.json). Documentação de cada componente no artefato do DS (Palmeiras · Onboarding), em `project/components/<Nome>/README.md`.
+3 componentes do DS, 3 instâncias, mais 3 peças fora do DS. Todos são renderizados pelo bundle real do DS (`ellena-hub/ds/bundle.js`). Lista para máquina, com props, opções e estados: [components.json](components.json). Documentação de cada componente no artefato do DS (Palmeiras · Onboarding), em `project/components/<Nome>/README.md`.
 
 | Componente | Instâncias | JSX (exemplo) | Varia entre variantes | Observação |
 |---|---|---|---|---|
 | `AppHeader` | 1 | `<AppHeader back={{ label: "Voltar" }} title="Validação de benefício" progress={{ current: 4, total: 4 }} language={false} help={{ label: "Ajuda" }} />` | — | — |
 | `PageHeading` | 1 | `<PageHeading tone="neutral" title="Qual é o seu benefício?" subtitle="Escolha sua categoria. Na próxima etapa você envia o comprovante." />` | — | No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe. |
-| `OptionCard` | 8 | `<OptionCard icon="school" title="Estudante" description="Carteirinha estudantil (CIE)" onClick={() => {}} />` | description, icon, title | — |
 | `LegalFooter` | 1 | `<LegalFooter />` | — | — |
 
 Peças fora do DS (só implementadas ou propostas para o DS):
@@ -33,7 +32,8 @@ Peças fora do DS (só implementadas ou propostas para o DS):
 | Peça | Observação |
 |---|---|
 | Barra de status do celular | Mock do sistema operacional (hora, sinal, Wi-Fi, bateria). Não implementar. |
-| Nota informativa | Faixa cinza com ícone e uma frase ("Tem 60 anos ou mais?..."). Proposta: usar Alert tone="info" do DS. |
+| Categoria de meia-entrada (BenefitOption) | Linha clicável com ícone, título, apoio e chevron, reconstruída do Figma 2421:33718 com os ícones originais. O OptionCard do DS tem borda, ícones e pesos diferentes. Proposta para o DS: BenefitOption. |
+| Nota informativa | Faixa cinza com ícone e uma frase (nota do idoso, Figma 2643:31742). Proposta: usar Alert tone="info" do DS. |
 
 Cada categoria é um `OptionCard` do DS (no Figma, o componente BenefitOption: "Botão de categoria de meia-entrada. Toque leva à captura do comprovante da categoria"). A nota sobre idosos é uma peça local (`.ben-note`); proposta: usar `Alert` em tom informativo.
 
@@ -65,7 +65,9 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 | DEC-22 | Benefício disponível? | Não · sem benefício aprovado | Caminho alternativo | Segue para a escolha da categoria |
 | BEN-01 | Tipo de ingresso | Comprar meia-entrada | Caminho principal | Comprar inteira sai do módulo e termina o fluxo. Sem conector no Figma |
 | BEN-30 | Benefício expirado | Enviar novo comprovante | Caminho principal | Volta à escolha da categoria (o protótipo não guarda a categoria anterior) |
-| BEN-24 | Benefício reprovado | Tentar novamente | Voltar | Volta à escolha da categoria: o protótipo não guarda o comprovante anterior (ver BEN-24) |
+| BEN-24 | Benefício reprovado | Tentar novamente | Voltar | Decisão do produto: volta à escolha da categoria |
+| BEN-26 | Falha de sistema (tela genérica) | Tentar novamente | Voltar | Volta à escolha da categoria (mesma regra da reprovação; o protótipo não guarda o passo anterior) |
+| BEN-24 | Benefício reprovado | Enviar novos arquivos | Caminho alternativo | Variante divergências: volta à escolha da categoria |
 
 **Saídas (para onde se vai)**
 

@@ -1,12 +1,12 @@
 /* Componentes do DS Palmeiras · Onboarding, sincronizados com o DS publicado v59 (04/11/2026).
-   Bloco 1: bundle.css v59.
+   Bloco 1: bundle.css v59, com o padding do .po-btn da v68 e a largura total do primário na contagem e na câmera da v69 (revisão 13, 13 e 14/11/2026).
    Bloco 2: regras legadas só para classes que o bundle não define (campos .po-input-md/lg, cabeçalhos, checkbox, toast), por isso vêm depois. */
 body { margin: 0; padding: var(--space-200); font-family: var(--font-body); background: var(--bg-page); color: var(--text-default); -webkit-font-smoothing: antialiased; }
 .po-stack { display: flex; flex-direction: column; gap: var(--space-stack-group); max-width: 327px; }
 .po-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-inline-group); }
 
 /* Button e IconButton */
-.po-btn { position: relative; font-family: var(--font-body); font-size: var(--type-label-lg-size); line-height: var(--type-label-lg-line-height); font-weight: var(--type-label-lg-weight); min-height: var(--size-button); padding: var(--space-150) var(--space-button-inline); border: 1.5px solid transparent; border-radius: var(--radius-lg); background: none; color: var(--text-on-brand); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: var(--space-inline-related); box-sizing: border-box; text-decoration: none; -webkit-tap-highlight-color: transparent; transition: background-color .12s, color .12s, border-color .12s; }
+.po-btn { position: relative; font-family: var(--font-body); font-size: var(--type-label-lg-size); line-height: var(--type-label-lg-line-height); font-weight: var(--type-label-lg-weight); min-height: var(--size-button); padding: var(--space-100) var(--space-button-inline); border: 1.5px solid transparent; border-radius: var(--radius-lg); background: none; color: var(--text-on-brand); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: var(--space-inline-related); box-sizing: border-box; text-decoration: none; -webkit-tap-highlight-color: transparent; transition: background-color .12s, color .12s, border-color .12s; }
 .po-btn-block { width: 100%; }
 .po-btn-primary { background: var(--bg-brand-bold); color: var(--text-on-brand); }
 .po-btn-primary:not([aria-disabled="true"]):hover { background: var(--bg-brand-bold-hovered); }
@@ -367,11 +367,12 @@ body { margin: 0; padding: var(--space-200); font-family: var(--font-body); back
 
 /* RedirectCountdown */
 /* Número aria-hidden, texto visível, região status oculta e as ações: "Continuar agora" (Button accent sm) e "Pausar"/"Retomar" (botão-link com alvo de 44px). Foco em border-focused-on-brand. */
-.po-countdown { display: flex; flex-direction: column; align-items: center; gap: var(--space-stack-related); padding: 0 var(--space-inset-md); }
+.po-countdown { display: flex; flex-direction: column; align-items: stretch; gap: var(--space-stack-related); width: 100%; box-sizing: border-box; }
 .po-countdown-row { display: flex; align-items: center; justify-content: center; gap: var(--space-inline-loose); }
 .po-countdown-number { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: var(--radius-full); background: var(--bg-brand-bold); font-family: var(--font-heading); font-size: var(--type-heading-xl-size); line-height: var(--type-heading-xl-line-height); font-weight: var(--type-heading-xl-weight); font-variant-numeric: tabular-nums; color: var(--text-on-brand); }
 .po-countdown-text { margin: 0; max-width: 260px; font-family: var(--font-body); font-size: var(--type-label-lg-strong-size); line-height: var(--type-label-lg-strong-line-height); font-weight: var(--type-label-lg-strong-weight); color: var(--text-on-brand); }
-.po-countdown-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--space-050) var(--space-inline-loose); }
+.po-countdown-actions { display: flex; flex-direction: column; align-items: stretch; gap: var(--space-050); }
+.po-countdown-actions .po-countdown-pause { align-self: center; }
 .po-countdown-pause { display: inline-flex; align-items: center; min-height: var(--size-touch-target); padding: 0 var(--space-050); border: 0; background: none; cursor: pointer; font-family: var(--font-body); font-size: var(--type-label-lg-strong-size); line-height: var(--type-label-lg-strong-line-height); font-weight: var(--type-label-lg-strong-weight); color: var(--text-on-brand); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
 .po-countdown-pause:hover { text-decoration-thickness: 2px; }
 .po-countdown .po-btn:focus-visible, .po-countdown-pause:focus-visible { outline: 2px solid var(--border-focused-on-brand); outline-offset: 2px; }
@@ -600,7 +601,7 @@ body { margin: 0; padding: var(--space-200); font-family: var(--font-body); back
 .po-scanframe-camera.po-scanframe-solid { border: 5px solid var(--border-success-bold); outline: 2px solid var(--camera-fg); outline-offset: 0; }
 .po-scanframe-camera.po-scanframe-solid::after { content: ""; position: absolute; inset: 0; border: 2px solid var(--camera-fg); }
 .po-camera-panel { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--space-stack-loose); padding: var(--space-page-inline); color: var(--camera-fg); text-align: center; }
-.po-camera-panel .po-btn { max-width: 279px; }
+.po-camera-panel .po-btn { align-self: stretch; }
 .po-camera-panel-text { margin: 0; font-family: var(--font-body); font-size: var(--type-body-md-size); line-height: var(--type-body-md-line-height); font-weight: var(--type-body-md-weight); }
 .po-camera-footer { flex: none; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; height: var(--size-camera-footer); padding: 0 var(--space-inset-md); box-sizing: border-box; background: var(--camera-bg); }
 .po-camera-footer-side { display: flex; }
@@ -691,3 +692,30 @@ body { margin: 0; padding: var(--space-200); font-family: var(--font-body); back
 .po-select-empty select { color: var(--text-subtle); }
 .po-select:focus-within { border-color: var(--border-focused); box-shadow: 0 0 0 1px var(--border-focused); }
 .po-select.po-input-error { background: var(--bg-danger-subtlest); border-color: var(--border-danger-bold); }
+
+/* Dropdown (usa a base Field e a caixa po-field-control, como o Select): gatilho de 44px, menu com itens de 48px (64 com descrição), marca de escolha. */
+.po-dropdown { position: relative; padding: 0; cursor: pointer; }
+.po-dropdown:hover { border-color: var(--border-input-hovered); }
+.po-dropdown.is-open, .po-dropdown:focus-within { border-color: var(--border-focused); box-shadow: 0 0 0 1px var(--border-focused); }
+.po-dropdown-trigger { all: unset; box-sizing: border-box; display: flex; align-items: center; gap: var(--space-inline-related); flex: 1 1 auto; min-width: 0; height: 100%; padding: 0 var(--space-control-inline); border-radius: inherit; cursor: pointer; font-family: var(--font-body); font-size: var(--type-body-lg-size); line-height: var(--type-body-lg-line-height); font-weight: var(--type-body-lg-weight); color: var(--text-default); }
+.po-dropdown-trigger:focus-visible { outline: 2px solid var(--border-focused); outline-offset: 2px; }
+.po-dropdown-trigger[disabled] { cursor: not-allowed; color: var(--text-disabled); }
+.po-dropdown-value { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.po-dropdown-empty .po-dropdown-value { color: var(--text-subtle); }
+.po-dropdown-chevron { flex: none; display: inline-flex; margin-right: var(--space-050); color: var(--icon-subtle); }
+.po-field-invalid .po-dropdown { background: var(--bg-danger-subtlest); border-color: var(--border-danger-bold); }
+.po-dropdown-list { position: absolute; z-index: 20; left: 0; right: 0; top: calc(100% + var(--space-050)); margin: 0; padding: var(--space-050); list-style: none; max-height: 320px; overflow-y: auto; box-sizing: border-box; background: var(--bg-surface); border: 1px solid var(--border-default); border-radius: var(--radius-lg); box-shadow: var(--shadow-md); }
+.po-dropdown-option { display: flex; align-items: center; gap: var(--space-inline-group); min-height: var(--size-menu-item); padding: var(--space-150) var(--space-150) var(--space-150) var(--space-200); border-radius: var(--radius-md); font-family: var(--font-body); font-size: var(--type-body-lg-size); line-height: var(--type-body-lg-line-height); font-weight: var(--type-body-lg-weight); color: var(--text-default); cursor: pointer; outline: none; }
+.po-dropdown-option.has-desc { min-height: 64px; }
+.po-dropdown-option:hover, .po-dropdown-option:focus { background: var(--bg-neutral-subtle-hovered); }
+.po-dropdown-option:focus-visible { outline: 2px solid var(--border-focused); outline-offset: -2px; }
+.po-dropdown-option[aria-selected="true"] { font-weight: var(--type-label-lg-strong-weight); }
+.po-dropdown-option.is-selected { background: var(--bg-brand-subtlest); }
+.po-dropdown-text { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; }
+.po-dropdown-label-text { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.po-dropdown-desc { font-family: var(--font-body); font-size: var(--type-body-sm-size); line-height: var(--type-body-sm-line-height); font-weight: var(--type-body-sm-weight); color: var(--text-subtle); }
+.po-dropdown-check { flex: none; margin-left: auto; color: var(--icon-brand); visibility: hidden; }
+.po-dropdown-option[aria-selected="true"] .po-dropdown-check { visibility: visible; }
+.po-dropdown-ico { flex: none; display: inline-flex; align-items: center; justify-content: center; width: var(--size-icon-lg); height: var(--size-icon-lg); border-radius: var(--radius-md); background: var(--bg-brand-subtlest); color: var(--icon-brand); }
+.po-dropdown-av { flex: none; display: inline-flex; align-items: center; justify-content: center; width: var(--size-icon-lg); height: var(--size-icon-lg); border-radius: var(--radius-full); background: var(--bg-brand-subtlest); color: var(--text-brand); overflow: hidden; font-family: var(--font-body); font-size: var(--type-label-md-strong-size); line-height: 1; font-weight: var(--type-label-md-strong-weight); }
+.po-dropdown-av img { width: 100%; height: 100%; object-fit: cover; }

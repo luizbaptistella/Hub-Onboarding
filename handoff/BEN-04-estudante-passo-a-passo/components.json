@@ -138,126 +138,6 @@
    ]
   },
   {
-   "component": "StepNumber",
-   "ds": true,
-   "local": false,
-   "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > ol:nth-of-type(1) > li:nth-of-type(1) > span:nth-of-type(1)",
-   "parent": null,
-   "hidden": false,
-   "note": "Componente real do DS, com as props usadas nesta tela.",
-   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/StepNumber/README.md",
-   "unknownProps": null,
-   "id": 3,
-   "dsProps": {
-    "value": 1,
-    "total": 3,
-    "decorative": true
-   },
-   "behavior": null,
-   "jsx": "<StepNumber value={1} total={3} decorative />",
-   "states": [],
-   "propOptions": {
-    "decorative": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": "true"
-    }
-   },
-   "renderStates": [
-    {
-     "label": "Nesta tela",
-     "props": {
-      "value": 1,
-      "total": 3,
-      "decorative": true
-     }
-    }
-   ]
-  },
-  {
-   "component": "StepNumber",
-   "ds": true,
-   "local": false,
-   "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > ol:nth-of-type(1) > li:nth-of-type(2) > span:nth-of-type(1)",
-   "parent": null,
-   "hidden": false,
-   "note": "Componente real do DS, com as props usadas nesta tela.",
-   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/StepNumber/README.md",
-   "unknownProps": null,
-   "id": 4,
-   "dsProps": {
-    "value": 2,
-    "total": 3,
-    "decorative": true
-   },
-   "behavior": null,
-   "jsx": "<StepNumber value={2} total={3} decorative />",
-   "states": [],
-   "propOptions": {
-    "decorative": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": "true"
-    }
-   },
-   "renderStates": [
-    {
-     "label": "Nesta tela",
-     "props": {
-      "value": 2,
-      "total": 3,
-      "decorative": true
-     }
-    }
-   ]
-  },
-  {
-   "component": "StepNumber",
-   "ds": true,
-   "local": false,
-   "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > ol:nth-of-type(1) > li:nth-of-type(3) > span:nth-of-type(1)",
-   "parent": null,
-   "hidden": false,
-   "note": "Componente real do DS, com as props usadas nesta tela.",
-   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/StepNumber/README.md",
-   "unknownProps": null,
-   "id": 5,
-   "dsProps": {
-    "value": 3,
-    "total": 3,
-    "decorative": true
-   },
-   "behavior": null,
-   "jsx": "<StepNumber value={3} total={3} decorative />",
-   "states": [],
-   "propOptions": {
-    "decorative": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": "true"
-    }
-   },
-   "renderStates": [
-    {
-     "label": "Nesta tela",
-     "props": {
-      "value": 3,
-      "total": 3,
-      "decorative": true
-     }
-    }
-   ]
-  },
-  {
    "component": "Button",
    "ds": true,
    "local": false,
@@ -268,7 +148,7 @@
    "note": "Componente real do DS, com as props usadas nesta tela.",
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Button/README.md",
    "unknownProps": null,
-   "id": 6,
+   "id": 3,
    "dsProps": {
     "variant": "primary",
     "iconEnd": "arrow_forward",
@@ -348,17 +228,17 @@
    "states": [],
    "propOptions": {},
    "renderStates": [],
-   "id": 7
+   "id": 4
   },
   {
-   "component": "Lista de motivos",
+   "component": "Lista de passos com ilustração",
    "ds": false,
    "local": true,
    "inDs": false,
-   "selector": "#est-root .est-motivos",
+   "selector": "#est-root .ben-passos",
    "parent": null,
    "hidden": false,
-   "note": "Lista simples (título + ul). Proposta: usar List do DS.",
+   "note": "Passo com ilustração recortada (fundo #f0f4ef), selo verde numerado e texto, reconstruído do Figma 2643:32429. O StepNumber do DS é cinza e não tem ilustração. Proposta para o DS.",
    "readme": null,
    "dsProps": {},
    "behavior": null,
@@ -367,34 +247,14 @@
    "states": [],
    "propOptions": {},
    "renderStates": [],
-   "id": 8
-  },
-  {
-   "component": "Cartão de ingresso",
-   "ds": false,
-   "local": true,
-   "inDs": false,
-   "selector": "#est-root .ben-ticket",
-   "parent": null,
-   "hidden": false,
-   "note": "Cartão com selo, título, texto e botão (Inteira e Meia-entrada). O DS não tem cartão de ingresso. Proposta para o DS.",
-   "readme": null,
-   "dsProps": {},
-   "behavior": null,
-   "unknownProps": null,
-   "jsx": null,
-   "states": [],
-   "propOptions": {},
-   "renderStates": [],
-   "id": 9
+   "id": 5
   }
  ],
  "onlyInVariants": [],
  "conditional": [],
  "localClasses": [
   "est-statusbar",
-  "est-motivos",
-  "ben-ticket"
+  "ben-passos"
  ],
  "source": "Captura da renderização real (build-tools/estrangeiro/capture.js) cruzada com ds-index.d.ts."
 }

@@ -7,7 +7,7 @@
 
   function Screen() {
     return B.Page({ help: false, progress: false, fill: true,
-      children: h(P.ResultHero, { tone: "warning", icon: "schedule", title: "Seu benefício expirou",
+      children: h(P.ResultHero, { tone: "warning", icon: "event_busy", title: "Seu benefício expirou",
         description: "A validade do seu benefício acabou. Envie um novo comprovante para validar de novo.", focusOnMount: false, documentTitle: false }),
       actions: h(P.Button, { variant: "primary", iconEnd: "arrow_forward", onClick: B.nav("BEN-02-categorias", "padrao") }, "Enviar novo comprovante") });
   }

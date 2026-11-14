@@ -25,8 +25,7 @@ Mostrar que a meia-entrada já está validada e levar à compra do ingresso com 
 |---|---|---|---|---|
 | `AppHeader` | 1 | `<AppHeader back={{ label: "Voltar" }} title="Validação de benefício" language={false} help={{ label: "Ajuda" }} />` | — | — |
 | `PageHeading` | 1 | `<PageHeading tone="brand" title="Meia-entrada já validada!" subtitle="Seu benefício de meia-entrada já está validado. Clique no banner abaixo para comprar seu ingresso com desconto." />` | — | No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe. |
-| `Button` | 1 | `<Button variant="secondary" iconEnd="arrow_forward" onClick={() => {}}>Comprar ingresso com desconto</Button>` | — | — |
-| `LegalFooter` | 1 | `<LegalFooter />` | — | — |
+| `Button` | 1 | `<Button variant="secondary" onClick={() => {}}>Comprar ingresso com desconto</Button>` | — | — |
 
 Peças fora do DS (só implementadas ou propostas para o DS):
 
@@ -81,6 +80,9 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 - O desconto de 50% é igual em todos os públicos; confirmar se vem do tenant.
 - A entrada ("Benefício disponível") não tem conector no Figma; é a resposta direta da API.
 - O Figma 2643:32747 usa um print colado como imagem.
+- **Pixel a pixel com o Figma (2026-11-14).** O banner (332 x 450) usa camadas absolutas com as medidas do Figma, os sete mascotes e o grafismo (`img/`, exportados do Figma; os PNGs foram reduzidos para 512 px de largura). Rodapé só com o copyright (sem Termos de Uso e Política de Privacidade), fundo `#f7f7f8` e título `#006437`, como no Figma. As cores do banner e da tela são as do Figma (`#006437`, `#aff062`, `#b0e671`, `#002313`, `#d9d9de`, `#55555f`, `#92929d`), não tokens do DS: o DS não tem banner de ingresso nem esse verde. O "50" usa Inter Black (900), carregada nos `screen.html`.
+- A barra de status do celular (mock) mostra 9:41 e o Figma mostra 11:00; o cabeçalho é o AppHeader do DS. Não foram alterados.
+- As marcações estáticas dos `screen.html` desta tela ficaram com o banner antigo até a próxima regeneração (a página monta o banner novo pelo `tela.js`).
 
 ## Critérios de aceite
 

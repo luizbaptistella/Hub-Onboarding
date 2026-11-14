@@ -129,6 +129,7 @@
    "jsx": "<AppHeader back={{ label: \"Voltar\" }} title=\"Validação de benefício\" progress={{ current: 4, total: 4 }} language={false} help={{ label: \"Ajuda\" }} />",
    "states": [
     "Área vazia",
+    "Laudo médico em PDF (qualquer origem)",
     "Carteirinha digital"
    ],
    "propOptions": {
@@ -163,6 +164,23 @@
        "label": "Voltar"
       },
       "title": "Validação de benefício",
+      "progress": {
+       "current": 4,
+       "total": 4
+      },
+      "language": false,
+      "help": {
+       "label": "Ajuda"
+      }
+     }
+    },
+    {
+     "label": "Laudo médico em PDF (qualquer origem)",
+     "props": {
+      "back": {
+       "label": "Voltar"
+      },
+      "title": "Laudo Médico",
       "progress": {
        "current": 4,
        "total": 4
@@ -223,6 +241,7 @@
    "jsx": "<AppHeader back={{ label: \"Voltar\" }} title=\"Validação de benefício\" progress={{ current: 4, total: 4 }} language={false} help={{ label: \"Ajuda\" }} />",
    "states": [
     "Área vazia",
+    "Laudo médico em PDF (qualquer origem)",
     "Carteirinha digital"
    ],
    "propOptions": {
@@ -257,6 +276,23 @@
        "label": "Voltar"
       },
       "title": "Validação de benefício",
+      "progress": {
+       "current": 4,
+       "total": 4
+      },
+      "language": false,
+      "help": {
+       "label": "Ajuda"
+      }
+     }
+    },
+    {
+     "label": "Laudo médico em PDF (qualquer origem)",
+     "props": {
+      "back": {
+       "label": "Voltar"
+      },
+      "title": "Laudo Médico",
       "progress": {
        "current": 4,
        "total": 4
@@ -298,12 +334,12 @@
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/AppHeader/README.md",
    "unknownProps": null,
    "id": 1003,
-   "variant": "Carteirinha digital",
+   "variant": "Laudo médico em PDF (qualquer origem)",
    "dsProps": {
     "back": {
      "label": "Voltar"
     },
-    "title": "Validação estudantil",
+    "title": "Laudo Médico",
     "progress": {
      "current": 4,
      "total": 4
@@ -314,9 +350,10 @@
     }
    },
    "behavior": null,
-   "jsx": "<AppHeader back={{ label: \"Voltar\" }} title=\"Validação estudantil\" progress={{ current: 4, total: 4 }} language={false} help={{ label: \"Ajuda\" }} />",
+   "jsx": "<AppHeader back={{ label: \"Voltar\" }} title=\"Laudo Médico\" progress={{ current: 4, total: 4 }} language={false} help={{ label: \"Ajuda\" }} />",
    "states": [
     "Área vazia",
+    "Laudo médico em PDF (qualquer origem)",
     "Carteirinha digital"
    ],
    "propOptions": {
@@ -351,6 +388,23 @@
        "label": "Voltar"
       },
       "title": "Validação de benefício",
+      "progress": {
+       "current": 4,
+       "total": 4
+      },
+      "language": false,
+      "help": {
+       "label": "Ajuda"
+      }
+     }
+    },
+    {
+     "label": "Laudo médico em PDF (qualquer origem)",
+     "props": {
+      "back": {
+       "label": "Voltar"
+      },
+      "title": "Laudo Médico",
       "progress": {
        "current": 4,
        "total": 4
@@ -392,12 +446,12 @@
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/AppHeader/README.md",
    "unknownProps": null,
    "id": 1004,
-   "variant": "Arquivo escolhido (sem Figma)",
+   "variant": "Carteirinha digital",
    "dsProps": {
     "back": {
      "label": "Voltar"
     },
-    "title": "Validação de benefício",
+    "title": "Validação estudantil",
     "progress": {
      "current": 4,
      "total": 4
@@ -408,9 +462,10 @@
     }
    },
    "behavior": null,
-   "jsx": "<AppHeader back={{ label: \"Voltar\" }} title=\"Validação de benefício\" progress={{ current: 4, total: 4 }} language={false} help={{ label: \"Ajuda\" }} />",
+   "jsx": "<AppHeader back={{ label: \"Voltar\" }} title=\"Validação estudantil\" progress={{ current: 4, total: 4 }} language={false} help={{ label: \"Ajuda\" }} />",
    "states": [
     "Área vazia",
+    "Laudo médico em PDF (qualquer origem)",
     "Carteirinha digital"
    ],
    "propOptions": {
@@ -456,6 +511,135 @@
      }
     },
     {
+     "label": "Laudo médico em PDF (qualquer origem)",
+     "props": {
+      "back": {
+       "label": "Voltar"
+      },
+      "title": "Laudo Médico",
+      "progress": {
+       "current": 4,
+       "total": 4
+      },
+      "language": false,
+      "help": {
+       "label": "Ajuda"
+      }
+     }
+    },
+    {
+     "label": "Carteirinha digital",
+     "props": {
+      "back": {
+       "label": "Voltar"
+      },
+      "title": "Validação estudantil",
+      "progress": {
+       "current": 4,
+       "total": 4
+      },
+      "language": false,
+      "help": {
+       "label": "Ajuda"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "component": "AppHeader",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > header:nth-of-type(1)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/AppHeader/README.md",
+   "unknownProps": null,
+   "id": 1005,
+   "variant": "Arquivo escolhido (sem Figma)",
+   "dsProps": {
+    "back": {
+     "label": "Voltar"
+    },
+    "title": "Validação de benefício",
+    "progress": {
+     "current": 4,
+     "total": 4
+    },
+    "language": false,
+    "help": {
+     "label": "Ajuda"
+    }
+   },
+   "behavior": null,
+   "jsx": "<AppHeader back={{ label: \"Voltar\" }} title=\"Validação de benefício\" progress={{ current: 4, total: 4 }} language={false} help={{ label: \"Ajuda\" }} />",
+   "states": [
+    "Área vazia",
+    "Laudo médico em PDF (qualquer origem)",
+    "Carteirinha digital"
+   ],
+   "propOptions": {
+    "language": {
+     "options": [
+      "pt-BR",
+      "es",
+      "en"
+     ],
+     "used": "false"
+    },
+    "showBack": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "showHelp": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Área vazia",
+     "props": {
+      "back": {
+       "label": "Voltar"
+      },
+      "title": "Validação de benefício",
+      "progress": {
+       "current": 4,
+       "total": 4
+      },
+      "language": false,
+      "help": {
+       "label": "Ajuda"
+      }
+     }
+    },
+    {
+     "label": "Laudo médico em PDF (qualquer origem)",
+     "props": {
+      "back": {
+       "label": "Voltar"
+      },
+      "title": "Laudo Médico",
+      "progress": {
+       "current": 4,
+       "total": 4
+      },
+      "language": false,
+      "help": {
+       "label": "Ajuda"
+      }
+     }
+    },
+    {
      "label": "Carteirinha digital",
      "props": {
       "back": {
@@ -485,7 +669,7 @@
    "note": "Componente real do DS, com as props usadas nesta tela. No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe.",
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/PageHeading/README.md",
    "unknownProps": null,
-   "id": 1005,
+   "id": 1006,
    "variant": "Área vazia",
    "dsProps": {
     "tone": "neutral",
@@ -496,6 +680,7 @@
    "jsx": "<PageHeading tone=\"neutral\" title=\"Faça upload do seu documento\" subtitle=\"Escolha o PDF oficial, baixado da plataforma do governo. Não use foto nem imagem da galeria.\" />",
    "states": [
     "Área vazia",
+    "Laudo médico em PDF (qualquer origem)",
     "Carteirinha digital"
    ],
    "propOptions": {
@@ -540,80 +725,13 @@
      }
     },
     {
-     "label": "Carteirinha digital",
+     "label": "Laudo médico em PDF (qualquer origem)",
      "props": {
       "tone": "neutral",
       "focusOnMount": false,
       "documentTitle": false,
-      "title": "Faça upload da sua carteirinha de estudante",
-      "subtitle": "Escolha o PDF oficial, baixado da plataforma do governo. Não use foto nem imagem da galeria."
-     }
-    }
-   ]
-  },
-  {
-   "component": "PageHeading",
-   "ds": true,
-   "local": false,
-   "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1)",
-   "parent": null,
-   "hidden": false,
-   "note": "Componente real do DS, com as props usadas nesta tela. No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe.",
-   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/PageHeading/README.md",
-   "unknownProps": null,
-   "id": 1006,
-   "variant": "Arquivo recusado (não é PDF oficial)",
-   "dsProps": {
-    "tone": "neutral",
-    "title": "Faça upload do seu documento",
-    "subtitle": "Escolha o PDF oficial, baixado da plataforma do governo. Não use foto nem imagem da galeria."
-   },
-   "behavior": null,
-   "jsx": "<PageHeading tone=\"neutral\" title=\"Faça upload do seu documento\" subtitle=\"Escolha o PDF oficial, baixado da plataforma do governo. Não use foto nem imagem da galeria.\" />",
-   "states": [
-    "Área vazia",
-    "Carteirinha digital"
-   ],
-   "propOptions": {
-    "tone": {
-     "options": [
-      "brand",
-      "neutral"
-     ],
-     "used": "neutral"
-    },
-    "size": {
-     "options": [
-      "md",
-      "sm"
-     ],
-     "used": null
-    },
-    "focusOnMount": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "spaced": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    }
-   },
-   "renderStates": [
-    {
-     "label": "Área vazia",
-     "props": {
-      "tone": "neutral",
-      "focusOnMount": false,
-      "documentTitle": false,
-      "title": "Faça upload do seu documento",
-      "subtitle": "Escolha o PDF oficial, baixado da plataforma do governo. Não use foto nem imagem da galeria."
+      "title": "Envie o PDF do laudo médico",
+      "subtitle": "Envie o PDF do laudo, de qualquer origem. Os dados são conferidos por OCR."
      }
     },
     {
@@ -640,16 +758,17 @@
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/PageHeading/README.md",
    "unknownProps": null,
    "id": 1007,
-   "variant": "Carteirinha digital",
+   "variant": "Arquivo recusado (não é PDF oficial)",
    "dsProps": {
     "tone": "neutral",
-    "title": "Faça upload da sua carteirinha de estudante",
+    "title": "Faça upload do seu documento",
     "subtitle": "Escolha o PDF oficial, baixado da plataforma do governo. Não use foto nem imagem da galeria."
    },
    "behavior": null,
-   "jsx": "<PageHeading tone=\"neutral\" title=\"Faça upload da sua carteirinha de estudante\" subtitle=\"Escolha o PDF oficial, baixado da plataforma do governo. Não use foto nem imagem da galeria.\" />",
+   "jsx": "<PageHeading tone=\"neutral\" title=\"Faça upload do seu documento\" subtitle=\"Escolha o PDF oficial, baixado da plataforma do governo. Não use foto nem imagem da galeria.\" />",
    "states": [
     "Área vazia",
+    "Laudo médico em PDF (qualquer origem)",
     "Carteirinha digital"
    ],
    "propOptions": {
@@ -691,6 +810,16 @@
       "documentTitle": false,
       "title": "Faça upload do seu documento",
       "subtitle": "Escolha o PDF oficial, baixado da plataforma do governo. Não use foto nem imagem da galeria."
+     }
+    },
+    {
+     "label": "Laudo médico em PDF (qualquer origem)",
+     "props": {
+      "tone": "neutral",
+      "focusOnMount": false,
+      "documentTitle": false,
+      "title": "Envie o PDF do laudo médico",
+      "subtitle": "Envie o PDF do laudo, de qualquer origem. Os dados são conferidos por OCR."
      }
     },
     {
@@ -717,16 +846,17 @@
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/PageHeading/README.md",
    "unknownProps": null,
    "id": 1008,
-   "variant": "Arquivo escolhido (sem Figma)",
+   "variant": "Laudo médico em PDF (qualquer origem)",
    "dsProps": {
     "tone": "neutral",
-    "title": "Faça upload do seu documento",
-    "subtitle": "Escolha o PDF oficial, baixado da plataforma do governo. Não use foto nem imagem da galeria."
+    "title": "Envie o PDF do laudo médico",
+    "subtitle": "Envie o PDF do laudo, de qualquer origem. Os dados são conferidos por OCR."
    },
    "behavior": null,
-   "jsx": "<PageHeading tone=\"neutral\" title=\"Faça upload do seu documento\" subtitle=\"Escolha o PDF oficial, baixado da plataforma do governo. Não use foto nem imagem da galeria.\" />",
+   "jsx": "<PageHeading tone=\"neutral\" title=\"Envie o PDF do laudo médico\" subtitle=\"Envie o PDF do laudo, de qualquer origem. Os dados são conferidos por OCR.\" />",
    "states": [
     "Área vazia",
+    "Laudo médico em PDF (qualquer origem)",
     "Carteirinha digital"
    ],
    "propOptions": {
@@ -771,6 +901,192 @@
      }
     },
     {
+     "label": "Laudo médico em PDF (qualquer origem)",
+     "props": {
+      "tone": "neutral",
+      "focusOnMount": false,
+      "documentTitle": false,
+      "title": "Envie o PDF do laudo médico",
+      "subtitle": "Envie o PDF do laudo, de qualquer origem. Os dados são conferidos por OCR."
+     }
+    },
+    {
+     "label": "Carteirinha digital",
+     "props": {
+      "tone": "neutral",
+      "focusOnMount": false,
+      "documentTitle": false,
+      "title": "Faça upload da sua carteirinha de estudante",
+      "subtitle": "Escolha o PDF oficial, baixado da plataforma do governo. Não use foto nem imagem da galeria."
+     }
+    }
+   ]
+  },
+  {
+   "component": "PageHeading",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela. No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/PageHeading/README.md",
+   "unknownProps": null,
+   "id": 1009,
+   "variant": "Carteirinha digital",
+   "dsProps": {
+    "tone": "neutral",
+    "title": "Faça upload da sua carteirinha de estudante",
+    "subtitle": "Escolha o PDF oficial, baixado da plataforma do governo. Não use foto nem imagem da galeria."
+   },
+   "behavior": null,
+   "jsx": "<PageHeading tone=\"neutral\" title=\"Faça upload da sua carteirinha de estudante\" subtitle=\"Escolha o PDF oficial, baixado da plataforma do governo. Não use foto nem imagem da galeria.\" />",
+   "states": [
+    "Área vazia",
+    "Laudo médico em PDF (qualquer origem)",
+    "Carteirinha digital"
+   ],
+   "propOptions": {
+    "tone": {
+     "options": [
+      "brand",
+      "neutral"
+     ],
+     "used": "neutral"
+    },
+    "size": {
+     "options": [
+      "md",
+      "sm"
+     ],
+     "used": null
+    },
+    "focusOnMount": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "spaced": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Área vazia",
+     "props": {
+      "tone": "neutral",
+      "focusOnMount": false,
+      "documentTitle": false,
+      "title": "Faça upload do seu documento",
+      "subtitle": "Escolha o PDF oficial, baixado da plataforma do governo. Não use foto nem imagem da galeria."
+     }
+    },
+    {
+     "label": "Laudo médico em PDF (qualquer origem)",
+     "props": {
+      "tone": "neutral",
+      "focusOnMount": false,
+      "documentTitle": false,
+      "title": "Envie o PDF do laudo médico",
+      "subtitle": "Envie o PDF do laudo, de qualquer origem. Os dados são conferidos por OCR."
+     }
+    },
+    {
+     "label": "Carteirinha digital",
+     "props": {
+      "tone": "neutral",
+      "focusOnMount": false,
+      "documentTitle": false,
+      "title": "Faça upload da sua carteirinha de estudante",
+      "subtitle": "Escolha o PDF oficial, baixado da plataforma do governo. Não use foto nem imagem da galeria."
+     }
+    }
+   ]
+  },
+  {
+   "component": "PageHeading",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela. No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/PageHeading/README.md",
+   "unknownProps": null,
+   "id": 1010,
+   "variant": "Arquivo escolhido (sem Figma)",
+   "dsProps": {
+    "tone": "neutral",
+    "title": "Faça upload do seu documento",
+    "subtitle": "Escolha o PDF oficial, baixado da plataforma do governo. Não use foto nem imagem da galeria."
+   },
+   "behavior": null,
+   "jsx": "<PageHeading tone=\"neutral\" title=\"Faça upload do seu documento\" subtitle=\"Escolha o PDF oficial, baixado da plataforma do governo. Não use foto nem imagem da galeria.\" />",
+   "states": [
+    "Área vazia",
+    "Laudo médico em PDF (qualquer origem)",
+    "Carteirinha digital"
+   ],
+   "propOptions": {
+    "tone": {
+     "options": [
+      "brand",
+      "neutral"
+     ],
+     "used": "neutral"
+    },
+    "size": {
+     "options": [
+      "md",
+      "sm"
+     ],
+     "used": null
+    },
+    "focusOnMount": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "spaced": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Área vazia",
+     "props": {
+      "tone": "neutral",
+      "focusOnMount": false,
+      "documentTitle": false,
+      "title": "Faça upload do seu documento",
+      "subtitle": "Escolha o PDF oficial, baixado da plataforma do governo. Não use foto nem imagem da galeria."
+     }
+    },
+    {
+     "label": "Laudo médico em PDF (qualquer origem)",
+     "props": {
+      "tone": "neutral",
+      "focusOnMount": false,
+      "documentTitle": false,
+      "title": "Envie o PDF do laudo médico",
+      "subtitle": "Envie o PDF do laudo, de qualquer origem. Os dados são conferidos por OCR."
+     }
+    },
+    {
      "label": "Carteirinha digital",
      "props": {
       "tone": "neutral",
@@ -793,7 +1109,7 @@
    "note": "Componente real do DS, com as props usadas nesta tela.",
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/UploadArea/README.md",
    "unknownProps": null,
-   "id": 1009,
+   "id": 1011,
    "variant": "Área vazia",
    "dsProps": {
     "id": "ben-upload",
@@ -810,6 +1126,7 @@
    "states": [
     "Área vazia",
     "Arquivo recusado (não é PDF oficial)",
+    "Laudo médico em PDF (qualquer origem)",
     "Carteirinha digital",
     "Arquivo escolhido (sem Figma)"
    ],
@@ -860,6 +1177,19 @@
      }
     },
     {
+     "label": "Laudo médico em PDF (qualquer origem)",
+     "props": {
+      "id": "ben-upload",
+      "label": "Laudo médico",
+      "status": "idle",
+      "accept": "application/pdf",
+      "typeError": "O arquivo deve ser um PDF.",
+      "hint": "PDF de qualquer origem, até 5 MB.",
+      "onFile": "(fn)",
+      "onRemove": "(fn)"
+     }
+    },
+    {
      "label": "Carteirinha digital",
      "props": {
       "id": "ben-upload",
@@ -902,7 +1232,7 @@
    "note": "Componente real do DS, com as props usadas nesta tela.",
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/UploadArea/README.md",
    "unknownProps": null,
-   "id": 1010,
+   "id": 1012,
    "variant": "Arquivo recusado (não é PDF oficial)",
    "dsProps": {
     "id": "ben-upload",
@@ -920,6 +1250,7 @@
    "states": [
     "Área vazia",
     "Arquivo recusado (não é PDF oficial)",
+    "Laudo médico em PDF (qualquer origem)",
     "Carteirinha digital",
     "Arquivo escolhido (sem Figma)"
    ],
@@ -970,6 +1301,19 @@
      }
     },
     {
+     "label": "Laudo médico em PDF (qualquer origem)",
+     "props": {
+      "id": "ben-upload",
+      "label": "Laudo médico",
+      "status": "idle",
+      "accept": "application/pdf",
+      "typeError": "O arquivo deve ser um PDF.",
+      "hint": "PDF de qualquer origem, até 5 MB.",
+      "onFile": "(fn)",
+      "onRemove": "(fn)"
+     }
+    },
+    {
      "label": "Carteirinha digital",
      "props": {
       "id": "ben-upload",
@@ -1012,23 +1356,24 @@
    "note": "Componente real do DS, com as props usadas nesta tela.",
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/UploadArea/README.md",
    "unknownProps": null,
-   "id": 1011,
-   "variant": "Carteirinha digital",
+   "id": 1013,
+   "variant": "Laudo médico em PDF (qualquer origem)",
    "dsProps": {
     "id": "ben-upload",
-    "label": "Carteirinha de estudante",
+    "label": "Laudo médico",
     "status": "idle",
     "accept": "application/pdf",
-    "typeError": "Este arquivo não é um PDF oficial. Use o PDF baixado do site ou do app do governo, sem foto nem imagem da galeria.",
-    "hint": "PDF oficial de site ou app do governo, até 5 MB."
+    "typeError": "O arquivo deve ser um PDF.",
+    "hint": "PDF de qualquer origem, até 5 MB."
    },
    "behavior": {
     "eventos": "onFile, onRemove"
    },
-   "jsx": "<UploadArea id=\"ben-upload\" label=\"Carteirinha de estudante\" status=\"idle\" accept=\"application/pdf\" typeError=\"Este arquivo não é um PDF oficial. Use o PDF baixado do site ou do app do governo, sem foto nem imagem da galeria.\" hint=\"PDF oficial de site ou app do governo, até 5 MB.\" onFile={() => {}} onRemove={() => {}} />",
+   "jsx": "<UploadArea id=\"ben-upload\" label=\"Laudo médico\" status=\"idle\" accept=\"application/pdf\" typeError=\"O arquivo deve ser um PDF.\" hint=\"PDF de qualquer origem, até 5 MB.\" onFile={() => {}} onRemove={() => {}} />",
    "states": [
     "Área vazia",
     "Arquivo recusado (não é PDF oficial)",
+    "Laudo médico em PDF (qualquer origem)",
     "Carteirinha digital",
     "Arquivo escolhido (sem Figma)"
    ],
@@ -1079,6 +1424,19 @@
      }
     },
     {
+     "label": "Laudo médico em PDF (qualquer origem)",
+     "props": {
+      "id": "ben-upload",
+      "label": "Laudo médico",
+      "status": "idle",
+      "accept": "application/pdf",
+      "typeError": "O arquivo deve ser um PDF.",
+      "hint": "PDF de qualquer origem, até 5 MB.",
+      "onFile": "(fn)",
+      "onRemove": "(fn)"
+     }
+    },
+    {
      "label": "Carteirinha digital",
      "props": {
       "id": "ben-upload",
@@ -1121,7 +1479,130 @@
    "note": "Componente real do DS, com as props usadas nesta tela.",
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/UploadArea/README.md",
    "unknownProps": null,
-   "id": 1012,
+   "id": 1014,
+   "variant": "Carteirinha digital",
+   "dsProps": {
+    "id": "ben-upload",
+    "label": "Carteirinha de estudante",
+    "status": "idle",
+    "accept": "application/pdf",
+    "typeError": "Este arquivo não é um PDF oficial. Use o PDF baixado do site ou do app do governo, sem foto nem imagem da galeria.",
+    "hint": "PDF oficial de site ou app do governo, até 5 MB."
+   },
+   "behavior": {
+    "eventos": "onFile, onRemove"
+   },
+   "jsx": "<UploadArea id=\"ben-upload\" label=\"Carteirinha de estudante\" status=\"idle\" accept=\"application/pdf\" typeError=\"Este arquivo não é um PDF oficial. Use o PDF baixado do site ou do app do governo, sem foto nem imagem da galeria.\" hint=\"PDF oficial de site ou app do governo, até 5 MB.\" onFile={() => {}} onRemove={() => {}} />",
+   "states": [
+    "Área vazia",
+    "Arquivo recusado (não é PDF oficial)",
+    "Laudo médico em PDF (qualquer origem)",
+    "Carteirinha digital",
+    "Arquivo escolhido (sem Figma)"
+   ],
+   "propOptions": {
+    "labelHidden": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "status": {
+     "options": [
+      "idle",
+      "uploading",
+      "done",
+      "error"
+     ],
+     "used": "idle"
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Área vazia",
+     "props": {
+      "id": "ben-upload",
+      "label": "Documento",
+      "status": "idle",
+      "accept": "application/pdf",
+      "typeError": "Este arquivo não é um PDF oficial. Use o PDF baixado do site ou do app do governo, sem foto nem imagem da galeria.",
+      "hint": "PDF oficial de site ou app do governo, até 5 MB.",
+      "onFile": "(fn)",
+      "onRemove": "(fn)"
+     }
+    },
+    {
+     "label": "Arquivo recusado (não é PDF oficial)",
+     "props": {
+      "id": "ben-upload",
+      "label": "Documento",
+      "status": "error",
+      "error": "Este arquivo não é um PDF oficial. Use o PDF baixado do site ou do app do governo, sem foto nem imagem da galeria.",
+      "accept": "application/pdf",
+      "typeError": "Este arquivo não é um PDF oficial. Use o PDF baixado do site ou do app do governo, sem foto nem imagem da galeria.",
+      "hint": "PDF oficial de site ou app do governo, até 5 MB.",
+      "onFile": "(fn)",
+      "onRemove": "(fn)"
+     }
+    },
+    {
+     "label": "Laudo médico em PDF (qualquer origem)",
+     "props": {
+      "id": "ben-upload",
+      "label": "Laudo médico",
+      "status": "idle",
+      "accept": "application/pdf",
+      "typeError": "O arquivo deve ser um PDF.",
+      "hint": "PDF de qualquer origem, até 5 MB.",
+      "onFile": "(fn)",
+      "onRemove": "(fn)"
+     }
+    },
+    {
+     "label": "Carteirinha digital",
+     "props": {
+      "id": "ben-upload",
+      "label": "Carteirinha de estudante",
+      "status": "idle",
+      "accept": "application/pdf",
+      "typeError": "Este arquivo não é um PDF oficial. Use o PDF baixado do site ou do app do governo, sem foto nem imagem da galeria.",
+      "hint": "PDF oficial de site ou app do governo, até 5 MB.",
+      "onFile": "(fn)",
+      "onRemove": "(fn)"
+     }
+    },
+    {
+     "label": "Arquivo escolhido (sem Figma)",
+     "props": {
+      "id": "ben-upload",
+      "label": "Documento",
+      "file": {
+       "name": "documento.pdf",
+       "size": 1258291
+      },
+      "status": "idle",
+      "accept": "application/pdf",
+      "typeError": "Este arquivo não é um PDF oficial. Use o PDF baixado do site ou do app do governo, sem foto nem imagem da galeria.",
+      "hint": "PDF oficial de site ou app do governo, até 5 MB.",
+      "onFile": "(fn)",
+      "onRemove": "(fn)"
+     }
+    }
+   ]
+  },
+  {
+   "component": "UploadArea",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/UploadArea/README.md",
+   "unknownProps": null,
+   "id": 1015,
    "variant": "Arquivo escolhido (sem Figma)",
    "dsProps": {
     "id": "ben-upload",
@@ -1142,6 +1623,7 @@
    "states": [
     "Área vazia",
     "Arquivo recusado (não é PDF oficial)",
+    "Laudo médico em PDF (qualquer origem)",
     "Carteirinha digital",
     "Arquivo escolhido (sem Figma)"
    ],
@@ -1187,6 +1669,19 @@
       "accept": "application/pdf",
       "typeError": "Este arquivo não é um PDF oficial. Use o PDF baixado do site ou do app do governo, sem foto nem imagem da galeria.",
       "hint": "PDF oficial de site ou app do governo, até 5 MB.",
+      "onFile": "(fn)",
+      "onRemove": "(fn)"
+     }
+    },
+    {
+     "label": "Laudo médico em PDF (qualquer origem)",
+     "props": {
+      "id": "ben-upload",
+      "label": "Laudo médico",
+      "status": "idle",
+      "accept": "application/pdf",
+      "typeError": "O arquivo deve ser um PDF.",
+      "hint": "PDF de qualquer origem, até 5 MB.",
       "onFile": "(fn)",
       "onRemove": "(fn)"
      }

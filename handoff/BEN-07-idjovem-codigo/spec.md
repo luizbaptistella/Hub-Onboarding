@@ -11,7 +11,7 @@
 | Raia | Validação de benefícios (meia-entrada) |
 | Figma | [`2643:31639`](https://www.figma.com/design/apbNVzymCikALAJtrz0Zjp/?node-id=2643-31639) (arquivo `apbNVzymCikALAJtrz0Zjp`) |
 | Status | Desenhada no Figma, com o DS aplicado |
-| Marcação | 3 variantes em [telas/](telas/) ([tela.js](tela.js)) · gerador `build-tools/beneficio/gen-BEN-07.html` |
+| Marcação | 2 variantes em [telas/](telas/) ([tela.js](tela.js)) · gerador `build-tools/beneficio/gen-BEN-07.html` |
 
 ## Objetivo
 
@@ -19,14 +19,14 @@ ID Jovem: informar o código de validação copiado do site.
 
 ## Componentes
 
-4 componentes do DS, 8 instâncias, mais 1 peça fora do DS. Todos são renderizados pelo bundle real do DS (`ellena-hub/ds/bundle.js`). Lista para máquina, com props, opções e estados: [components.json](components.json). Documentação de cada componente no artefato do DS (Palmeiras · Onboarding), em `project/components/<Nome>/README.md`.
+4 componentes do DS, 5 instâncias, mais 1 peça fora do DS. Todos são renderizados pelo bundle real do DS (`ellena-hub/ds/bundle.js`). Lista para máquina, com props, opções e estados: [components.json](components.json). Documentação de cada componente no artefato do DS (Palmeiras · Onboarding), em `project/components/<Nome>/README.md`.
 
 | Componente | Instâncias | JSX (exemplo) | Varia entre variantes | Observação |
 |---|---|---|---|---|
 | `AppHeader` | 1 | `<AppHeader back={{ label: "Voltar" }} title="Validação de benefício" progress={{ current: 4, total: 4 }} language={false} help={{ label: "Ajuda" }} />` | — | — |
+| `PageHeading` | 1 | `<PageHeading tone="neutral" title="Código de validação" subtitle="Insira no campo abaixo o código de validação de sua carteirinha ID Jovem." />` | — | No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe. |
 | `Button` | 1 | `<Button variant="primary" iconEnd="arrow_forward" onClick={() => {}}>Continuar</Button>` | — | — |
-| `PageHeading` | 3 | `<PageHeading tone="neutral" title="Código de validação" subtitle="Insira no campo abaixo o código de validação de sua carteirinha ID Jovem." />` | subtitle, title | No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe. |
-| `TextField` | 3 | `<TextField id="ben-codigo" label="Código da carteirinha" placeholder="Insira aqui o código da sua carteirinha" value="" onChange={() => {}} />` | value | — |
+| `TextField` | 2 | `<TextField id="ben-codigo" label="Código da carteirinha" placeholder="Insira aqui o código da sua carteirinha" value="" onChange={() => {}} />` | value | — |
 
 Peças fora do DS (só implementadas ou propostas para o DS):
 
@@ -42,12 +42,11 @@ Gerado do mapa do hub (`handoff/flow.json`).
 |---|---|---|---|
 | 1 | Vazio | [`2643:31639`](https://www.figma.com/design/apbNVzymCikALAJtrz0Zjp/?node-id=2643-31639) | [telas/vazio](telas/vazio/screen.html) |
 | 2 | Preenchido | [`2643:31655`](https://www.figma.com/design/apbNVzymCikALAJtrz0Zjp/?node-id=2643-31655) | [telas/preenchido](telas/preenchido/screen.html) |
-| 3 | Cole o código | [`2643:31860`](https://www.figma.com/design/apbNVzymCikALAJtrz0Zjp/?node-id=2643-31860) | [telas/colar](telas/colar/screen.html) |
 
 ## Comportamento
 
 - Um campo de texto. Continuar fica sempre ativo e valida ao enviar: sem código, mostra "Insira o código da sua carteirinha ID Jovem." no campo e leva o foco a ele. Com código, abre a validação (DEC-16).
-- Três versões no Figma: vazia (placeholder "Insira aqui o código da sua carteirinha"), preenchida e "Cole o código no campo abaixo."
+- Duas versões no Figma: vazia (placeholder "Insira aqui o código da sua carteirinha") e preenchida. O frame "Cole o código no campo abaixo." (2643:31860) é o passo 2 do tutorial da BEN-06.
 - O código de exemplo do Figma (ASA8K9J857865AS) é valor de teste, não placeholder.
 
 ## Entradas e saídas
@@ -68,7 +67,6 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 
 ## Pendências
 
-- A versão "Cole o código" se chama "Professor-03" no Figma (2643:31860).
 - Formato e tamanho do código a definir com o ID Jovem. Não há erro de código inválido desenhado.
 - Colar o código do site pode trazer espaços; definir se o campo remove.
 

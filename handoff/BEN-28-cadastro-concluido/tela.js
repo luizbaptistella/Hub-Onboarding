@@ -12,7 +12,7 @@
     return h("div", { className: "est-device", style: { background: "var(--bg-brand-bold, #00522e)" } },
       h(window.Est.StatusBar, { tone: "light" }),
       h(P.StatusScreen, { title: "Cadastro concluído!", tone: "success", focusOnMount: false, documentTitle: false,
-        description: "Seus documentos foram enviados para análise. O status da aprovação será comunicado por e-mail e SMS.",
+        description: "Seu cadastro de benefício foi concluído. O status da aprovação será comunicado por e‑mail e SMS.",
         footer: h(P.RedirectCountdown, { seconds: 3, onComplete: function () { B.go("AREA-01-meu-cadastro", ""); }, continueLabel: "Continuar agora" },
           "Vamos te redirecionar automaticamente para a próxima etapa.") }));
   }

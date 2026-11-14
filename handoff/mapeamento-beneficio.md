@@ -18,8 +18,8 @@ O fluxo tem cinco partes:
 
 1. **Roteamento de entrada.** O usuário chega pela URL do módulo de benefícios, e o sistema decide o caminho conforme ele tenha ou não uma solicitação anterior.
 2. **Escolha.** Depois de "Sua solicitação foi aprovada", inteira ou meia-entrada (inteira termina o fluxo) e, na meia-entrada, a categoria (6 opções).
-3. **Comprovação por público.** Seis ramos, cada um com o próprio comprovante. O upload aceita só PDF oficial, baixado das plataformas do governo. O QR Code é o do próprio documento, e é ele que permite validar.
-4. **Validação.** Validação automática nas bases oficiais; se não aprova, análise manual na fila de conferência do backoffice. Os status são os mesmos para todos os tipos: aprovado, não aprovado, falhou e expirado.
+3. **Comprovação por público.** Seis ramos. Há dois caminhos distintos: **captura por câmera** (foto ou QR Code) e **upload de PDF** (oficial, baixado de site ou app do governo; no laudo médico, qualquer PDF). Documentos são conferidos por OCR, incluindo o QR Code do documento quando houver.
+4. **Validação.** Validação automática por OCR e bases oficiais; se não aprova, análise manual na fila de conferência do backoffice. Os status são os mesmos para todos os tipos: aprovado, não aprovado, falhou e expirado.
 5. **Resultado e aviso.** Telas de aprovado, reprovado ou em análise; tela de meia-entrada já validada; aviso por e-mail e SMS em todas as situações.
 
 Só os ramos de Estudante, ID Jovem e PcD têm conector até o bloco de validação. Os ramos de Professor, Servidor e Aposentado terminam na conferência da foto ou do upload, sem ligação desenhada.
@@ -65,9 +65,7 @@ Ramos com envio ──► ◇ Rodou com sucesso?
                         │                                          └─ Sim ─► ◇ Já possui uma análise em andamento?
                         │                                                      ├─ Não ─► Validação em análise
                         │                                                      └─ Sim ─► "Você já tem uma validação em andamento"
-                        └─ Não ─► ◇ Erro de conexão?
-                                     ├─ Sim ─► Erro de conexão
-                                     └─ Não ─► Erro inesperado
+                        └─ Não ─► Falha de sistema: tela genérica, sem detalhar o tipo (decisão do produto)
 
 Resultado direto da API (bloco à direita, sem conector de entrada)
  ◇ Benefício disponível (a API responde benefit.status APPROVED, sem abrir jornada nova) ─► Meia-entrada já validada! × 7
@@ -101,9 +99,8 @@ flowchart LR
   EN -- Sim --> JA{Análise em andamento?}
   JA -- Não --> EA2[Validação em análise]
   JA -- Sim --> NV[Já existe validação em andamento]
-  V -- Não --> CX{Erro de conexão?}
-  CX -- Sim --> E1[Erro de conexão]
-  CX -- Não --> E2[Erro inesperado]
+  V -- Não --> FS[Falha de sistema, tela genérica]
+
   BD{{Benefício disponível: API APPROVED}} --> VAL[Meia-entrada já validada x7] --> CC[Cadastro Concluído] --> RD{Entrou pela API?}
   RD -- Sim --> RU([returnUrl do cliente])
   RD -- Não --> AR([AREA-01])
@@ -211,63 +208,76 @@ Escolha "Documento Servidor de rede pública de ensino" (`33331`) com 2 opções
 
 ## 6. Decisões do produto e pontos em aberto
 
-### 6.1 Decididas pelo produto (2026-11-12)
-1. **Entrada:** no Palmeiras, benefícios é a etapa 4, depois da biometria (BIO-07). O fluxo também abre direto pela API (`POST /v1/journeys`, com `originUrl` e `returnUrl`). No fim, entrando pela API a pessoa volta ao `returnUrl` (pode mudar por tipo de ingresso); entrando pelo onboarding, vai para a área do cliente (AREA-01).
-2. **Duas aprovações:** "Sua solicitação foi aprovada" fecha a validação cadastral e leva à escolha entre ingresso inteira (termina o fluxo) e meia-entrada. "Meia-entrada já validada!" é para quem já tem o benefício aprovado e dentro da validade: a API responde `APPROVED` direto, sem jornada nova, e as telas levam a "Cadastro Concluído!".
-3. **20 segundos:** passou disso, a pessoa fica em "Avaliando… Mantenha essa página aberta" até o resultado aparecer ali. O resultado também vai por e-mail, SMS e webhook ao cliente.
-4. **"Aprovado?":** validação automática nas bases oficiais. Se não aprova, vai para análise manual, feita por pessoas na fila de conferência do backoffice. "Enviado para análise? Não" é reprovação, e a pessoa vê o motivo para corrigir e tentar de novo. Status: aprovado, não aprovado, falhou, expirado.
-5. **Selfie:** a tela da carteirinha física com selfie entrou por engano e saiu.
-6. **Professor, Servidor e Aposentado:** declaração da escola e CTPS não são aceitas por enquanto; o QR Code é o do próprio documento, e documento sem QR Code não é válido; o CNDB terá tutorial próprio, e cada documento terá o seu.
+### 6.1 Decididas pelo produto
+1. **Entrada:** no Palmeiras, benefícios é a etapa 4, depois da biometria (BIO-07). O fluxo também abre direto pela API (`POST /v1/journeys`, com `originUrl` e `returnUrl`). No fim, entrando pela API a pessoa volta ao `returnUrl`; entrando pelo onboarding, vai para a área do cliente (AREA-01).
+2. **Duas aprovações:** "Sua solicitação foi aprovada" fecha a validação cadastral e leva à escolha entre inteira (termina o fluxo) e meia-entrada. "Meia-entrada já validada!" é para quem já tem o benefício aprovado e válido: a API responde `APPROVED` direto.
+3. **20 segundos:** passou disso, a pessoa fica em "Avaliando… Mantenha essa página aberta" até o resultado aparecer ali. O resultado também vai por e-mail, SMS e webhook.
+4. **"Aprovado?":** validação automática. Se não aprova, análise manual pela fila de conferência do backoffice. "Enviado para análise? Não" é reprovação, e a pessoa vê o motivo para corrigir.
+5. **Selfie:** a tela da carteirinha física com selfie saiu.
+6. **Professor, Servidor e Aposentado:** declaração da escola e CTPS não são aceitas por enquanto. Cada documento terá o seu tutorial; o CNDB tem tutorial próprio.
 7. **Públicos:** Idoso é automático pela idade, sem documento. Aposentado: só INSS. Crianças, CadÚnico e BPC ficam fora desta fase.
-8. **Upload:** só PDF oficial (baixado das plataformas do governo); sem foto nem imagem da galeria.
-9. **Cabeçalho e botões:** progresso "4 de 4"; botões sempre ativos, validando ao enviar com erro em cada campo (se algum precisar ficar desativado, `aria-disabled` e um texto explica o que falta).
-10. **Canal do resultado:** e-mail e SMS em todas as situações.
+8. **Dois caminhos:** captura por câmera (foto ou QR Code) e upload de PDF. Upload de documento oficial: só PDF de site ou app do governo. **Laudo médico (PcD): PDF de qualquer origem**, e a foto do laudo continua na câmera.
+9. **Validação por OCR:** os dados e o QR Code do documento são lidos por OCR, se houver. Ausência de QR **não** reprova automaticamente (confirmado em 2026-11-13).
+10. **Cabeçalho e botões:** progresso "4 de 4"; botões sempre ativos, validando ao enviar com erro em cada campo.
+11. **Canal do resultado:** e-mail e SMS em todas as situações.
+12. **Erros de sistema:** uma tela genérica ("Algo deu errado"), sem detalhar o tipo de falha, para não dar pistas a fraudadores.
+13. **Retry após reprovação:** volta à escolha da categoria.
+
+14. **Cruzamento de dados e fraude:** o OCR confere os dados do documento com os cadastros dos outros módulos; padrões do documento, metadados de PDF e imagem e QR (quando houver) são sinais de triagem, nenhum reprova sozinho. Pesquisa e proposta em [pesquisa-validacao-beneficio.md](pesquisa-validacao-beneficio.md).
+15. **Holerite e carteira funcional** são conferidos pelos dados do usuário nos outros módulos (CPF, nome) e pelo formulário BEN-11. **Matrícula e órgão passam a ser cadastrados** (confirmado em 2026-11-13); onde o cadastro recebe esses campos pela primeira vez ainda precisa ser definido.
+16. **Câmera do QR sem atalho.** O atalho "Enviar arquivo" saiu da câmera do QR e da câmera do documento. Exceção: no estado "sem acesso à câmera", o DS exige o caminho alternativo.
+17. **ID Jovem, dois caminhos:** (1) câmera, com foto do cartão e leitura do QR; (2) código digitado, copiado do site do ID Jovem depois do login do usuário.
 
 ### 6.2 Ainda em aberto
-1. **Caminhos de foto:** com "só PDF oficial", "Tirar foto do documento", a câmera do documento (BEN-16), a conferência da foto (BEN-18) e os tutoriais de foto (carteirinha, laudo, carteira funcional, holerite) saem? E a câmera fica só para o QR Code? O hub mantém esses caminhos até a resposta.
-2. **Sequência do estudante:** `31726 → 32379 → 32119 → 32404` leva do QR Code direto ao upload do PDF? O passo a passo da digital (`32421`) continua? O hub mantém a foto da carteirinha depois do QR (DEC-15 "Sim").
-3. **Rótulos de "Aprovado?":** no Figma "Reprovada" leva à falha do documento estudantil e "Aprovada" leva a "Enviado para análise?"; pela regra do produto, seria o contrário (se aprova, não precisa de análise; se não aprova, vai para análise manual). As etiquetas estão trocadas?
-4. **Onde termina o fluxo de validação:** BEN-23 ("Entendi"), BEN-24 ("Tentar novamente" e "Continuar") e BEN-26 não têm saída desenhada. O fluxo de envio também não chega a "Cadastro Concluído!" (só as meia-entradas já validadas chegam).
-5. **BIO-07:** o destino hoje é AREA-01 (provisório). Trocar para benefícios mexe na tela e na spec de BIO-07, que são de outra raia.
-6. **Textos propostos pelo hub** (PDF oficial, "e SMS", CNDB, subtítulos das categorias, rótulos "Rede de ensino") precisam de validação do design.
-7. **Saídas sem conector no Figma:** "Direcionamento direto? → Sim", "Possui solicitação? → Não" e "Cadastro concluído? → Não"; entrada de BEN-01 e de BEN-02 desde BIO-07; "Benefício disponível" sem entrada.
+1. **QR do documento: resolvido** (confirmado em 2026-11-13: lido por OCR se houver; ausência não reprova). A resposta anterior dizia que documento sem QR Code não é válido; a última diz que QR é lido por OCR "se houver". Hoje o hub segue a última (ausência de QR não reprova automaticamente), marcado como a confirmar.
+2. **Como saber que o PDF oficial é oficial.** Cruzamento de dados e QR por OCR, mais sinais de triagem (metadados e padrões). Ver [pesquisa-validacao-beneficio.md](pesquisa-validacao-beneficio.md). Ainda não definido o limiar de análise manual.
+5. **Professor (CNDB, carteira funcional, holerite):** ver §8. Foto e upload de todos mantidos como no Figma; a regra de PDF oficial depende de qual documento é oficial.
+6. **Textos propostos pelo hub** (PDF oficial, "e SMS", CNDB, laudo em PDF, tela genérica de falha, benefício expirado) precisam de validação do design.
+7. **Saídas sem conector no Figma:** "Direcionamento direto? → Sim", "Possui solicitação? → Não" e "Cadastro concluído? → Não". Pelo hub, as ligações já estão definidas, mas são proposta.
 
 ### 6.3 Conteúdo e Figma
-8. Nomes de frame trocados (PCD-02, Professor-02, IDJovem-02, "Servidor público" para aposentado, "sms-otp-template").
-9. Cabeçalhos "Validação de Identidade", "Validação de Professor" e "Validação facial" em telas de benefício; 3 de 4 segmentos de progresso no Figma contra "4 de 4" do produto.
-10. Nas telas "já validada", o rótulo do conector não bate com o público do banner em três casos: `32685` (conector Professor, banner PCD), `32716` (conector ID Jovem, banner "Professor") e `32747` (conector PCD, banner ID Jovem).
-11. Placeholders visuais (a validada `32747` usa um print colado), passo "01" repetido, valores de exemplo em campos ("000000" na matrícula) e "[Tipo de Benefício]" sem preencher no SMS.
-12. A tela "Recebemos seus dados cadastrais!" (`32569`) mostra as quatro etapas concluídas, o que faz sentido depois do envio; o rodapé ainda diz "Redirecionando para a captura de documentos de identidade...".
-13. Os textos do Figma que falam em "foto" e "galeria" no upload (`32404`, `34653`, `32268`) contradizem o PDF oficial.
+8. Nomes de frame trocados (PCD-02, Professor-02, IDJovem-02, "sms-otp-template").
+9. Cabeçalhos "Validação de Identidade", "Validação de Professor" e "Validação facial" em telas de benefício.
+10. Nas telas "já validada", o rótulo do conector não bate com o público do banner em três casos.
+11. Placeholders visuais, passo "01" repetido, valores de exemplo em campos ("000000" na matrícula) e "[Tipo de Benefício]" sem preencher no SMS.
+12. O Figma tem textos de "foto" e "galeria" no upload que contradizem o PDF.
 
-## 7. Costura de erros e resultados (proposta do hub, 2026-11-12)
+## 7. Costura de erros e resultados
 
-O Figma tem erros que se repetem com textos e cabeçalhos diferentes, e resultados que não se encaixam. A regra abaixo organiza tudo por **de onde o problema vem**. Cada tipo tem uma tela e um destino só.
-
-**Princípio:** uma falha de captura se resolve tentando de novo no mesmo passo, sem perder o que já foi feito. Uma decisão do backend (reprovação, análise, expiração) não é retentável na mesma tela: a pessoa corrige o comprovante ou espera.
+Regra: **de onde vem o problema define a tela e o destino.** Falha de captura se resolve tentando de novo no mesmo passo. Decisão do backend não é retentável na mesma tela. Falha de sistema não é detalhada.
 
 | Origem | O que aconteceu | Tela | Destino | Retenta? |
 |---|---|---|---|---|
 | Câmera (QR) | QR Code não lido | BEN-17 `sem-qr` | a própria câmera | sim, local |
-| Câmera ou upload | sem conexão | BEN-17 `sem-rede` / BEN-26 `conexao` | o passo de envio | sim, mantém o arquivo |
-| Upload | arquivo não é PDF oficial | BEN-20 `erro-arquivo` (no campo) | o próprio campo | sim, outro arquivo |
-| Sistema | erro inesperado | BEN-26 `inesperado` | o passo de envio | sim |
-| Validação | status "falhou" (API) | BEN-26 `falhou` | refazer a validação | sim |
-| Backend | reprovado (QR não identificado, nítidez, documento ilegível...) | BEN-24 | escolha da categoria (hoje) | sim, com correção |
+| Câmera (QR) | sem conexão | BEN-17 `sem-rede` | a própria câmera | sim |
+| Upload | arquivo não é PDF (ou PDF de documento oficial não aceito) | BEN-20 `erro-arquivo` (no campo) | o próprio campo | sim, outro arquivo |
+| Sistema | falha genérica (conexão, inesperado, validação não concluída) | BEN-26 (uma tela) | escolha da categoria | sim |
+| Backend | reprovado (motivos do Figma) | BEN-24 | escolha da categoria | sim |
+| Backend | dados não conferem (OCR x cadastro x formulário) | BEN-24 `divergencias` (padrão DOC-22) | revisar dados (BEN-11) | sim |
 | Backend | benefício expirado | BEN-30 (proposta) | escolha da categoria | sim, novo comprovante |
 | Backend | em análise manual | BEN-23 `pos-captura` | fim (e-mail e SMS) | não |
 | Backend | já existe validação em andamento | BEN-23 `ja-em-andamento` | fim (e-mail e SMS) | não |
 | Consulta | benefício em análise | BEN-23 `consulta` | fim | não |
 | Consulta | benefício reprovado | BEN-24 `consulta` | escolha da categoria | sim |
 
-**Consequências desta regra:**
-- O erro de QR no Figma (`Não → status-reprovado-1-motivo`) era uma reprovação do backend, mas o momento em que aparece é o da câmera. Pela regra, a câmera só retenta; a reprovação por "QR Code não identificado" vem depois do envio (DEC-15 e DEC-19).
-- As telas `.Guide/Connection-error` e `.Guide/Unexpected-error` têm cabeçalho "Validação facial" (herdado da biometria). Viram BEN-26 com cabeçalho de benefício.
-- O erro de conexão do Figma diz "sua validação foi reprovada", o que contradiz o título. Virou "Verifique sua internet". Erro não é reprovação.
-- O "Falha na validação do documento estudantil" é a mesma coisa que o "benefício não validado": ambos são reprovação do backend, por isso ficam em BEN-24 (variante de motivos).
-- "Sua solicitação foi aprovada" e "Meia-entrada já validada" não são o mesmo estado: o primeiro fecha a validação cadastral, o segundo é um benefício que já estava válido (API `APPROVED`).
+**Decisão de 2026-11-13:** BEN-24 mantém os motivos do Figma (como DOC-11 e DOC-22), e a falha de sistema continua genérica (BEN-26). Conflito registrado: os motivos de fraude podem dar pistas.
 
-**Em aberto, ligado a esta costura:**
-1. "Tentar novamente" após reprovação volta à categoria; o correto é voltar ao mesmo comprovante. O protótipo precisa guardar a categoria escolhida.
-2. Como saber que o PDF é oficial? Hoje o hub só checa tipo e tamanho. A validação real (origem, assinatura, QR do documento) é do backend, e a tela de recusa precisa diferenciar "não é PDF" de "PDF não é oficial".
-3. A validação falhou (`falhou`) não tem caminho desenhado; por ora fica na tela de falha de sistema.
+**Consequências:**
+- O erro de QR no Figma (`Não → status-reprovado-1-motivo`) era reprovação do backend, mas aparece na câmera. Pela regra, a câmera só retenta.
+- As três telas de falha do Figma (`.Guide/Connection-error`, `.Guide/Unexpected-error` e a falha de validação) viram uma só: BEN-26. A decisão do produto não distingue os tipos de falha.
+- O texto do Figma "sua validação foi reprovada" no erro de conexão contradiz o título. Não existe mais como tela própria.
+- "Sua solicitação foi aprovada" e "Meia-entrada já validada" não são o mesmo estado: o primeiro fecha a validação cadastral; o segundo é um benefício que já estava válido.
+
+## 8. Verificação dos documentos de professor (busca, 2026-11-13)
+
+Confirmar o que é emitido pelo governo e aceita PDF oficial (resposta 5).
+
+- **CNDB (Carteira Nacional Docente do Brasil): oficial, federal.** É emitida pelo MEC pelo sistema Mais Professores. A versão digital é baixada depois da confirmação, e cada carteira tem QR Code para verificar a autenticidade no portal do MEC ("Consultar Validade"). Por isso **a CNDB é candidata a PDF oficial**. Fontes: [Consultar Validade (MEC)](https://maisprofessores.mec.gov.br/consultar-validade), [Carteira Nacional Docente do Brasil, MEC](https://www.gov.br/mec/pt-br/acesso-a-informacao/perguntas-frequentes/mais-professores/carteira-nacional-docente-do-brasil), [Portaria MEC 697/2025](https://abmes.org.br/arquivos/legislacoes/Portaria-mec-697-2025-10-14.pdf). Ressalvas: a busca não confirmou se a leitura do QR também mostra o contrato ativo; um blog diz que a carteira física chega em até 90 dias, sem fonte oficial.
+- **Holerite de servidor estadual (SP): oficial, quando o estado paga.** O SOU.SP deixa o servidor visualizar e baixar o contracheque em PDF ("Visualizar PDF"). Para municipal (ex.: prefeitura de São Paulo), o portal é o CLIC. Fontes: [Contracheque, SOU.SP](https://www.sou.sp.gov.br/sou.sp/tutoriais/servidores-ativos/contracheque-demonstrativo-de-pagamento), [Manual CLIC (prefeitura SP)](https://clic.prefeitura.sp.gov.br/storage/uploads/2025/11/06/1.0%20Manual%20para%20Extra%C3%A7%C3%A3o%20de%20Holerites%20dos%20Servidores%20Ativos,%20Aposentados%20e%20Ex-servidores%20da%20PMSP%20no%20SIGPEC%20(1).pdf). Ou seja: **o holerite é PDF oficial só quando vem do portal do governo do estado ou município**, não do contracheque que a escola ou a empresa emite. A busca não confirmou o endereço atual do SOU.SP.
+- **Carteira funcional de professor: depende do estado.** Não existe um padrão nacional. Exemplo oficial encontrado: Maranhão, pela Seduc (Portaria 1.462), em formato digital, com QR Code de confirmação no site da Secretaria. Como o caso é estadual, **não dá para tratar como PDF oficial sem saber a rede**. As fontes são notícias de ~2019 e sites comerciais, então precisa confirmar com a Secretaria de cada estado. Fonte: [Identidade funcional para professores, Maranhão](https://www.educacao.ma.gov.br/identidade-funcional-para-professores-da-rede-estadual-ja-esta-disponivel-em-app/).
+
+**Consequência para as telas:**
+- CNDB: upload de PDF oficial (BEN-20 documento) e foto com câmera, como no Figma.
+- Holerite: PDF oficial só se vier do portal do governo; o hub mantém "PDF oficial" e precisa de regra por rede.
+- Carteira funcional: regra por estado; por ora o hub trata como documento oficial de rede, a confirmar.
+- Holerite de Servidor e Professor da rede particular: pode não haver PDF oficial. Confirmar.

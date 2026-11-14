@@ -1,7 +1,7 @@
 {
  "screen": "BEN-26",
  "ds": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU",
- "markup": "handoff/BEN-26-erro-de-sistema/telas/conexao/screen.html",
+ "markup": "handoff/BEN-26-erro-de-sistema/telas/padrao/screen.html",
  "instances": [
   {
    "component": "AppHeader",
@@ -65,6 +65,57 @@
    ]
   },
   {
+   "component": "ResultHero",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela. No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/ResultHero/README.md",
+   "unknownProps": null,
+   "id": 2,
+   "dsProps": {
+    "tone": "danger",
+    "icon": "error",
+    "title": "Algo deu errado",
+    "description": "Não conseguimos concluir sua solicitação agora. Tente novamente em alguns minutos."
+   },
+   "behavior": null,
+   "jsx": "<ResultHero tone=\"danger\" icon=\"error\" title=\"Algo deu errado\" description=\"Não conseguimos concluir sua solicitação agora. Tente novamente em alguns minutos.\" />",
+   "states": [],
+   "propOptions": {
+    "tone": {
+     "options": [
+      "success",
+      "info",
+      "warning",
+      "danger"
+     ],
+     "used": "danger"
+    },
+    "focusOnMount": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "tone": "danger",
+      "icon": "error",
+      "title": "Algo deu errado",
+      "description": "Não conseguimos concluir sua solicitação agora. Tente novamente em alguns minutos."
+     }
+    }
+   ]
+  },
+  {
    "component": "Button",
    "ds": true,
    "local": false,
@@ -75,7 +126,7 @@
    "note": "Componente real do DS, com as props usadas nesta tela.",
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Button/README.md",
    "unknownProps": null,
-   "id": 2,
+   "id": 3,
    "dsProps": {
     "variant": "primary",
     "iconEnd": "refresh",
@@ -149,7 +200,7 @@
    "note": "Componente real do DS, com as props usadas nesta tela.",
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Button/README.md",
    "unknownProps": null,
-   "id": 3,
+   "id": 4,
    "dsProps": {
     "variant": "secondary",
     "iconEnd": "report",
@@ -229,251 +280,10 @@
    "states": [],
    "propOptions": {},
    "renderStates": [],
-   "id": 4
+   "id": 5
   }
  ],
- "onlyInVariants": [
-  {
-   "component": "ResultHero",
-   "ds": true,
-   "local": false,
-   "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1)",
-   "parent": null,
-   "hidden": false,
-   "note": "Componente real do DS, com as props usadas nesta tela. No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe.",
-   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/ResultHero/README.md",
-   "unknownProps": null,
-   "id": 1001,
-   "variant": "Erro de conexão",
-   "dsProps": {
-    "tone": "danger",
-    "icon": "wifi_off",
-    "title": "Erro de conexão",
-    "description": "Verifique sua internet e tente de novo. Suas informações foram mantidas."
-   },
-   "behavior": null,
-   "jsx": "<ResultHero tone=\"danger\" icon=\"wifi_off\" title=\"Erro de conexão\" description=\"Verifique sua internet e tente de novo. Suas informações foram mantidas.\" />",
-   "states": [
-    "Erro de conexão",
-    "Validação falhou (sem Figma)",
-    "Erro inesperado"
-   ],
-   "propOptions": {
-    "tone": {
-     "options": [
-      "success",
-      "info",
-      "warning",
-      "danger"
-     ],
-     "used": "danger"
-    },
-    "focusOnMount": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    }
-   },
-   "renderStates": [
-    {
-     "label": "Erro de conexão",
-     "props": {
-      "tone": "danger",
-      "icon": "wifi_off",
-      "title": "Erro de conexão",
-      "description": "Verifique sua internet e tente de novo. Suas informações foram mantidas.",
-      "focusOnMount": false,
-      "documentTitle": false
-     }
-    },
-    {
-     "label": "Validação falhou (sem Figma)",
-     "props": {
-      "tone": "danger",
-      "icon": "error",
-      "title": "Não conseguimos concluir a validação",
-      "description": "Houve uma falha ao validar seu benefício. Tente de novo; suas fotos e o arquivo foram mantidos.",
-      "focusOnMount": false,
-      "documentTitle": false
-     }
-    },
-    {
-     "label": "Erro inesperado",
-     "props": {
-      "tone": "danger",
-      "icon": "error",
-      "title": "Erro inesperado",
-      "description": "Aconteceu um erro inesperado, por favor tente novamente mais tarde.",
-      "focusOnMount": false,
-      "documentTitle": false
-     }
-    }
-   ]
-  },
-  {
-   "component": "ResultHero",
-   "ds": true,
-   "local": false,
-   "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1)",
-   "parent": null,
-   "hidden": false,
-   "note": "Componente real do DS, com as props usadas nesta tela. No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe.",
-   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/ResultHero/README.md",
-   "unknownProps": null,
-   "id": 1002,
-   "variant": "Validação falhou (sem Figma)",
-   "dsProps": {
-    "tone": "danger",
-    "icon": "error",
-    "title": "Não conseguimos concluir a validação",
-    "description": "Houve uma falha ao validar seu benefício. Tente de novo; suas fotos e o arquivo foram mantidos."
-   },
-   "behavior": null,
-   "jsx": "<ResultHero tone=\"danger\" icon=\"error\" title=\"Não conseguimos concluir a validação\" description=\"Houve uma falha ao validar seu benefício. Tente de novo; suas fotos e o arquivo foram mantidos.\" />",
-   "states": [
-    "Erro de conexão",
-    "Validação falhou (sem Figma)",
-    "Erro inesperado"
-   ],
-   "propOptions": {
-    "tone": {
-     "options": [
-      "success",
-      "info",
-      "warning",
-      "danger"
-     ],
-     "used": "danger"
-    },
-    "focusOnMount": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    }
-   },
-   "renderStates": [
-    {
-     "label": "Erro de conexão",
-     "props": {
-      "tone": "danger",
-      "icon": "wifi_off",
-      "title": "Erro de conexão",
-      "description": "Verifique sua internet e tente de novo. Suas informações foram mantidas.",
-      "focusOnMount": false,
-      "documentTitle": false
-     }
-    },
-    {
-     "label": "Validação falhou (sem Figma)",
-     "props": {
-      "tone": "danger",
-      "icon": "error",
-      "title": "Não conseguimos concluir a validação",
-      "description": "Houve uma falha ao validar seu benefício. Tente de novo; suas fotos e o arquivo foram mantidos.",
-      "focusOnMount": false,
-      "documentTitle": false
-     }
-    },
-    {
-     "label": "Erro inesperado",
-     "props": {
-      "tone": "danger",
-      "icon": "error",
-      "title": "Erro inesperado",
-      "description": "Aconteceu um erro inesperado, por favor tente novamente mais tarde.",
-      "focusOnMount": false,
-      "documentTitle": false
-     }
-    }
-   ]
-  },
-  {
-   "component": "ResultHero",
-   "ds": true,
-   "local": false,
-   "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1)",
-   "parent": null,
-   "hidden": false,
-   "note": "Componente real do DS, com as props usadas nesta tela. No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe.",
-   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/ResultHero/README.md",
-   "unknownProps": null,
-   "id": 1003,
-   "variant": "Erro inesperado",
-   "dsProps": {
-    "tone": "danger",
-    "icon": "error",
-    "title": "Erro inesperado",
-    "description": "Aconteceu um erro inesperado, por favor tente novamente mais tarde."
-   },
-   "behavior": null,
-   "jsx": "<ResultHero tone=\"danger\" icon=\"error\" title=\"Erro inesperado\" description=\"Aconteceu um erro inesperado, por favor tente novamente mais tarde.\" />",
-   "states": [
-    "Erro de conexão",
-    "Validação falhou (sem Figma)",
-    "Erro inesperado"
-   ],
-   "propOptions": {
-    "tone": {
-     "options": [
-      "success",
-      "info",
-      "warning",
-      "danger"
-     ],
-     "used": "danger"
-    },
-    "focusOnMount": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    }
-   },
-   "renderStates": [
-    {
-     "label": "Erro de conexão",
-     "props": {
-      "tone": "danger",
-      "icon": "wifi_off",
-      "title": "Erro de conexão",
-      "description": "Verifique sua internet e tente de novo. Suas informações foram mantidas.",
-      "focusOnMount": false,
-      "documentTitle": false
-     }
-    },
-    {
-     "label": "Validação falhou (sem Figma)",
-     "props": {
-      "tone": "danger",
-      "icon": "error",
-      "title": "Não conseguimos concluir a validação",
-      "description": "Houve uma falha ao validar seu benefício. Tente de novo; suas fotos e o arquivo foram mantidos.",
-      "focusOnMount": false,
-      "documentTitle": false
-     }
-    },
-    {
-     "label": "Erro inesperado",
-     "props": {
-      "tone": "danger",
-      "icon": "error",
-      "title": "Erro inesperado",
-      "description": "Aconteceu um erro inesperado, por favor tente novamente mais tarde.",
-      "focusOnMount": false,
-      "documentTitle": false
-     }
-    }
-   ]
-  }
- ],
+ "onlyInVariants": [],
  "conditional": [],
  "localClasses": [
   "est-statusbar"

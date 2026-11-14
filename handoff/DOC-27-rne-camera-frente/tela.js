@@ -29,7 +29,7 @@
       if (el !== panel[0]) panel[1](el);
     });
     var backToSelection = blocked && panel[0] ? ReactDOM.createPortal(
-      h(P.Button, { variant: state === "denied" ? "secondary" : "primary", size: "sm", iconStart: "arrow_back", onClick: function () {} }, "Voltar para a seleção"),
+      h(P.Button, { variant: state === "denied" ? "secondary" : "primary", iconStart: "arrow_back", onClick: function () {} }, "Voltar para a seleção"),
       panel[0]) : null;
     return h("div", { className: "est-device est-device-camera", ref: root },
       backToSelection,

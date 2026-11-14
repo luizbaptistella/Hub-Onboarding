@@ -43,9 +43,9 @@
     "instruction": "Enquadre o documento no centro da moldura"
    },
    "behavior": {
-    "eventos": "onBack, onCapture, onUseUpload, onOpenSettings"
+    "eventos": "onBack, onCapture, onOpenSettings"
    },
-   "jsx": "<CameraCapture state=\"aligning\" frame=\"open\" instruction=\"Enquadre o documento no centro da moldura\" onBack={() => {}} onCapture={() => {}} onUseUpload={() => {}} onOpenSettings={() => {}} />",
+   "jsx": "<CameraCapture state=\"aligning\" frame=\"open\" instruction=\"Enquadre o documento no centro da moldura\" onBack={() => {}} onCapture={() => {}} onOpenSettings={() => {}} />",
    "states": [
     "Enquadrando",
     "Enquadrado",
@@ -94,7 +94,6 @@
       "instruction": "Enquadre o documento no centro da moldura",
       "onBack": "(fn)",
       "onCapture": "(fn)",
-      "onUseUpload": "(fn)",
       "onOpenSettings": "(fn)"
      }
     },
@@ -106,7 +105,6 @@
       "instruction": "Enquadre o documento no centro da moldura",
       "onBack": "(fn)",
       "onCapture": "(fn)",
-      "onUseUpload": "(fn)",
       "onOpenSettings": "(fn)"
      }
     },
@@ -143,9 +141,9 @@
     "instruction": "Enquadre o documento no centro da moldura"
    },
    "behavior": {
-    "eventos": "onBack, onCapture, onUseUpload, onOpenSettings"
+    "eventos": "onBack, onCapture, onOpenSettings"
    },
-   "jsx": "<CameraCapture state=\"aligned\" frame=\"open\" instruction=\"Enquadre o documento no centro da moldura\" onBack={() => {}} onCapture={() => {}} onUseUpload={() => {}} onOpenSettings={() => {}} />",
+   "jsx": "<CameraCapture state=\"aligned\" frame=\"open\" instruction=\"Enquadre o documento no centro da moldura\" onBack={() => {}} onCapture={() => {}} onOpenSettings={() => {}} />",
    "states": [
     "Enquadrando",
     "Enquadrado",
@@ -194,7 +192,6 @@
       "instruction": "Enquadre o documento no centro da moldura",
       "onBack": "(fn)",
       "onCapture": "(fn)",
-      "onUseUpload": "(fn)",
       "onOpenSettings": "(fn)"
      }
     },
@@ -206,7 +203,6 @@
       "instruction": "Enquadre o documento no centro da moldura",
       "onBack": "(fn)",
       "onCapture": "(fn)",
-      "onUseUpload": "(fn)",
       "onOpenSettings": "(fn)"
      }
     },
@@ -236,6 +232,104 @@
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/CameraCapture/README.md",
    "unknownProps": null,
    "id": 1003,
+   "variant": "Cartão ID Jovem",
+   "dsProps": {
+    "state": "aligning",
+    "frame": "open",
+    "instruction": "Enquadre o documento no centro da moldura"
+   },
+   "behavior": {
+    "eventos": "onBack, onCapture, onOpenSettings"
+   },
+   "jsx": "<CameraCapture state=\"aligning\" frame=\"open\" instruction=\"Enquadre o documento no centro da moldura\" onBack={() => {}} onCapture={() => {}} onOpenSettings={() => {}} />",
+   "states": [
+    "Enquadrando",
+    "Enquadrado",
+    "Sem acesso à câmera (sem Figma)"
+   ],
+   "propOptions": {
+    "state": {
+     "options": [
+      "starting",
+      "aligning",
+      "aligned",
+      "capturing",
+      "denied",
+      "unavailable"
+     ],
+     "used": "aligning"
+    },
+    "frame": {
+     "options": [
+      "card",
+      "open"
+     ],
+     "used": "open"
+    },
+    "autoCapture": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "haptics": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Enquadrando",
+     "props": {
+      "state": "aligning",
+      "frame": "open",
+      "instruction": "Enquadre o documento no centro da moldura",
+      "onBack": "(fn)",
+      "onCapture": "(fn)",
+      "onOpenSettings": "(fn)"
+     }
+    },
+    {
+     "label": "Enquadrado",
+     "props": {
+      "state": "aligned",
+      "frame": "open",
+      "instruction": "Enquadre o documento no centro da moldura",
+      "onBack": "(fn)",
+      "onCapture": "(fn)",
+      "onOpenSettings": "(fn)"
+     }
+    },
+    {
+     "label": "Sem acesso à câmera (sem Figma)",
+     "props": {
+      "state": "denied",
+      "frame": "open",
+      "instruction": "Enquadre o documento no centro da moldura",
+      "onBack": "(fn)",
+      "onCapture": "(fn)",
+      "onUseUpload": "(fn)",
+      "onOpenSettings": "(fn)"
+     }
+    }
+   ]
+  },
+  {
+   "component": "CameraCapture",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > section:nth-of-type(1)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela. No app, autoCapture={true} (captura automática decidida). No hub, a captura automática só liga depois do primeiro toque no visor.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/CameraCapture/README.md",
+   "unknownProps": null,
+   "id": 1004,
    "variant": "Sem acesso à câmera (sem Figma)",
    "dsProps": {
     "state": "denied",
@@ -294,7 +388,6 @@
       "instruction": "Enquadre o documento no centro da moldura",
       "onBack": "(fn)",
       "onCapture": "(fn)",
-      "onUseUpload": "(fn)",
       "onOpenSettings": "(fn)"
      }
     },
@@ -306,7 +399,6 @@
       "instruction": "Enquadre o documento no centro da moldura",
       "onBack": "(fn)",
       "onCapture": "(fn)",
-      "onUseUpload": "(fn)",
       "onOpenSettings": "(fn)"
      }
     },
@@ -341,7 +433,7 @@
    "states": [],
    "propOptions": {},
    "renderStates": [],
-   "id": 1004,
+   "id": 1005,
    "variant": "Enquadrando"
   },
   {
@@ -361,8 +453,28 @@
    "states": [],
    "propOptions": {},
    "renderStates": [],
-   "id": 1005,
+   "id": 1006,
    "variant": "Enquadrado"
+  },
+  {
+   "component": "Vídeo da câmera (simulado)",
+   "ds": false,
+   "local": true,
+   "inDs": false,
+   "selector": "#est-root .est-camera-feed",
+   "parent": null,
+   "hidden": false,
+   "note": "No app é o <video> da câmera (getUserMedia), passado como children do CameraCapture. Aqui é uma foto.",
+   "readme": null,
+   "dsProps": {},
+   "behavior": null,
+   "unknownProps": null,
+   "jsx": null,
+   "states": [],
+   "propOptions": {},
+   "renderStates": [],
+   "id": 1007,
+   "variant": "Cartão ID Jovem"
   }
  ],
  "conditional": [],

@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"PalmeirasOnboarding","components":[{"name":"Icon"},{"name":"Button"},{"name":"IconButton"},{"name":"TextLink"},{"name":"SocialButton"},{"name":"TextField"},{"name":"FormMessage"},{"name":"Checkbox"},{"name":"Radio"},{"name":"RadioGroup"},{"name":"CheckboxGroup"},{"name":"Tabs"},{"name":"SegmentedControl"},{"name":"AppHeader"},{"name":"ProgressBar"},{"name":"LanguageSelector"},{"name":"ProfileMenu"},{"name":"PageHeading"},{"name":"DividerText"},{"name":"LegalFooter"},{"name":"OTPInput"},{"name":"Alert"},{"name":"StatusCard"},{"name":"ContactRow"},{"name":"ResendPrompt"},{"name":"Toast"},{"name":"ToastRegion"},{"name":"ErrorSummary"},{"name":"ResultHero"},{"name":"Select"},{"name":"StatusScreen"},{"name":"JourneyStepper"},{"name":"RedirectCountdown"},{"name":"Badge"},{"name":"DocumentOption"},{"name":"ActionRow"},{"name":"List"},{"name":"ListItem"},{"name":"OptionCard"},{"name":"Image"},{"name":"ScanFrame"},{"name":"CarouselDots"},{"name":"StepNumber"},{"name":"TutorialSlide"},{"name":"Tutorial"},{"name":"UploadArea"},{"name":"CameraCapture"},{"name":"FaceCapture"},{"name":"OrientationHint"},{"name":"LoadingState"}]} */
+/* @ds-bundle: {"format":4,"namespace":"PalmeirasOnboarding","components":[{"name":"Icon"},{"name":"Button"},{"name":"IconButton"},{"name":"TextLink"},{"name":"SocialButton"},{"name":"TextField"},{"name":"FormMessage"},{"name":"Checkbox"},{"name":"Radio"},{"name":"RadioGroup"},{"name":"CheckboxGroup"},{"name":"Tabs"},{"name":"SegmentedControl"},{"name":"AppHeader"},{"name":"ProgressBar"},{"name":"LanguageSelector"},{"name":"ProfileMenu"},{"name":"PageHeading"},{"name":"DividerText"},{"name":"LegalFooter"},{"name":"OTPInput"},{"name":"Alert"},{"name":"StatusCard"},{"name":"ContactRow"},{"name":"ResendPrompt"},{"name":"Toast"},{"name":"ToastRegion"},{"name":"ErrorSummary"},{"name":"ResultHero"},{"name":"Select"},{"name":"Dropdown"},{"name":"StatusScreen"},{"name":"JourneyStepper"},{"name":"RedirectCountdown"},{"name":"Badge"},{"name":"DocumentOption"},{"name":"ActionRow"},{"name":"List"},{"name":"ListItem"},{"name":"OptionCard"},{"name":"Image"},{"name":"ScanFrame"},{"name":"CarouselDots"},{"name":"StepNumber"},{"name":"TutorialSlide"},{"name":"Tutorial"},{"name":"UploadArea"},{"name":"CameraCapture"},{"name":"FaceCapture"},{"name":"OrientationHint"},{"name":"LoadingState"}]} */
 (function () {
   var React = window.React;
   var h = React.createElement;
@@ -1244,6 +1244,114 @@
   function ChevronDownIcon() { return h(Icon, { name: "keyboard_arrow_down", size: 18 }); }
 
   // <select> nativo com a mesma base (Field) do TextField: abre o seletor do sistema no celular.
+  // Dropdown: escolha única com menu do DS, no lugar do <select> nativo quando a lista precisa de ícone, descrição ou avatar.
+  // Base Field (rótulo, hint, erro e largura iguais ao Select). Gatilho é botão com aria-haspopup="listbox"; itens são role="option"
+  // com aria-selected. Setas, Home e End movem; Enter ou Espaço escolhem; Esc fecha e devolve o foco; Tab fecha; a primeira letra pula.
+  // variant "simple" (padrão) · "icon" (ícone em caixa de 32px) · "description" (título + apoio, 64px) · "avatar" (foto ou iniciais).
+  // options: { value, label, icon?, description?, avatar? }. onChange recebe o evento com target.value (igual ao nativo).
+  function Dropdown(props) {
+    var id = useFieldId(props.id, "po-dropdown-");
+    var variant = ["icon", "description", "avatar"].indexOf(props.variant) !== -1 ? props.variant : "simple";
+    // Opções como texto (igual ao Select) viram { value, label }.
+    var opts = (props.options || []).map(function (o) { return typeof o === "string" ? { value: o, label: o } : o; });
+    var controlled = props.value !== undefined;
+    var st = React.useState(props.defaultValue || "");
+    var value = controlled ? props.value : st[0];
+    var openSt = React.useState(false), open = openSt[0], setOpen = openSt[1];
+    var rootRef = React.useRef(null), trigRef = React.useRef(null), listRef = React.useRef(null), startRef = React.useRef(null);
+    var current = null, selIndex = -1;
+    for (var k = 0; k < opts.length; k++) if (opts[k].value === value) { current = opts[k]; selIndex = k; break; }
+    var placeholder = props.placeholder || "Selecione";
+    var labelId = id + "-label", valueId = id + "-value", listId = id + "-list";
+
+    // O rótulo vem do Field (<label for>). O gatilho é botão: liga o nome por aria-labelledby (rótulo + valor escolhido).
+    React.useEffect(function () {
+      var field = trigRef.current && trigRef.current.closest(".po-field");
+      var lab = field && field.querySelector(".po-field-label");
+      if (lab) lab.id = labelId;
+      if (trigRef.current) trigRef.current.setAttribute("aria-labelledby", labelId + " " + valueId);
+    });
+
+    // Ao abrir: foco no item escolhido (ou no primeiro/último, quando abriu pelas setas); clique fora fecha.
+    React.useEffect(function () {
+      if (!open) return;
+      var els = listRef.current ? listRef.current.querySelectorAll("[role=option]") : [];
+      var idx = startRef.current !== null ? startRef.current : (selIndex >= 0 ? selIndex : 0);
+      if (els[idx]) els[idx].focus();
+      startRef.current = null;
+      function outside(e) { if (rootRef.current && !rootRef.current.contains(e.target)) setOpen(false); }
+      document.addEventListener("mousedown", outside);
+      document.addEventListener("touchstart", outside);
+      return function () { document.removeEventListener("mousedown", outside); document.removeEventListener("touchstart", outside); };
+    }, [open]);
+
+    function close(focusTrigger) { setOpen(false); if (focusTrigger && trigRef.current) trigRef.current.focus(); }
+    function choose(v) {
+      if (!controlled) st[1](v);
+      close(true);
+      if (props.onChange && v !== value) props.onChange({ target: { value: v }, currentTarget: { value: v } });
+    }
+    function focusItem(i) {
+      var els = listRef.current ? listRef.current.querySelectorAll("[role=option]") : [];
+      if (els[i]) els[i].focus();
+    }
+    function onTriggerKey(e) {
+      if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+        e.preventDefault();
+        startRef.current = e.key === "ArrowUp" ? opts.length - 1 : null;
+        setOpen(true);
+      }
+    }
+    function onItemKey(e, i) {
+      var n = opts.length, next = null;
+      if (e.key === "ArrowDown") next = (i + 1) % n;
+      else if (e.key === "ArrowUp") next = (i - 1 + n) % n;
+      else if (e.key === "Home") next = 0;
+      else if (e.key === "End") next = n - 1;
+      else if (e.key === "Enter" || e.key === " ") { e.preventDefault(); choose(opts[i].value); return; }
+      else if (e.key === "Escape") { e.preventDefault(); close(true); return; }
+      else if (e.key === "Tab") { close(false); return; }
+      else if (e.key.length === 1 && /\S/.test(e.key)) {
+        var c = e.key.toLowerCase();
+        for (var m = 1; m <= n; m++) {
+          var j = (i + m) % n;
+          if (String(opts[j].label).charAt(0).toLowerCase() === c) { next = j; break; }
+        }
+      }
+      if (next !== null) { e.preventDefault(); focusItem(next); }
+    }
+
+    function initials(name) { return String(name || "").split(/\s+/).slice(0, 2).map(function (p) { return p.charAt(0); }).join("").toUpperCase(); }
+    function lead(o) {
+      if (variant === "icon" && o.icon) return h("span", { className: "po-dropdown-ico", "aria-hidden": "true" }, h(Icon, { name: o.icon, size: 20, tone: "brand" }));
+      if (variant === "avatar") return h("span", { className: "po-dropdown-av", "aria-hidden": "true" }, o.avatar ? h("img", { src: o.avatar, alt: "" }) : initials(o.label));
+      return null;
+    }
+
+    return Field(props, id, function (a) {
+      return h("div", { ref: rootRef, className: cx("po-field-control", "po-dropdown", open ? "is-open" : null, current ? null : "po-dropdown-empty") },
+        h("button", { type: "button", id: id, ref: trigRef, className: "po-dropdown-trigger",
+          "aria-haspopup": "listbox", "aria-expanded": open ? "true" : "false", "aria-controls": open ? listId : undefined,
+          "aria-describedby": a.describedBy, "aria-invalid": a.invalid || undefined, disabled: props.disabled || undefined,
+          onClick: function () { if (open) close(false); else setOpen(true); }, onKeyDown: onTriggerKey },
+          current ? lead(current) : null,
+          h("span", { className: "po-dropdown-value", id: valueId }, current ? current.label : placeholder),
+          h("span", { className: "po-dropdown-chevron", "aria-hidden": "true" }, h(ChevronDownIcon))),
+        open ? h("ul", { ref: listRef, id: listId, role: "listbox", tabIndex: -1, className: "po-dropdown-list", "aria-labelledby": labelId },
+          opts.map(function (o, i) {
+            var sel = o.value === value;
+            return h("li", { key: String(o.value), role: "option", tabIndex: -1, "aria-selected": sel ? "true" : "false",
+              className: cx("po-dropdown-option", sel ? "is-selected" : null, variant === "description" ? "has-desc" : null),
+              onClick: function () { choose(o.value); }, onKeyDown: function (e) { onItemKey(e, i); } },
+              lead(o),
+              h("span", { className: "po-dropdown-text" },
+                h("span", { className: "po-dropdown-label-text" }, o.label),
+                variant === "description" && o.description ? h("span", { className: "po-dropdown-desc" }, o.description) : null),
+              h(Icon, { name: "check", size: 20, className: "po-dropdown-check" }));
+          })) : null);
+    });
+  }
+
   function Select(props) {
     var id = useFieldId(props.id, "po-select-");
     var opts = props.options || [];
@@ -1364,7 +1472,7 @@
         h("p", { className: "po-countdown-text" }, props.children)),
       h("span", { className: "po-sr-only", role: "status" }, message),
       done ? null : h("div", { className: "po-countdown-actions" },
-        h(Button, { variant: "accent", size: "sm", iconEnd: "arrow_forward", onClick: finish }, props.continueLabel || "Continuar agora"),
+        h(Button, { variant: "accent", iconEnd: "arrow_forward", onClick: finish }, props.continueLabel || "Continuar agora"),
         h("button", { type: "button", className: "po-countdown-pause", onClick: togglePause },
           paused ? (props.resumeLabel || "Retomar") : (props.pauseLabel || "Pausar")))
     );
@@ -1646,7 +1754,8 @@
           h("h1", { className: "po-tutorial-title" }, props.title),
           props.description ? h("p", { className: "po-tutorial-desc" }, props.description) : null
         ),
-        h(Button, { size: "sm", iconStart: props.actionIcon === "photo_camera" ? "photo_camera" : undefined,
+        // Botão do passo no tamanho padrão (48px), como todo botão primário (revisão de 13/11/2026).
+        h(Button, { iconStart: props.actionIcon === "photo_camera" ? "photo_camera" : undefined,
           iconEnd: props.actionIcon === "photo_camera" ? undefined : "arrow_forward", onClick: props.onContinue }, props.actionLabel || "Continuar")
       )
     );
@@ -1902,8 +2011,8 @@
               h("p", { className: "po-camera-panel-text" }, state === "denied"
                 ? "Para fotografar o documento, libere a câmera nas configurações do navegador ou do celular. Você também pode enviar um arquivo."
                 : "Não conseguimos abrir a câmera deste aparelho. Envie a foto ou o PDF do documento."),
-              state === "denied" && props.onOpenSettings ? h(Button, { size: "sm", onClick: props.onOpenSettings }, "Abrir configurações") : null,
-              uploadBtn ? h(Button, { size: "sm", variant: state === "denied" && props.onOpenSettings ? "secondary" : "primary", iconStart: "upload", onClick: props.onUseUpload }, "Enviar arquivo") : null)
+              state === "denied" && props.onOpenSettings ? h(Button, { onClick: props.onOpenSettings }, "Abrir configurações") : null,
+              uploadBtn ? h(Button, { variant: state === "denied" && props.onOpenSettings ? "secondary" : "primary", iconStart: "upload", onClick: props.onUseUpload }, "Enviar arquivo") : null)
           : [props.children ? h("div", { key: "f", className: "po-camera-feed" }, props.children) : null, h(React.Fragment, { key: "w" }, windowEl)]
       ),
       !blocked && (onCapture || uploadBtn) ? h("div", { className: "po-camera-footer" },
@@ -1993,6 +2102,7 @@
     toast: toast,
     ResultHero: ResultHero,
     Select: Select,
+    Dropdown: Dropdown,
     StatusScreen: StatusScreen,
     JourneyStepper: JourneyStepper,
     RedirectCountdown: RedirectCountdown,

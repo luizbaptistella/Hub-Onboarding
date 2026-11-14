@@ -39,7 +39,7 @@
         h("div", { className: "est-form" },
           h(P.TextField, { label: "CPF da conta", preset: "cpf", name: "cpf", placeholder: "000.000.000-00", value: cpf, error: erros.cpf || undefined,
             onChange: function (e) { setCpf(e.target.value); setErros(Object.assign({}, erros, { cpf: null })); } }),
-          h(P.Select, { label: "O que aconteceu", options: MOTIVOS, placeholder: "Selecione", value: motivo, error: erros.motivo || undefined,
+          h(P.Dropdown, { label: "O que aconteceu", options: MOTIVOS, placeholder: "Selecione", value: motivo, error: erros.motivo || undefined,
             onChange: function (e) { setMotivo(e.target.value); setErros(Object.assign({}, erros, { motivo: null })); } }),
           h(P.TextField, { label: "E-mail ou celular para contato", name: "contato", placeholder: "seu@email.com ou (00) 00000-0000", autoComplete: "email", value: contato,
             hint: "Use um contato que você acessa agora.", error: erros.contato || undefined,

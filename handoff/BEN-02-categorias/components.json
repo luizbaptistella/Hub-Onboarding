@@ -138,234 +138,6 @@
    ]
   },
   {
-   "component": "OptionCard",
-   "ds": true,
-   "local": false,
-   "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(1)",
-   "parent": null,
-   "hidden": false,
-   "note": "Componente real do DS, com as props usadas nesta tela.",
-   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/OptionCard/README.md",
-   "unknownProps": null,
-   "id": 3,
-   "dsProps": {
-    "icon": "school",
-    "title": "Estudante",
-    "description": "Carteirinha estudantil (CIE)"
-   },
-   "behavior": {
-    "eventos": "onClick"
-   },
-   "jsx": "<OptionCard icon=\"school\" title=\"Estudante\" description=\"Carteirinha estudantil (CIE)\" onClick={() => {}} />",
-   "states": [],
-   "propOptions": {
-    "disabled": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "layout": {
-     "options": [
-      "inline",
-      "stacked"
-     ],
-     "used": null
-    },
-    "selected": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    }
-   },
-   "renderStates": [
-    {
-     "label": "Nesta tela",
-     "props": {
-      "icon": "school",
-      "title": "Estudante",
-      "description": "Carteirinha estudantil (CIE)",
-      "onClick": "(fn)"
-     }
-    }
-   ]
-  },
-  {
-   "component": "OptionCard",
-   "ds": true,
-   "local": false,
-   "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(4)",
-   "parent": null,
-   "hidden": false,
-   "note": "Componente real do DS, com as props usadas nesta tela.",
-   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/OptionCard/README.md",
-   "unknownProps": null,
-   "id": 4,
-   "dsProps": {
-    "icon": "cast_for_education",
-    "title": "Professor",
-    "description": "Rede pública ou particular · holerite"
-   },
-   "behavior": {
-    "eventos": "onClick"
-   },
-   "jsx": "<OptionCard icon=\"cast_for_education\" title=\"Professor\" description=\"Rede pública ou particular · holerite\" onClick={() => {}} />",
-   "states": [],
-   "propOptions": {
-    "disabled": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "layout": {
-     "options": [
-      "inline",
-      "stacked"
-     ],
-     "used": null
-    },
-    "selected": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    }
-   },
-   "renderStates": [
-    {
-     "label": "Nesta tela",
-     "props": {
-      "icon": "cast_for_education",
-      "title": "Professor",
-      "description": "Rede pública ou particular · holerite",
-      "onClick": "(fn)"
-     }
-    }
-   ]
-  },
-  {
-   "component": "OptionCard",
-   "ds": true,
-   "local": false,
-   "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(5)",
-   "parent": null,
-   "hidden": false,
-   "note": "Componente real do DS, com as props usadas nesta tela.",
-   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/OptionCard/README.md",
-   "unknownProps": null,
-   "id": 5,
-   "dsProps": {
-    "icon": "apartment",
-    "title": "Servidor da rede pública de ensino",
-    "description": "Comprovante de vínculo"
-   },
-   "behavior": {
-    "eventos": "onClick"
-   },
-   "jsx": "<OptionCard icon=\"apartment\" title=\"Servidor da rede pública de ensino\" description=\"Comprovante de vínculo\" onClick={() => {}} />",
-   "states": [],
-   "propOptions": {
-    "disabled": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "layout": {
-     "options": [
-      "inline",
-      "stacked"
-     ],
-     "used": null
-    },
-    "selected": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    }
-   },
-   "renderStates": [
-    {
-     "label": "Nesta tela",
-     "props": {
-      "icon": "apartment",
-      "title": "Servidor da rede pública de ensino",
-      "description": "Comprovante de vínculo",
-      "onClick": "(fn)"
-     }
-    }
-   ]
-  },
-  {
-   "component": "OptionCard",
-   "ds": true,
-   "local": false,
-   "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(6)",
-   "parent": null,
-   "hidden": false,
-   "note": "Componente real do DS, com as props usadas nesta tela.",
-   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/OptionCard/README.md",
-   "unknownProps": null,
-   "id": 6,
-   "dsProps": {
-    "icon": "elderly",
-    "title": "Aposentado",
-    "description": "Aposentado pelo INSS"
-   },
-   "behavior": {
-    "eventos": "onClick"
-   },
-   "jsx": "<OptionCard icon=\"elderly\" title=\"Aposentado\" description=\"Aposentado pelo INSS\" onClick={() => {}} />",
-   "states": [],
-   "propOptions": {
-    "disabled": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "layout": {
-     "options": [
-      "inline",
-      "stacked"
-     ],
-     "used": null
-    },
-    "selected": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    }
-   },
-   "renderStates": [
-    {
-     "label": "Nesta tela",
-     "props": {
-      "icon": "elderly",
-      "title": "Aposentado",
-      "description": "Aposentado pelo INSS",
-      "onClick": "(fn)"
-     }
-    }
-   ]
-  },
-  {
    "component": "LegalFooter",
    "ds": true,
    "local": false,
@@ -376,7 +148,7 @@
    "note": "Componente real do DS, com as props usadas nesta tela.",
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/LegalFooter/README.md",
    "unknownProps": null,
-   "id": 7,
+   "id": 3,
    "dsProps": {},
    "behavior": null,
    "jsx": "<LegalFooter />",
@@ -406,17 +178,17 @@
    "states": [],
    "propOptions": {},
    "renderStates": [],
-   "id": 8
+   "id": 4
   },
   {
-   "component": "Nota informativa",
+   "component": "Categoria de meia-entrada (BenefitOption)",
    "ds": false,
    "local": true,
    "inDs": false,
-   "selector": "#est-root .ben-note",
+   "selector": "#est-root .ben-opt",
    "parent": null,
    "hidden": false,
-   "note": "Faixa cinza com ícone e uma frase (\"Tem 60 anos ou mais?...\"). Proposta: usar Alert tone=\"info\" do DS.",
+   "note": "Linha clicável com ícone, título, apoio e chevron, reconstruída do Figma 2421:33718 com os ícones originais. O OptionCard do DS tem borda, ícones e pesos diferentes. Proposta para o DS: BenefitOption.",
    "readme": null,
    "dsProps": {},
    "behavior": null,
@@ -425,295 +197,34 @@
    "states": [],
    "propOptions": {},
    "renderStates": [],
-   "id": 9
+   "id": 5
+  },
+  {
+   "component": "Nota informativa",
+   "ds": false,
+   "local": true,
+   "inDs": false,
+   "selector": "#est-root .ben-nota",
+   "parent": null,
+   "hidden": false,
+   "note": "Faixa cinza com ícone e uma frase (nota do idoso, Figma 2643:31742). Proposta: usar Alert tone=\"info\" do DS.",
+   "readme": null,
+   "dsProps": {},
+   "behavior": null,
+   "unknownProps": null,
+   "jsx": null,
+   "states": [],
+   "propOptions": {},
+   "renderStates": [],
+   "id": 6
   }
  ],
- "onlyInVariants": [
-  {
-   "component": "OptionCard",
-   "ds": true,
-   "local": false,
-   "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(2)",
-   "parent": null,
-   "hidden": false,
-   "note": "Componente real do DS, com as props usadas nesta tela.",
-   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/OptionCard/README.md",
-   "unknownProps": null,
-   "id": 1001,
-   "variant": "Ordem do fluxo",
-   "dsProps": {
-    "icon": "accessible",
-    "title": "Pessoa com deficiência",
-    "description": "Laudo médico"
-   },
-   "behavior": {
-    "eventos": "onClick"
-   },
-   "jsx": "<OptionCard icon=\"accessible\" title=\"Pessoa com deficiência\" description=\"Laudo médico\" onClick={() => {}} />",
-   "states": [
-    "Ordem do fluxo",
-    "Ordem alternativa"
-   ],
-   "propOptions": {
-    "disabled": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "layout": {
-     "options": [
-      "inline",
-      "stacked"
-     ],
-     "used": null
-    },
-    "selected": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    }
-   },
-   "renderStates": [
-    {
-     "label": "Ordem do fluxo",
-     "props": {
-      "icon": "accessible",
-      "title": "Pessoa com deficiência",
-      "description": "Laudo médico",
-      "onClick": "(fn)"
-     }
-    },
-    {
-     "label": "Ordem alternativa",
-     "props": {
-      "icon": "badge",
-      "title": "Jovem de baixa renda",
-      "description": "15 a 29 anos · ID Jovem",
-      "onClick": "(fn)"
-     }
-    }
-   ]
-  },
-  {
-   "component": "OptionCard",
-   "ds": true,
-   "local": false,
-   "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(2)",
-   "parent": null,
-   "hidden": false,
-   "note": "Componente real do DS, com as props usadas nesta tela.",
-   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/OptionCard/README.md",
-   "unknownProps": null,
-   "id": 1002,
-   "variant": "Ordem alternativa",
-   "dsProps": {
-    "icon": "badge",
-    "title": "Jovem de baixa renda",
-    "description": "15 a 29 anos · ID Jovem"
-   },
-   "behavior": {
-    "eventos": "onClick"
-   },
-   "jsx": "<OptionCard icon=\"badge\" title=\"Jovem de baixa renda\" description=\"15 a 29 anos · ID Jovem\" onClick={() => {}} />",
-   "states": [
-    "Ordem do fluxo",
-    "Ordem alternativa"
-   ],
-   "propOptions": {
-    "disabled": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "layout": {
-     "options": [
-      "inline",
-      "stacked"
-     ],
-     "used": null
-    },
-    "selected": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    }
-   },
-   "renderStates": [
-    {
-     "label": "Ordem do fluxo",
-     "props": {
-      "icon": "accessible",
-      "title": "Pessoa com deficiência",
-      "description": "Laudo médico",
-      "onClick": "(fn)"
-     }
-    },
-    {
-     "label": "Ordem alternativa",
-     "props": {
-      "icon": "badge",
-      "title": "Jovem de baixa renda",
-      "description": "15 a 29 anos · ID Jovem",
-      "onClick": "(fn)"
-     }
-    }
-   ]
-  },
-  {
-   "component": "OptionCard",
-   "ds": true,
-   "local": false,
-   "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(3)",
-   "parent": null,
-   "hidden": false,
-   "note": "Componente real do DS, com as props usadas nesta tela.",
-   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/OptionCard/README.md",
-   "unknownProps": null,
-   "id": 1003,
-   "variant": "Ordem do fluxo",
-   "dsProps": {
-    "icon": "badge",
-    "title": "Jovem de baixa renda",
-    "description": "15 a 29 anos · ID Jovem"
-   },
-   "behavior": {
-    "eventos": "onClick"
-   },
-   "jsx": "<OptionCard icon=\"badge\" title=\"Jovem de baixa renda\" description=\"15 a 29 anos · ID Jovem\" onClick={() => {}} />",
-   "states": [
-    "Ordem do fluxo",
-    "Ordem alternativa"
-   ],
-   "propOptions": {
-    "disabled": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "layout": {
-     "options": [
-      "inline",
-      "stacked"
-     ],
-     "used": null
-    },
-    "selected": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    }
-   },
-   "renderStates": [
-    {
-     "label": "Ordem do fluxo",
-     "props": {
-      "icon": "badge",
-      "title": "Jovem de baixa renda",
-      "description": "15 a 29 anos · ID Jovem",
-      "onClick": "(fn)"
-     }
-    },
-    {
-     "label": "Ordem alternativa",
-     "props": {
-      "icon": "accessible",
-      "title": "Pessoa com deficiência",
-      "description": "Laudo médico",
-      "onClick": "(fn)"
-     }
-    }
-   ]
-  },
-  {
-   "component": "OptionCard",
-   "ds": true,
-   "local": false,
-   "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(3)",
-   "parent": null,
-   "hidden": false,
-   "note": "Componente real do DS, com as props usadas nesta tela.",
-   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/OptionCard/README.md",
-   "unknownProps": null,
-   "id": 1004,
-   "variant": "Ordem alternativa",
-   "dsProps": {
-    "icon": "accessible",
-    "title": "Pessoa com deficiência",
-    "description": "Laudo médico"
-   },
-   "behavior": {
-    "eventos": "onClick"
-   },
-   "jsx": "<OptionCard icon=\"accessible\" title=\"Pessoa com deficiência\" description=\"Laudo médico\" onClick={() => {}} />",
-   "states": [
-    "Ordem do fluxo",
-    "Ordem alternativa"
-   ],
-   "propOptions": {
-    "disabled": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "layout": {
-     "options": [
-      "inline",
-      "stacked"
-     ],
-     "used": null
-    },
-    "selected": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    }
-   },
-   "renderStates": [
-    {
-     "label": "Ordem do fluxo",
-     "props": {
-      "icon": "badge",
-      "title": "Jovem de baixa renda",
-      "description": "15 a 29 anos · ID Jovem",
-      "onClick": "(fn)"
-     }
-    },
-    {
-     "label": "Ordem alternativa",
-     "props": {
-      "icon": "accessible",
-      "title": "Pessoa com deficiência",
-      "description": "Laudo médico",
-      "onClick": "(fn)"
-     }
-    }
-   ]
-  }
- ],
+ "onlyInVariants": [],
  "conditional": [],
  "localClasses": [
   "est-statusbar",
-  "ben-note"
+  "ben-opt",
+  "ben-nota"
  ],
  "source": "Captura da renderização real (build-tools/estrangeiro/capture.js) cruzada com ds-index.d.ts."
 }

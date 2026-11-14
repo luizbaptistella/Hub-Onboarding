@@ -4,60 +4,6 @@
  "markup": "handoff/BEN-06-idjovem-acesse-o-site/telas/padrao/screen.html",
  "instances": [
   {
-   "component": "Tutorial",
-   "ds": true,
-   "local": false,
-   "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > section:nth-of-type(1)",
-   "parent": null,
-   "hidden": false,
-   "note": "Componente real do DS, com as props usadas nesta tela.",
-   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Tutorial/README.md",
-   "unknownProps": null,
-   "id": 1,
-   "dsProps": {
-    "label": "Como pegar o código do ID Jovem",
-    "title": "Validação de benefício",
-    "steps": [
-     {
-      "title": "Acesse o site do ID Jovem",
-      "description": "Entre no site do ID Jovem, faça login com seus dados e copie o código exibido na sua conta.",
-      "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
-      "imageAlt": ""
-     }
-    ],
-    "continueLabel": "Continuar",
-    "finishLabel": "Continuar"
-   },
-   "behavior": {
-    "eventos": "onExit, onFinish"
-   },
-   "jsx": "<Tutorial label=\"Como pegar o código do ID Jovem\" title=\"Validação de benefício\" steps={[{ title: \"Acesse o site do ID Jovem\", description: \"Entre no site do ID Jovem, faça login com seus dados e copie o código exibido na sua conta.\", image: \"file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg\", imageAlt: \"\" }]} continueLabel=\"Continuar\" finishLabel=\"Continuar\" onExit={() => {}} onFinish={() => {}} />",
-   "states": [],
-   "propOptions": {},
-   "renderStates": [
-    {
-     "label": "Nesta tela",
-     "props": {
-      "label": "Como pegar o código do ID Jovem",
-      "title": "Validação de benefício",
-      "steps": [
-       {
-        "title": "Acesse o site do ID Jovem",
-        "description": "Entre no site do ID Jovem, faça login com seus dados e copie o código exibido na sua conta.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
-        "imageAlt": ""
-       }
-      ],
-      "continueLabel": "Continuar",
-      "finishLabel": "Continuar",
-      "onExit": "(fn)",
-      "onFinish": "(fn)"
-     }
-    }
-   ]
-  },
-  {
    "component": "Barra de status do celular",
    "ds": false,
    "local": true,
@@ -74,10 +20,207 @@
    "states": [],
    "propOptions": {},
    "renderStates": [],
-   "id": 2
+   "id": 1
   }
  ],
- "onlyInVariants": [],
+ "onlyInVariants": [
+  {
+   "component": "Tutorial",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > section:nth-of-type(1)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Tutorial/README.md",
+   "unknownProps": null,
+   "id": 1001,
+   "variant": "Passo 1 · Acesse o site do ID Jovem",
+   "dsProps": {
+    "label": "Como pegar o código do ID Jovem",
+    "title": "Validação de benefício",
+    "steps": [
+     {
+      "title": "Acesse o site do ID Jovem",
+      "description": "Entre no site do ID Jovem, faça login com seus dados e copie o código exibido na sua conta.",
+      "image": "handoff/BEN-06-idjovem-acesse-o-site/img/site-idjovem-tela.png",
+      "imageAlt": "Página Validar Carteirinha do site do ID Jovem, com o campo do código"
+     },
+     {
+      "title": "Cole o código no campo abaixo.",
+      "description": "Insira o código copiado do site do ID Jovem no campo abaixo para validar seu benefício.",
+      "image": "handoff/BEN-06-idjovem-acesse-o-site/img/codigo-idjovem-tela.png",
+      "imageAlt": "Tela Código de validação com o código colado no campo"
+     }
+    ],
+    "defaultStep": 1,
+    "continueLabel": "Continuar",
+    "finishLabel": "Continuar"
+   },
+   "behavior": {
+    "eventos": "onExit, onFinish"
+   },
+   "jsx": "<Tutorial label=\"Como pegar o código do ID Jovem\" title=\"Validação de benefício\" steps={[{ title: \"Acesse o site do ID Jovem\", description: \"Entre no site do ID Jovem, faça login com seus dados e copie o código exibido na sua conta.\", image: \"handoff/BEN-06-idjovem-acesse-o-site/img/site-idjovem-tela.png\", imageAlt: \"Página Validar Carteirinha do site do ID Jovem, com o campo do código\" }, { title: \"Cole o código no campo abaixo.\", description: \"Insira o código copiado do site do ID Jovem no campo abaixo para validar seu benefício.\", image: \"handoff/BEN-06-idjovem-acesse-o-site/img/codigo-idjovem-tela.png\", imageAlt: \"Tela Código de validação com o código colado no campo\" }]} defaultStep={1} continueLabel=\"Continuar\" finishLabel=\"Continuar\" onExit={() => {}} onFinish={() => {}} />",
+   "states": [
+    "Passo 1 · Acesse o site do ID Jovem",
+    "Passo 2 · Cole o código"
+   ],
+   "propOptions": {},
+   "renderStates": [
+    {
+     "label": "Passo 1 · Acesse o site do ID Jovem",
+     "props": {
+      "label": "Como pegar o código do ID Jovem",
+      "title": "Validação de benefício",
+      "steps": [
+       {
+        "title": "Acesse o site do ID Jovem",
+        "description": "Entre no site do ID Jovem, faça login com seus dados e copie o código exibido na sua conta.",
+        "image": "handoff/BEN-06-idjovem-acesse-o-site/img/site-idjovem-tela.png",
+        "imageAlt": "Página Validar Carteirinha do site do ID Jovem, com o campo do código"
+       },
+       {
+        "title": "Cole o código no campo abaixo.",
+        "description": "Insira o código copiado do site do ID Jovem no campo abaixo para validar seu benefício.",
+        "image": "handoff/BEN-06-idjovem-acesse-o-site/img/codigo-idjovem-tela.png",
+        "imageAlt": "Tela Código de validação com o código colado no campo"
+       }
+      ],
+      "defaultStep": 1,
+      "continueLabel": "Continuar",
+      "finishLabel": "Continuar",
+      "onExit": "(fn)",
+      "onFinish": "(fn)"
+     }
+    },
+    {
+     "label": "Passo 2 · Cole o código",
+     "props": {
+      "label": "Como pegar o código do ID Jovem",
+      "title": "Validação de benefício",
+      "steps": [
+       {
+        "title": "Acesse o site do ID Jovem",
+        "description": "Entre no site do ID Jovem, faça login com seus dados e copie o código exibido na sua conta.",
+        "image": "handoff/BEN-06-idjovem-acesse-o-site/img/site-idjovem-tela.png",
+        "imageAlt": "Página Validar Carteirinha do site do ID Jovem, com o campo do código"
+       },
+       {
+        "title": "Cole o código no campo abaixo.",
+        "description": "Insira o código copiado do site do ID Jovem no campo abaixo para validar seu benefício.",
+        "image": "handoff/BEN-06-idjovem-acesse-o-site/img/codigo-idjovem-tela.png",
+        "imageAlt": "Tela Código de validação com o código colado no campo"
+       }
+      ],
+      "defaultStep": 2,
+      "continueLabel": "Continuar",
+      "finishLabel": "Continuar",
+      "onExit": "(fn)",
+      "onFinish": "(fn)"
+     }
+    }
+   ]
+  },
+  {
+   "component": "Tutorial",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > section:nth-of-type(1)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Tutorial/README.md",
+   "unknownProps": null,
+   "id": 1002,
+   "variant": "Passo 2 · Cole o código",
+   "dsProps": {
+    "label": "Como pegar o código do ID Jovem",
+    "title": "Validação de benefício",
+    "steps": [
+     {
+      "title": "Acesse o site do ID Jovem",
+      "description": "Entre no site do ID Jovem, faça login com seus dados e copie o código exibido na sua conta.",
+      "image": "handoff/BEN-06-idjovem-acesse-o-site/img/site-idjovem-tela.png",
+      "imageAlt": "Página Validar Carteirinha do site do ID Jovem, com o campo do código"
+     },
+     {
+      "title": "Cole o código no campo abaixo.",
+      "description": "Insira o código copiado do site do ID Jovem no campo abaixo para validar seu benefício.",
+      "image": "handoff/BEN-06-idjovem-acesse-o-site/img/codigo-idjovem-tela.png",
+      "imageAlt": "Tela Código de validação com o código colado no campo"
+     }
+    ],
+    "defaultStep": 2,
+    "continueLabel": "Continuar",
+    "finishLabel": "Continuar"
+   },
+   "behavior": {
+    "eventos": "onExit, onFinish"
+   },
+   "jsx": "<Tutorial label=\"Como pegar o código do ID Jovem\" title=\"Validação de benefício\" steps={[{ title: \"Acesse o site do ID Jovem\", description: \"Entre no site do ID Jovem, faça login com seus dados e copie o código exibido na sua conta.\", image: \"handoff/BEN-06-idjovem-acesse-o-site/img/site-idjovem-tela.png\", imageAlt: \"Página Validar Carteirinha do site do ID Jovem, com o campo do código\" }, { title: \"Cole o código no campo abaixo.\", description: \"Insira o código copiado do site do ID Jovem no campo abaixo para validar seu benefício.\", image: \"handoff/BEN-06-idjovem-acesse-o-site/img/codigo-idjovem-tela.png\", imageAlt: \"Tela Código de validação com o código colado no campo\" }]} defaultStep={2} continueLabel=\"Continuar\" finishLabel=\"Continuar\" onExit={() => {}} onFinish={() => {}} />",
+   "states": [
+    "Passo 1 · Acesse o site do ID Jovem",
+    "Passo 2 · Cole o código"
+   ],
+   "propOptions": {},
+   "renderStates": [
+    {
+     "label": "Passo 1 · Acesse o site do ID Jovem",
+     "props": {
+      "label": "Como pegar o código do ID Jovem",
+      "title": "Validação de benefício",
+      "steps": [
+       {
+        "title": "Acesse o site do ID Jovem",
+        "description": "Entre no site do ID Jovem, faça login com seus dados e copie o código exibido na sua conta.",
+        "image": "handoff/BEN-06-idjovem-acesse-o-site/img/site-idjovem-tela.png",
+        "imageAlt": "Página Validar Carteirinha do site do ID Jovem, com o campo do código"
+       },
+       {
+        "title": "Cole o código no campo abaixo.",
+        "description": "Insira o código copiado do site do ID Jovem no campo abaixo para validar seu benefício.",
+        "image": "handoff/BEN-06-idjovem-acesse-o-site/img/codigo-idjovem-tela.png",
+        "imageAlt": "Tela Código de validação com o código colado no campo"
+       }
+      ],
+      "defaultStep": 1,
+      "continueLabel": "Continuar",
+      "finishLabel": "Continuar",
+      "onExit": "(fn)",
+      "onFinish": "(fn)"
+     }
+    },
+    {
+     "label": "Passo 2 · Cole o código",
+     "props": {
+      "label": "Como pegar o código do ID Jovem",
+      "title": "Validação de benefício",
+      "steps": [
+       {
+        "title": "Acesse o site do ID Jovem",
+        "description": "Entre no site do ID Jovem, faça login com seus dados e copie o código exibido na sua conta.",
+        "image": "handoff/BEN-06-idjovem-acesse-o-site/img/site-idjovem-tela.png",
+        "imageAlt": "Página Validar Carteirinha do site do ID Jovem, com o campo do código"
+       },
+       {
+        "title": "Cole o código no campo abaixo.",
+        "description": "Insira o código copiado do site do ID Jovem no campo abaixo para validar seu benefício.",
+        "image": "handoff/BEN-06-idjovem-acesse-o-site/img/codigo-idjovem-tela.png",
+        "imageAlt": "Tela Código de validação com o código colado no campo"
+       }
+      ],
+      "defaultStep": 2,
+      "continueLabel": "Continuar",
+      "finishLabel": "Continuar",
+      "onExit": "(fn)",
+      "onFinish": "(fn)"
+     }
+    }
+   ]
+  }
+ ],
  "conditional": [],
  "localClasses": [
   "est-statusbar"

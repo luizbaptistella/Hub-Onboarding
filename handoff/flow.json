@@ -37,7 +37,7 @@
    "id": "beneficio",
    "title": "Validação de benefícios",
    "sub": "Etapa 4 de 4 · meia-entrada · Figma 2643:31574",
-   "rows": 9
+   "rows": 10
   },
   {
    "id": "area",
@@ -83,7 +83,7 @@
     }
    ],
    "inputs": 2,
-   "outputs": 1
+   "outputs": 2
   },
   {
    "code": "BEN-02",
@@ -111,7 +111,7 @@
      "figma": "2643:35845"
     }
    ],
-   "inputs": 4,
+   "inputs": 5,
    "outputs": 6
   },
   {
@@ -198,9 +198,15 @@
    "variants": [
     {
      "id": "ben-06--padrao",
-     "label": "Acesse o site do ID Jovem",
+     "label": "Passo 1 · Acesse o site do ID Jovem",
      "file": "handoff/BEN-06-idjovem-acesse-o-site/telas/padrao/screen.html",
      "figma": "2643:31807"
+    },
+    {
+     "id": "ben-06--passo-2",
+     "label": "Passo 2 · Cole o código",
+     "file": "handoff/BEN-06-idjovem-acesse-o-site/telas/passo-2/screen.html",
+     "figma": "2643:31860"
     }
    ],
    "inputs": 1,
@@ -230,12 +236,6 @@
      "label": "Preenchido",
      "file": "handoff/BEN-07-idjovem-codigo/telas/preenchido/screen.html",
      "figma": "2643:31655"
-    },
-    {
-     "id": "ben-07--colar",
-     "label": "Cole o código",
-     "file": "handoff/BEN-07-idjovem-codigo/telas/colar/screen.html",
-     "figma": "2643:31860"
     }
    ],
    "inputs": 1,
@@ -370,9 +370,14 @@
      "label": "5 campos, com Cargo",
      "file": "handoff/BEN-11-servidor-dados/telas/cinco-campos/screen.html",
      "figma": "2643:34227"
+    },
+    {
+     "id": "ben-11--do-cadastro",
+     "label": "Preenchido com os dados do cadastro (sem Figma)",
+     "file": "handoff/BEN-11-servidor-dados/telas/do-cadastro/screen.html"
     }
    ],
-   "inputs": 2,
+   "inputs": 3,
    "outputs": 2
   },
   {
@@ -418,6 +423,12 @@
      "figma": "2643:32119"
     },
     {
+     "id": "ben-15--cartao-idjovem",
+     "label": "Cartão ID Jovem (foto)",
+     "file": "handoff/BEN-15-tutorial-captura/telas/cartao-idjovem/screen.html",
+     "figma": "2643:31618"
+    },
+    {
      "id": "ben-15--qr-idjovem",
      "label": "QR Code do ID Jovem",
      "file": "handoff/BEN-15-tutorial-captura/telas/qr-idjovem/screen.html",
@@ -453,7 +464,7 @@
      "file": "handoff/BEN-15-tutorial-captura/telas/cndb/screen.html"
     }
    ],
-   "inputs": 5,
+   "inputs": 7,
    "outputs": 2
   },
   {
@@ -482,13 +493,19 @@
      "figma": "2643:31578"
     },
     {
+     "id": "ben-16--cartao-idjovem",
+     "label": "Cartão ID Jovem",
+     "file": "handoff/BEN-16-camera-documento/telas/cartao-idjovem/screen.html",
+     "figma": "2643:31577"
+    },
+    {
      "id": "ben-16--sem-acesso",
      "label": "Sem acesso à câmera (sem Figma)",
      "file": "handoff/BEN-16-camera-documento/telas/sem-acesso/screen.html"
     }
    ],
    "inputs": 2,
-   "outputs": 1
+   "outputs": 2
   },
   {
    "code": "BEN-17",
@@ -526,10 +543,16 @@
      "label": "Sem rede no scanner",
      "file": "handoff/BEN-17-camera-qr-code/telas/sem-rede/screen.html",
      "figma": "2643:32071"
+    },
+    {
+     "id": "ben-17--sem-acesso",
+     "label": "Sem acesso à câmera (proposta, sem Figma)",
+     "file": "handoff/BEN-17-camera-qr-code/telas/sem-acesso/screen.html",
+     "figma": null
     }
    ],
-   "inputs": 3,
-   "outputs": 1
+   "inputs": 2,
+   "outputs": 2
   },
   {
    "code": "BEN-18",
@@ -555,10 +578,16 @@
      "label": "Foto da carteirinha",
      "file": "handoff/BEN-18-conferir-foto/telas/carteirinha/screen.html",
      "figma": "2643:32103"
+    },
+    {
+     "id": "ben-18--idjovem",
+     "label": "Cartão ID Jovem",
+     "file": "handoff/BEN-18-conferir-foto/telas/idjovem/screen.html",
+     "figma": "2643:31618"
     }
    ],
    "inputs": 1,
-   "outputs": 2
+   "outputs": 3
   },
   {
    "code": "BEN-19",
@@ -614,6 +643,11 @@
      "file": "handoff/BEN-20-upload-documento/telas/erro-arquivo/screen.html"
     },
     {
+     "id": "ben-20--laudo",
+     "label": "Laudo médico em PDF (qualquer origem)",
+     "file": "handoff/BEN-20-upload-documento/telas/laudo/screen.html"
+    },
+    {
      "id": "ben-20--carteirinha",
      "label": "Carteirinha digital",
      "file": "handoff/BEN-20-upload-documento/telas/carteirinha/screen.html",
@@ -625,8 +659,8 @@
      "file": "handoff/BEN-20-upload-documento/telas/arquivo/screen.html"
     }
    ],
-   "inputs": 3,
-   "outputs": 2
+   "inputs": 5,
+   "outputs": 1
   },
   {
    "code": "BEN-21",
@@ -712,8 +746,8 @@
      "figma": "2643:31677"
     }
    ],
-   "inputs": 4,
-   "outputs": 1
+   "inputs": 3,
+   "outputs": 4
   },
   {
    "code": "BEN-24",
@@ -751,10 +785,15 @@
      "label": "Resposta da consulta: reprovado",
      "file": "handoff/BEN-24-reprovado/telas/consulta/screen.html",
      "figma": "2643:31691"
+    },
+    {
+     "id": "ben-24--divergencias",
+     "label": "Dados não conferem (padrão DOC-22, sem Figma)",
+     "file": "handoff/BEN-24-reprovado/telas/divergencias/screen.html"
     }
    ],
-   "inputs": 3,
-   "outputs": 1
+   "inputs": 4,
+   "outputs": 4
   },
   {
    "code": "BEN-25",
@@ -781,11 +820,11 @@
   },
   {
    "code": "BEN-26",
-   "name": "Falha de sistema na validação",
+   "name": "Falha de sistema (tela genérica)",
    "lane": "beneficio",
    "col": 12,
    "row": 3,
-   "figma": "2643:31632",
+   "figma": "2643:31627",
    "type": "screen",
    "status": "desenhada",
    "folder": "BEN-26-erro-de-sistema",
@@ -793,25 +832,14 @@
    "spec": "handoff/BEN-26-erro-de-sistema/spec.md",
    "variants": [
     {
-     "id": "ben-26--conexao",
-     "label": "Erro de conexão",
-     "file": "handoff/BEN-26-erro-de-sistema/telas/conexao/screen.html",
-     "figma": "2643:31632"
-    },
-    {
-     "id": "ben-26--falhou",
-     "label": "Validação falhou (sem Figma)",
-     "file": "handoff/BEN-26-erro-de-sistema/telas/falhou/screen.html"
-    },
-    {
-     "id": "ben-26--inesperado",
-     "label": "Erro inesperado",
-     "file": "handoff/BEN-26-erro-de-sistema/telas/inesperado/screen.html",
+     "id": "ben-26--padrao",
+     "label": "Falha de sistema, texto genérico",
+     "file": "handoff/BEN-26-erro-de-sistema/telas/padrao/screen.html",
      "figma": "2643:31627"
     }
    ],
-   "inputs": 2,
-   "outputs": 1
+   "inputs": 1,
+   "outputs": 2
   },
   {
    "code": "BEN-27",
@@ -890,6 +918,28 @@
      "label": "Cadastro concluído",
      "file": "handoff/BEN-28-cadastro-concluido/telas/padrao/screen.html",
      "figma": "2643:31596"
+    }
+   ],
+   "inputs": 2,
+   "outputs": 2
+  },
+  {
+   "code": "BEN-31",
+   "name": "PcD · como enviar o laudo",
+   "lane": "beneficio",
+   "col": 5,
+   "row": 3,
+   "figma": null,
+   "type": "screen",
+   "status": "proposta",
+   "folder": "BEN-31-pcd-como-enviar",
+   "components": "handoff/BEN-31-pcd-como-enviar/components.json",
+   "spec": "handoff/BEN-31-pcd-como-enviar/spec.md",
+   "variants": [
+    {
+     "id": "ben-31--padrao",
+     "label": "Foto ou PDF (sem Figma)",
+     "file": "handoff/BEN-31-pcd-como-enviar/telas/padrao/screen.html"
     }
    ],
    "inputs": 1,
@@ -1055,18 +1105,6 @@
    "outputs": 2
   },
   {
-   "code": "DEC-17",
-   "type": "decision",
-   "name": "Erro de conexão?",
-   "lane": "beneficio",
-   "col": 11,
-   "row": 3,
-   "status": "decisao",
-   "folder": null,
-   "inputs": 1,
-   "outputs": 2
-  },
-  {
    "code": "DEC-18",
    "type": "decision",
    "name": "Análise concluída?",
@@ -1088,7 +1126,7 @@
    "status": "decisao",
    "folder": null,
    "inputs": 2,
-   "outputs": 2
+   "outputs": 3
   },
   {
    "code": "DEC-20",
@@ -3838,7 +3876,7 @@
    "folder": "AREA-01-meu-cadastro",
    "components": "handoff/AREA-01-meu-cadastro/components.json",
    "spec": "handoff/AREA-01-meu-cadastro/spec.md",
-   "inputs": 8,
+   "inputs": 11,
    "outputs": 8
   },
   {
@@ -3880,7 +3918,7 @@
    ],
    "components": "handoff/AJD-01-ajuda-abrir-chamado/components.json",
    "spec": "handoff/AJD-01-ajuda-abrir-chamado/spec.md",
-   "inputs": 1,
+   "inputs": 2,
    "outputs": 2
   },
   {
@@ -8332,16 +8370,16 @@
    "src": "BEN-05",
    "dst": "BEN-15",
    "kind": "principal",
-   "trigger": "Capturar QR Code",
-   "cond": "Tutorial do QR Code do ID Jovem"
+   "trigger": "Capturar cartão e QR Code pela câmera",
+   "cond": "Caminho 1: foto do cartão ID Jovem, depois o QR Code (câmera)"
   },
   {
    "id": "E1031",
    "src": "BEN-05",
    "dst": "BEN-06",
-   "kind": "lacuna",
+   "kind": "alternativa",
    "trigger": "Inserir código ID Jovem",
-   "cond": "Sem conector no Figma"
+   "cond": "Caminho 2: o código sai do site do ID Jovem, depois do login do usuário"
   },
   {
    "id": "E1032",
@@ -8362,10 +8400,26 @@
   {
    "id": "E1040",
    "src": "BEN-08",
-   "dst": "BEN-15",
+   "dst": "BEN-31",
    "kind": "principal",
    "trigger": "Continuar",
-   "cond": "Dados do laudo preenchidos: tutorial \"Abra o laudo médico\""
+   "cond": "Dados do laudo preenchidos: escolha entre foto e PDF"
+  },
+  {
+   "id": "E1041",
+   "src": "BEN-31",
+   "dst": "BEN-15",
+   "kind": "principal",
+   "trigger": "Tirar foto do laudo",
+   "cond": "Câmera do celular: tutorial \"Abra o laudo médico\""
+  },
+  {
+   "id": "E1042",
+   "src": "BEN-31",
+   "dst": "BEN-20",
+   "kind": "alternativa",
+   "trigger": "Enviar PDF do laudo",
+   "cond": "Upload de PDF de qualquer origem; a conferência é por OCR"
   },
   {
    "id": "E1050",
@@ -8485,7 +8539,15 @@
    "dst": "DEC-16",
    "kind": "principal",
    "trigger": "Continuar",
-   "cond": ""
+   "cond": "Foto da carteirinha ou do documento"
+  },
+  {
+   "id": "E1122",
+   "src": "BEN-18",
+   "dst": "BEN-15",
+   "kind": "principal",
+   "trigger": "Continuar",
+   "cond": "ID Jovem: depois da foto do cartão, a captura do QR Code"
   },
   {
    "id": "E1070",
@@ -8538,26 +8600,10 @@
   {
    "id": "E1081",
    "src": "DEC-16",
-   "dst": "DEC-17",
-   "kind": "erro",
-   "trigger": "Não",
-   "cond": ""
-  },
-  {
-   "id": "E1082",
-   "src": "DEC-17",
-   "dst": "BEN-26",
-   "kind": "erro",
-   "trigger": "Sim",
-   "cond": "Erro de conexão"
-  },
-  {
-   "id": "E1083",
-   "src": "DEC-17",
    "dst": "BEN-26",
    "kind": "erro",
    "trigger": "Não",
-   "cond": "Erro inesperado"
+   "cond": "Falha de sistema (tela genérica)"
   },
   {
    "id": "E1084",
@@ -8598,6 +8644,14 @@
    "kind": "erro",
    "trigger": "Reprovada",
    "cond": "Falha na validação do documento estudantil"
+  },
+  {
+   "id": "E1123",
+   "src": "DEC-19",
+   "dst": "BEN-24",
+   "kind": "erro",
+   "trigger": "Dados não conferem",
+   "cond": "Divergência entre OCR, cadastro e formulário (padrão DOC-22). Mostra a lista de divergências"
   },
   {
    "id": "E1088",
@@ -8757,15 +8811,103 @@
    "dst": "BEN-02",
    "kind": "voltar",
    "trigger": "Tentar novamente",
-   "cond": "Volta à escolha da categoria: o protótipo não guarda o comprovante anterior (ver BEN-24)"
+   "cond": "Decisão do produto: volta à escolha da categoria"
   },
   {
    "id": "E1121",
    "src": "BEN-26",
-   "dst": "BEN-20",
+   "dst": "BEN-02",
    "kind": "voltar",
    "trigger": "Tentar novamente",
-   "cond": "Erro de sistema refaz o envio do mesmo arquivo; o hub leva ao upload"
+   "cond": "Volta à escolha da categoria (mesma regra da reprovação; o protótipo não guarda o passo anterior)"
+  },
+  {
+   "id": "E1124",
+   "src": "BEN-23",
+   "dst": "AREA-01",
+   "kind": "principal",
+   "trigger": "Entendi ou Continuar",
+   "cond": "Sai para a área do cliente; o resultado chega por e-mail e SMS (proposta do hub: o Figma não desenha a saída)"
+  },
+  {
+   "id": "E1125",
+   "src": "BEN-23",
+   "dst": "BEN-28",
+   "kind": "automatica",
+   "trigger": "Resultado aprovado (espera na página)",
+   "cond": "Proposta do hub: a espera termina em Cadastro concluído. Simulação: ?res=aprovado"
+  },
+  {
+   "id": "E1126",
+   "src": "BEN-23",
+   "dst": "BEN-24",
+   "kind": "erro",
+   "trigger": "Resultado reprovado (espera na página)",
+   "cond": "Proposta do hub: a espera termina nos motivos da reprovação. Simulação: ?res=reprovado"
+  },
+  {
+   "id": "E1127",
+   "src": "BEN-24",
+   "dst": "BEN-15",
+   "kind": "alternativa",
+   "trigger": "Veja como tirar uma boa foto",
+   "cond": "Falha do documento estudantil: tutorial da carteirinha"
+  },
+  {
+   "id": "E1128",
+   "src": "BEN-24",
+   "dst": "AREA-01",
+   "kind": "alternativa",
+   "trigger": "Continuar",
+   "cond": "Variante consulta: sai para a área do cliente"
+  },
+  {
+   "id": "E1129",
+   "src": "BEN-24",
+   "dst": "BEN-11",
+   "kind": "principal",
+   "trigger": "Revisar dados informados",
+   "cond": "Variante divergências: volta ao formulário de dados funcionais usado (4 ou 5 campos)"
+  },
+  {
+   "id": "E1130",
+   "src": "BEN-24",
+   "dst": "BEN-02",
+   "kind": "alternativa",
+   "trigger": "Enviar novos arquivos",
+   "cond": "Variante divergências: volta à escolha da categoria"
+  },
+  {
+   "id": "E1131",
+   "src": "BEN-26",
+   "dst": "AJD-01",
+   "kind": "alternativa",
+   "trigger": "Reportar problema",
+   "cond": "Abre o chamado de ajuda"
+  },
+  {
+   "id": "E1132",
+   "src": "BEN-01",
+   "dst": "AREA-01",
+   "kind": "principal",
+   "trigger": "Comprar inteira",
+   "cond": "Inteira não pede comprovante: sai do módulo para a área do cliente (proposta do hub)"
+  },
+  {
+   "id": "E1133",
+   "src": "BEN-17",
+   "dst": "BEN-20",
+   "kind": "alternativa",
+   "trigger": "Enviar arquivo",
+   "cond": "Sem acesso à câmera (proposta sem Figma): upload de PDF, carteirinha para o estudante e documento para os demais"
+  },
+  {
+   "id": "E1134",
+   "src": "BEN-16",
+   "dst": "BEN-20",
+   "kind": "alternativa",
+   "trigger": "Enviar arquivo",
+   "cond": "Sem acesso à câmera: upload de PDF do tipo do envio (carteirinha, laudo ou documento)"
   }
  ],
  "decisions": {
@@ -8783,9 +8925,8 @@
   "DEC-12": "Sim: BEN-24 (resposta da consulta). Não: BEN-23 (resposta da consulta, em análise).",
   "DEC-13": "Sim: BEN-25. Não: sem conector no Figma.",
   "DEC-14": "Antes de abrir o scanner do QR Code. Sim: scanner lendo. Não: aviso de rede no scanner.",
-  "DEC-15": "Depois da leitura do QR Code. Sim: tutorial da foto da carteirinha (estudante). Não: benefício reprovado com um motivo (\"QR Code não identificado\"). O QR Code é o do próprio documento e é ele que permite validar: documento sem QR Code não é válido e a validação não segue.",
-  "DEC-16": "Resposta do envio das capturas. Sim: BEN-22. Não: DEC-17.",
-  "DEC-17": "Sim: erro de conexão. Não: erro inesperado.",
+  "DEC-15": "Depois da leitura do QR Code. Sim: tutorial da foto da carteirinha (estudante). Não: benefício reprovado com um motivo (\"QR Code não identificado\"). O QR Code do documento é lido por OCR, se houver (resposta do produto). A ausência de QR não é reprovação automática: a confirmar",
+  "DEC-16": "Resposta do envio das capturas. Sim: BEN-22. Não: falha de sistema, com a tela genérica BEN-26. Não há distinção entre conexão, erro inesperado ou falha de validação: a resposta do sistema não detalha o motivo, para não dar pistas a fraudadores.",
   "DEC-18": "Depois de BEN-22. Sim: DEC-19, e o resultado aparece direto. Ainda não, demorou mais de 20 s (seta laranja no Figma): a pessoa fica em \"Avaliando as informações preenchidas...\" (BEN-23, processando) até o resultado aparecer ali. O resultado também vai por e-mail, SMS e webhook ao cliente; quem fecha a página antes do fim recebe a resposta do mesmo jeito (nota do Figma: a validação fica pendente em segundo plano).",
   "DEC-19": "Validação automática nas bases oficiais. Se ela não aprova, o comprovante vai para análise manual, feita por pessoas na fila de conferência do backoffice. No Figma, \"Reprovada\" leva à falha do documento estudantil (BEN-24) e \"Aprovada\" leva a DEC-20, o que parece o contrário dessa regra (ver mapeamento, ponto 6).",
   "DEC-20": "Sim: DEC-21. Não: reprovação; o benefício fica como não aprovado e a pessoa vê o motivo para corrigir e tentar de novo (BEN-24).",

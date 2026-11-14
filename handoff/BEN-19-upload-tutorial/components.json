@@ -44,7 +44,7 @@
      {
       "title": "Escolha o PDF oficial da sua carteirinha.",
       "description": "Use o arquivo baixado da plataforma oficial. Não use foto nem imagem da galeria.",
-      "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
+      "image": "../DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
       "imageAlt": ""
      }
     ],
@@ -54,7 +54,7 @@
    "behavior": {
     "eventos": "onExit, onFinish"
    },
-   "jsx": "<Tutorial label=\"Como enviar a carteirinha digital\" title=\"Validação estudantil\" steps={[{ title: \"Escolha o PDF oficial da sua carteirinha.\", description: \"Use o arquivo baixado da plataforma oficial. Não use foto nem imagem da galeria.\", image: \"file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg\", imageAlt: \"\" }]} defaultStep={1} finishLabel=\"Continuar\" onExit={() => {}} onFinish={() => {}} />",
+   "jsx": "<Tutorial label=\"Como enviar a carteirinha digital\" title=\"Validação estudantil\" steps={[{ title: \"Escolha o PDF oficial da sua carteirinha.\", description: \"Use o arquivo baixado da plataforma oficial. Não use foto nem imagem da galeria.\", image: \"../DOC-03-crnm-tutorial-frente/img/passo-1.jpg\", imageAlt: \"\" }]} defaultStep={1} finishLabel=\"Continuar\" onExit={() => {}} onFinish={() => {}} />",
    "states": [
     "Carteirinha digital (PDF)",
     "Documento oficial (PDF)"
@@ -70,7 +70,7 @@
        {
         "title": "Escolha o PDF oficial da sua carteirinha.",
         "description": "Use o arquivo baixado da plataforma oficial. Não use foto nem imagem da galeria.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
         "imageAlt": ""
        }
       ],
@@ -89,7 +89,7 @@
        {
         "title": "Escolha o PDF oficial do seu documento.",
         "description": "Use o arquivo baixado da plataforma oficial do governo, sem edição. Não use foto nem imagem da galeria.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
         "imageAlt": ""
        }
       ],
@@ -121,7 +121,7 @@
      {
       "title": "Escolha o PDF oficial do seu documento.",
       "description": "Use o arquivo baixado da plataforma oficial do governo, sem edição. Não use foto nem imagem da galeria.",
-      "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
+      "image": "../DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
       "imageAlt": ""
      }
     ],
@@ -131,7 +131,7 @@
    "behavior": {
     "eventos": "onExit, onFinish"
    },
-   "jsx": "<Tutorial label=\"Como enviar o documento\" title=\"Validação de benefício\" steps={[{ title: \"Escolha o PDF oficial do seu documento.\", description: \"Use o arquivo baixado da plataforma oficial do governo, sem edição. Não use foto nem imagem da galeria.\", image: \"file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg\", imageAlt: \"\" }]} defaultStep={1} finishLabel=\"Continuar\" onExit={() => {}} onFinish={() => {}} />",
+   "jsx": "<Tutorial label=\"Como enviar o documento\" title=\"Validação de benefício\" steps={[{ title: \"Escolha o PDF oficial do seu documento.\", description: \"Use o arquivo baixado da plataforma oficial do governo, sem edição. Não use foto nem imagem da galeria.\", image: \"../DOC-03-crnm-tutorial-frente/img/passo-1.jpg\", imageAlt: \"\" }]} defaultStep={1} finishLabel=\"Continuar\" onExit={() => {}} onFinish={() => {}} />",
    "states": [
     "Carteirinha digital (PDF)",
     "Documento oficial (PDF)"
@@ -147,7 +147,7 @@
        {
         "title": "Escolha o PDF oficial da sua carteirinha.",
         "description": "Use o arquivo baixado da plataforma oficial. Não use foto nem imagem da galeria.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
         "imageAlt": ""
        }
       ],
@@ -166,7 +166,7 @@
        {
         "title": "Escolha o PDF oficial do seu documento.",
         "description": "Use o arquivo baixado da plataforma oficial do governo, sem edição. Não use foto nem imagem da galeria.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
         "imageAlt": ""
        }
       ],

@@ -19,14 +19,12 @@ Escolher entre comprar ingresso inteira (sem comprovação) e meia-entrada (exig
 
 ## Componentes
 
-5 componentes do DS, 6 instâncias, mais 3 peças fora do DS. Todos são renderizados pelo bundle real do DS (`ellena-hub/ds/bundle.js`). Lista para máquina, com props, opções e estados: [components.json](components.json). Documentação de cada componente no artefato do DS (Palmeiras · Onboarding), em `project/components/<Nome>/README.md`.
+3 componentes do DS, 3 instâncias, mais 2 peças fora do DS. Todos são renderizados pelo bundle real do DS (`ellena-hub/ds/bundle.js`). Lista para máquina, com props, opções e estados: [components.json](components.json). Documentação de cada componente no artefato do DS (Palmeiras · Onboarding), em `project/components/<Nome>/README.md`.
 
 | Componente | Instâncias | JSX (exemplo) | Varia entre variantes | Observação |
 |---|---|---|---|---|
 | `AppHeader` | 1 | `<AppHeader back={{ label: "Voltar" }} title="Compra de ingresso" language={false} help={{ label: "Ajuda" }} />` | — | — |
 | `PageHeading` | 1 | `<PageHeading tone="neutral" title="Chegou a hora de comprar seu ingresso!" subtitle="Estudantes, professores, PCDs e outros grupos têm direito a meia-entrada." />` | — | No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe. |
-| `Button` | 2 | `<Button variant="secondary" size="sm" iconEnd="arrow_forward" onClick={() => {}}>Comprar inteira</Button>` | children | — |
-| `Badge` | 1 | `<Badge tone="warning">Exige comprovação</Badge>` | — | — |
 | `LegalFooter` | 1 | `<LegalFooter />` | — | — |
 
 Peças fora do DS (só implementadas ou propostas para o DS):
@@ -34,8 +32,7 @@ Peças fora do DS (só implementadas ou propostas para o DS):
 | Peça | Observação |
 |---|---|
 | Barra de status do celular | Mock do sistema operacional (hora, sinal, Wi-Fi, bateria). Não implementar. |
-| Lista de motivos | Lista simples (título + ul). Proposta: usar List do DS. |
-| Cartão de ingresso | Cartão com selo, título, texto e botão (Inteira e Meia-entrada). O DS não tem cartão de ingresso. Proposta para o DS. |
+| Cartão de ingresso | Cartão que imita um ingresso (recorte com picotes, divisória tracejada e selo lateral), reconstruído do Figma 2643:31760 e 2643:31780 com o vetor original. O DS não tem cartão de ingresso. Proposta para o DS. |
 
 Os dois cartões de ingresso são peças locais (`.ben-ticket`): o DS não tem cartão de ingresso. Proposta para o DS.
 
@@ -69,6 +66,7 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 | Para | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
 | BEN-02 | Categorias de meia-entrada | Comprar meia-entrada | Caminho principal | Comprar inteira sai do módulo e termina o fluxo. Sem conector no Figma |
+| AREA-01 | Meu cadastro | Comprar inteira | Caminho principal | Inteira não pede comprovante: sai do módulo para a área do cliente (proposta do hub) |
 
 ## Pendências
 

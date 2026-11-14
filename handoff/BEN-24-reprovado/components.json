@@ -109,7 +109,8 @@
     "Um motivo",
     "Vários motivos",
     "Falha no documento estudantil",
-    "Resposta da consulta: reprovado"
+    "Resposta da consulta: reprovado",
+    "Dados não conferem (padrão DOC-22, sem Figma)"
    ],
    "propOptions": {
     "tone": {
@@ -166,6 +167,16 @@
       "tone": "danger",
       "title": "Seu benefício foi reprovado",
       "description": "Verificamos sua solicitação e identificamos que o documento enviado não é válido para comprovar o benefício.",
+      "focusOnMount": false,
+      "documentTitle": false
+     }
+    },
+    {
+     "label": "Dados não conferem (padrão DOC-22, sem Figma)",
+     "props": {
+      "tone": "danger",
+      "title": "Os dados não conferem",
+      "description": "Os dados lidos no documento são diferentes dos que você informou ou dos que já estão no seu cadastro. Confira o que está diferente:",
       "focusOnMount": false,
       "documentTitle": false
      }
@@ -196,7 +207,8 @@
     "Um motivo",
     "Vários motivos",
     "Falha no documento estudantil",
-    "Resposta da consulta: reprovado"
+    "Resposta da consulta: reprovado",
+    "Dados não conferem (padrão DOC-22, sem Figma)"
    ],
    "propOptions": {
     "tone": {
@@ -253,6 +265,16 @@
       "tone": "danger",
       "title": "Seu benefício foi reprovado",
       "description": "Verificamos sua solicitação e identificamos que o documento enviado não é válido para comprovar o benefício.",
+      "focusOnMount": false,
+      "documentTitle": false
+     }
+    },
+    {
+     "label": "Dados não conferem (padrão DOC-22, sem Figma)",
+     "props": {
+      "tone": "danger",
+      "title": "Os dados não conferem",
+      "description": "Os dados lidos no documento são diferentes dos que você informou ou dos que já estão no seu cadastro. Confira o que está diferente:",
       "focusOnMount": false,
       "documentTitle": false
      }
@@ -283,7 +305,8 @@
     "Um motivo",
     "Vários motivos",
     "Falha no documento estudantil",
-    "Resposta da consulta: reprovado"
+    "Resposta da consulta: reprovado",
+    "Dados não conferem (padrão DOC-22, sem Figma)"
    ],
    "propOptions": {
     "tone": {
@@ -340,6 +363,16 @@
       "tone": "danger",
       "title": "Seu benefício foi reprovado",
       "description": "Verificamos sua solicitação e identificamos que o documento enviado não é válido para comprovar o benefício.",
+      "focusOnMount": false,
+      "documentTitle": false
+     }
+    },
+    {
+     "label": "Dados não conferem (padrão DOC-22, sem Figma)",
+     "props": {
+      "tone": "danger",
+      "title": "Os dados não conferem",
+      "description": "Os dados lidos no documento são diferentes dos que você informou ou dos que já estão no seu cadastro. Confira o que está diferente:",
       "focusOnMount": false,
       "documentTitle": false
      }
@@ -370,7 +403,8 @@
     "Um motivo",
     "Vários motivos",
     "Falha no documento estudantil",
-    "Resposta da consulta: reprovado"
+    "Resposta da consulta: reprovado",
+    "Dados não conferem (padrão DOC-22, sem Figma)"
    ],
    "propOptions": {
     "tone": {
@@ -430,6 +464,114 @@
       "focusOnMount": false,
       "documentTitle": false
      }
+    },
+    {
+     "label": "Dados não conferem (padrão DOC-22, sem Figma)",
+     "props": {
+      "tone": "danger",
+      "title": "Os dados não conferem",
+      "description": "Os dados lidos no documento são diferentes dos que você informou ou dos que já estão no seu cadastro. Confira o que está diferente:",
+      "focusOnMount": false,
+      "documentTitle": false
+     }
+    }
+   ]
+  },
+  {
+   "component": "ResultHero",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela. No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/ResultHero/README.md",
+   "unknownProps": null,
+   "id": 1005,
+   "variant": "Dados não conferem (padrão DOC-22, sem Figma)",
+   "dsProps": {
+    "tone": "danger",
+    "title": "Os dados não conferem",
+    "description": "Os dados lidos no documento são diferentes dos que você informou ou dos que já estão no seu cadastro. Confira o que está diferente:"
+   },
+   "behavior": null,
+   "jsx": "<ResultHero tone=\"danger\" title=\"Os dados não conferem\" description=\"Os dados lidos no documento são diferentes dos que você informou ou dos que já estão no seu cadastro. Confira o que está diferente:\" />",
+   "states": [
+    "Um motivo",
+    "Vários motivos",
+    "Falha no documento estudantil",
+    "Resposta da consulta: reprovado",
+    "Dados não conferem (padrão DOC-22, sem Figma)"
+   ],
+   "propOptions": {
+    "tone": {
+     "options": [
+      "success",
+      "info",
+      "warning",
+      "danger"
+     ],
+     "used": "danger"
+    },
+    "focusOnMount": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Um motivo",
+     "props": {
+      "tone": "danger",
+      "title": "Benefício não validado",
+      "description": "Encontramos um problema nas informações enviadas. Confira o motivo abaixo.",
+      "focusOnMount": false,
+      "documentTitle": false
+     }
+    },
+    {
+     "label": "Vários motivos",
+     "props": {
+      "tone": "danger",
+      "title": "Benefício não validado",
+      "description": "Encontramos alguns problemas nas informações enviadas. Confira os motivos abaixo.",
+      "focusOnMount": false,
+      "documentTitle": false
+     }
+    },
+    {
+     "label": "Falha no documento estudantil",
+     "props": {
+      "tone": "danger",
+      "title": "Falha na validação do documento estudantil",
+      "description": "Sua validação foi reprovada pelos motivos listados abaixo. Você pode tentar novamente.",
+      "focusOnMount": false,
+      "documentTitle": false
+     }
+    },
+    {
+     "label": "Resposta da consulta: reprovado",
+     "props": {
+      "tone": "danger",
+      "title": "Seu benefício foi reprovado",
+      "description": "Verificamos sua solicitação e identificamos que o documento enviado não é válido para comprovar o benefício.",
+      "focusOnMount": false,
+      "documentTitle": false
+     }
+    },
+    {
+     "label": "Dados não conferem (padrão DOC-22, sem Figma)",
+     "props": {
+      "tone": "danger",
+      "title": "Os dados não conferem",
+      "description": "Os dados lidos no documento são diferentes dos que você informou ou dos que já estão no seu cadastro. Confira o que está diferente:",
+      "focusOnMount": false,
+      "documentTitle": false
+     }
     }
    ]
   },
@@ -444,7 +586,7 @@
    "note": "Componente real do DS, com as props usadas nesta tela.",
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Button/README.md",
    "unknownProps": null,
-   "id": 1005,
+   "id": 1006,
    "variant": "Um motivo",
    "dsProps": {
     "variant": "primary",
@@ -455,7 +597,10 @@
     "eventos": "onClick"
    },
    "jsx": "<Button variant=\"primary\" iconEnd=\"refresh\" onClick={() => {}}>Tentar novamente</Button>",
-   "states": [],
+   "states": [
+    "Um motivo",
+    "Dados não conferem (padrão DOC-22, sem Figma)"
+   ],
    "propOptions": {
     "variant": {
      "options": [
@@ -505,79 +650,13 @@
       "children": "Tentar novamente",
       "onClick": "(fn)"
      }
-    }
-   ]
-  },
-  {
-   "component": "Button",
-   "ds": true,
-   "local": false,
-   "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(3) > button:nth-of-type(1)",
-   "parent": null,
-   "hidden": false,
-   "note": "Componente real do DS, com as props usadas nesta tela.",
-   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Button/README.md",
-   "unknownProps": null,
-   "id": 1006,
-   "variant": "Vários motivos",
-   "dsProps": {
-    "variant": "primary",
-    "iconEnd": "refresh",
-    "children": "Tentar novamente"
-   },
-   "behavior": {
-    "eventos": "onClick"
-   },
-   "jsx": "<Button variant=\"primary\" iconEnd=\"refresh\" onClick={() => {}}>Tentar novamente</Button>",
-   "states": [],
-   "propOptions": {
-    "variant": {
-     "options": [
-      "primary",
-      "secondary",
-      "tertiary",
-      "accent",
-      "danger"
-     ],
-     "used": "primary"
     },
-    "size": {
-     "options": [
-      "md",
-      "sm"
-     ],
-     "used": null
-    },
-    "fullWidth": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "disabled": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "loading": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    }
-   },
-   "renderStates": [
     {
-     "label": "Um motivo",
+     "label": "Dados não conferem (padrão DOC-22, sem Figma)",
      "props": {
       "variant": "primary",
-      "iconEnd": "refresh",
-      "children": "Tentar novamente",
+      "iconEnd": "edit",
+      "children": "Revisar dados informados",
       "onClick": "(fn)"
      }
     }
@@ -595,7 +674,7 @@
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Button/README.md",
    "unknownProps": null,
    "id": 1007,
-   "variant": "Falha no documento estudantil",
+   "variant": "Vários motivos",
    "dsProps": {
     "variant": "primary",
     "iconEnd": "refresh",
@@ -605,7 +684,10 @@
     "eventos": "onClick"
    },
    "jsx": "<Button variant=\"primary\" iconEnd=\"refresh\" onClick={() => {}}>Tentar novamente</Button>",
-   "states": [],
+   "states": [
+    "Um motivo",
+    "Dados não conferem (padrão DOC-22, sem Figma)"
+   ],
    "propOptions": {
     "variant": {
      "options": [
@@ -655,6 +737,189 @@
       "children": "Tentar novamente",
       "onClick": "(fn)"
      }
+    },
+    {
+     "label": "Dados não conferem (padrão DOC-22, sem Figma)",
+     "props": {
+      "variant": "primary",
+      "iconEnd": "edit",
+      "children": "Revisar dados informados",
+      "onClick": "(fn)"
+     }
+    }
+   ]
+  },
+  {
+   "component": "Button",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(3) > button:nth-of-type(1)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Button/README.md",
+   "unknownProps": null,
+   "id": 1008,
+   "variant": "Falha no documento estudantil",
+   "dsProps": {
+    "variant": "primary",
+    "iconEnd": "refresh",
+    "children": "Tentar novamente"
+   },
+   "behavior": {
+    "eventos": "onClick"
+   },
+   "jsx": "<Button variant=\"primary\" iconEnd=\"refresh\" onClick={() => {}}>Tentar novamente</Button>",
+   "states": [
+    "Um motivo",
+    "Dados não conferem (padrão DOC-22, sem Figma)"
+   ],
+   "propOptions": {
+    "variant": {
+     "options": [
+      "primary",
+      "secondary",
+      "tertiary",
+      "accent",
+      "danger"
+     ],
+     "used": "primary"
+    },
+    "size": {
+     "options": [
+      "md",
+      "sm"
+     ],
+     "used": null
+    },
+    "fullWidth": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "disabled": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "loading": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Um motivo",
+     "props": {
+      "variant": "primary",
+      "iconEnd": "refresh",
+      "children": "Tentar novamente",
+      "onClick": "(fn)"
+     }
+    },
+    {
+     "label": "Dados não conferem (padrão DOC-22, sem Figma)",
+     "props": {
+      "variant": "primary",
+      "iconEnd": "edit",
+      "children": "Revisar dados informados",
+      "onClick": "(fn)"
+     }
+    }
+   ]
+  },
+  {
+   "component": "Button",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(3) > button:nth-of-type(1)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Button/README.md",
+   "unknownProps": null,
+   "id": 1009,
+   "variant": "Dados não conferem (padrão DOC-22, sem Figma)",
+   "dsProps": {
+    "variant": "primary",
+    "iconEnd": "edit",
+    "children": "Revisar dados informados"
+   },
+   "behavior": {
+    "eventos": "onClick"
+   },
+   "jsx": "<Button variant=\"primary\" iconEnd=\"edit\" onClick={() => {}}>Revisar dados informados</Button>",
+   "states": [
+    "Um motivo",
+    "Dados não conferem (padrão DOC-22, sem Figma)"
+   ],
+   "propOptions": {
+    "variant": {
+     "options": [
+      "primary",
+      "secondary",
+      "tertiary",
+      "accent",
+      "danger"
+     ],
+     "used": "primary"
+    },
+    "size": {
+     "options": [
+      "md",
+      "sm"
+     ],
+     "used": null
+    },
+    "fullWidth": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "disabled": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "loading": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Um motivo",
+     "props": {
+      "variant": "primary",
+      "iconEnd": "refresh",
+      "children": "Tentar novamente",
+      "onClick": "(fn)"
+     }
+    },
+    {
+     "label": "Dados não conferem (padrão DOC-22, sem Figma)",
+     "props": {
+      "variant": "primary",
+      "iconEnd": "edit",
+      "children": "Revisar dados informados",
+      "onClick": "(fn)"
+     }
     }
    ]
   },
@@ -669,7 +934,7 @@
    "note": "Componente real do DS, com as props usadas nesta tela.",
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Button/README.md",
    "unknownProps": null,
-   "id": 1008,
+   "id": 1010,
    "variant": "Falha no documento estudantil",
    "dsProps": {
     "variant": "secondary",
@@ -680,7 +945,10 @@
     "eventos": "onClick"
    },
    "jsx": "<Button variant=\"secondary\" iconEnd=\"help\" onClick={() => {}}>Veja como tirar uma boa foto</Button>",
-   "states": [],
+   "states": [
+    "Falha no documento estudantil",
+    "Dados não conferem (padrão DOC-22, sem Figma)"
+   ],
    "propOptions": {
     "variant": {
      "options": [
@@ -730,6 +998,99 @@
       "children": "Veja como tirar uma boa foto",
       "onClick": "(fn)"
      }
+    },
+    {
+     "label": "Dados não conferem (padrão DOC-22, sem Figma)",
+     "props": {
+      "variant": "secondary",
+      "children": "Enviar novos arquivos",
+      "onClick": "(fn)"
+     }
+    }
+   ]
+  },
+  {
+   "component": "Button",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(3) > button:nth-of-type(2)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Button/README.md",
+   "unknownProps": null,
+   "id": 1011,
+   "variant": "Dados não conferem (padrão DOC-22, sem Figma)",
+   "dsProps": {
+    "variant": "secondary",
+    "children": "Enviar novos arquivos"
+   },
+   "behavior": {
+    "eventos": "onClick"
+   },
+   "jsx": "<Button variant=\"secondary\" onClick={() => {}}>Enviar novos arquivos</Button>",
+   "states": [
+    "Falha no documento estudantil",
+    "Dados não conferem (padrão DOC-22, sem Figma)"
+   ],
+   "propOptions": {
+    "variant": {
+     "options": [
+      "primary",
+      "secondary",
+      "tertiary",
+      "accent",
+      "danger"
+     ],
+     "used": "secondary"
+    },
+    "size": {
+     "options": [
+      "md",
+      "sm"
+     ],
+     "used": null
+    },
+    "fullWidth": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "disabled": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "loading": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Falha no documento estudantil",
+     "props": {
+      "variant": "secondary",
+      "iconEnd": "help",
+      "children": "Veja como tirar uma boa foto",
+      "onClick": "(fn)"
+     }
+    },
+    {
+     "label": "Dados não conferem (padrão DOC-22, sem Figma)",
+     "props": {
+      "variant": "secondary",
+      "children": "Enviar novos arquivos",
+      "onClick": "(fn)"
+     }
     }
    ]
   },
@@ -744,7 +1105,7 @@
    "note": "Componente real do DS, com as props usadas nesta tela.",
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Button/README.md",
    "unknownProps": null,
-   "id": 1009,
+   "id": 1012,
    "variant": "Resposta da consulta: reprovado",
    "dsProps": {
     "variant": "primary",
@@ -819,7 +1180,7 @@
    "note": "Componente real do DS, com as props usadas nesta tela.",
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Button/README.md",
    "unknownProps": null,
-   "id": 1010,
+   "id": 1013,
    "variant": "Resposta da consulta: reprovado",
    "dsProps": {
     "variant": "secondary",
@@ -898,7 +1259,7 @@
    "states": [],
    "propOptions": {},
    "renderStates": [],
-   "id": 1011,
+   "id": 1014,
    "variant": "Um motivo"
   },
   {
@@ -918,7 +1279,7 @@
    "states": [],
    "propOptions": {},
    "renderStates": [],
-   "id": 1012,
+   "id": 1015,
    "variant": "Vários motivos"
   },
   {
@@ -938,8 +1299,28 @@
    "states": [],
    "propOptions": {},
    "renderStates": [],
-   "id": 1013,
+   "id": 1016,
    "variant": "Falha no documento estudantil"
+  },
+  {
+   "component": "Lista de motivos da reprovação",
+   "ds": false,
+   "local": true,
+   "inDs": false,
+   "selector": "#est-root .ben-motivos",
+   "parent": null,
+   "hidden": false,
+   "note": "Título e lista simples. Proposta: usar List do DS.",
+   "readme": null,
+   "dsProps": {},
+   "behavior": null,
+   "unknownProps": null,
+   "jsx": null,
+   "states": [],
+   "propOptions": {},
+   "renderStates": [],
+   "id": 1017,
+   "variant": "Dados não conferem (padrão DOC-22, sem Figma)"
   }
  ],
  "conditional": [],

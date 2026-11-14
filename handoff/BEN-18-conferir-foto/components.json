@@ -89,7 +89,7 @@
    "unknownProps": null,
    "id": 2,
    "dsProps": {
-    "src": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-05-crnm-confirmacao-frente/img/frente.jpg",
+    "src": "../DOC-05-crnm-confirmacao-frente/img/frente.jpg",
     "alt": "Foto do documento enviada",
     "fit": "contain",
     "rounded": true,
@@ -97,7 +97,7 @@
     "height": "100%"
    },
    "behavior": null,
-   "jsx": "<Image src=\"file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-05-crnm-confirmacao-frente/img/frente.jpg\" alt=\"Foto do documento enviada\" fit=\"contain\" rounded loading=\"eager\" height=\"100%\" />",
+   "jsx": "<Image src=\"../DOC-05-crnm-confirmacao-frente/img/frente.jpg\" alt=\"Foto do documento enviada\" fit=\"contain\" rounded loading=\"eager\" height=\"100%\" />",
    "states": [],
    "propOptions": {
     "fit": {
@@ -126,7 +126,7 @@
     {
      "label": "Nesta tela",
      "props": {
-      "src": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-05-crnm-confirmacao-frente/img/frente.jpg",
+      "src": "../DOC-05-crnm-confirmacao-frente/img/frente.jpg",
       "alt": "Foto do documento enviada",
       "fit": "contain",
       "rounded": true,
@@ -346,7 +346,8 @@
    "jsx": "<PageHeading tone=\"neutral\" title=\"Confira se a imagem está legível.\" subtitle=\"É importante que a foto do seu documento esteja legível, para validarmos ele o quanto antes.\" />",
    "states": [
     "Foto do documento",
-    "Foto da carteirinha"
+    "Foto da carteirinha",
+    "Cartão ID Jovem"
    ],
    "propOptions": {
     "tone": {
@@ -397,6 +398,16 @@
       "documentTitle": false,
       "title": "Confira se sua foto está legível.",
       "subtitle": "Confira se a foto do documento está nítida para agilizar a análise."
+     }
+    },
+    {
+     "label": "Cartão ID Jovem",
+     "props": {
+      "tone": "neutral",
+      "focusOnMount": false,
+      "documentTitle": false,
+      "title": "Confira se o cartão está legível.",
+      "subtitle": "Confira se o cartão inteiro e os dados estão nítidos, sem reflexo."
      }
     }
    ]
@@ -423,7 +434,8 @@
    "jsx": "<PageHeading tone=\"neutral\" title=\"Confira se sua foto está legível.\" subtitle=\"Confira se a foto do documento está nítida para agilizar a análise.\" />",
    "states": [
     "Foto do documento",
-    "Foto da carteirinha"
+    "Foto da carteirinha",
+    "Cartão ID Jovem"
    ],
    "propOptions": {
     "tone": {
@@ -474,6 +486,104 @@
       "documentTitle": false,
       "title": "Confira se sua foto está legível.",
       "subtitle": "Confira se a foto do documento está nítida para agilizar a análise."
+     }
+    },
+    {
+     "label": "Cartão ID Jovem",
+     "props": {
+      "tone": "neutral",
+      "focusOnMount": false,
+      "documentTitle": false,
+      "title": "Confira se o cartão está legível.",
+      "subtitle": "Confira se o cartão inteiro e os dados estão nítidos, sem reflexo."
+     }
+    }
+   ]
+  },
+  {
+   "component": "PageHeading",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela. No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/PageHeading/README.md",
+   "unknownProps": null,
+   "id": 1003,
+   "variant": "Cartão ID Jovem",
+   "dsProps": {
+    "tone": "neutral",
+    "title": "Confira se o cartão está legível.",
+    "subtitle": "Confira se o cartão inteiro e os dados estão nítidos, sem reflexo."
+   },
+   "behavior": null,
+   "jsx": "<PageHeading tone=\"neutral\" title=\"Confira se o cartão está legível.\" subtitle=\"Confira se o cartão inteiro e os dados estão nítidos, sem reflexo.\" />",
+   "states": [
+    "Foto do documento",
+    "Foto da carteirinha",
+    "Cartão ID Jovem"
+   ],
+   "propOptions": {
+    "tone": {
+     "options": [
+      "brand",
+      "neutral"
+     ],
+     "used": "neutral"
+    },
+    "size": {
+     "options": [
+      "md",
+      "sm"
+     ],
+     "used": null
+    },
+    "focusOnMount": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "spaced": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Foto do documento",
+     "props": {
+      "tone": "neutral",
+      "focusOnMount": false,
+      "documentTitle": false,
+      "title": "Confira se a imagem está legível.",
+      "subtitle": "É importante que a foto do seu documento esteja legível, para validarmos ele o quanto antes."
+     }
+    },
+    {
+     "label": "Foto da carteirinha",
+     "props": {
+      "tone": "neutral",
+      "focusOnMount": false,
+      "documentTitle": false,
+      "title": "Confira se sua foto está legível.",
+      "subtitle": "Confira se a foto do documento está nítida para agilizar a análise."
+     }
+    },
+    {
+     "label": "Cartão ID Jovem",
+     "props": {
+      "tone": "neutral",
+      "focusOnMount": false,
+      "documentTitle": false,
+      "title": "Confira se o cartão está legível.",
+      "subtitle": "Confira se o cartão inteiro e os dados estão nítidos, sem reflexo."
      }
     }
    ]

@@ -19,13 +19,12 @@ Estudante com carteirinha digital: mostrar as três etapas do envio antes de com
 
 ## Componentes
 
-4 componentes do DS, 6 instâncias, mais 3 peças fora do DS. Todos são renderizados pelo bundle real do DS (`ellena-hub/ds/bundle.js`). Lista para máquina, com props, opções e estados: [components.json](components.json). Documentação de cada componente no artefato do DS (Palmeiras · Onboarding), em `project/components/<Nome>/README.md`.
+3 componentes do DS, 3 instâncias, mais 2 peças fora do DS. Todos são renderizados pelo bundle real do DS (`ellena-hub/ds/bundle.js`). Lista para máquina, com props, opções e estados: [components.json](components.json). Documentação de cada componente no artefato do DS (Palmeiras · Onboarding), em `project/components/<Nome>/README.md`.
 
 | Componente | Instâncias | JSX (exemplo) | Varia entre variantes | Observação |
 |---|---|---|---|---|
 | `AppHeader` | 1 | `<AppHeader back={{ label: "Voltar" }} title="Validação estudantil" progress={{ current: 4, total: 4 }} language={false} help={{ label: "Ajuda" }} />` | — | — |
 | `PageHeading` | 1 | `<PageHeading tone="neutral" title="Valide sua carteirinha em 3 passos" subtitle="É rápido e simples. Tenha seu benefício de meia-entrada pronto em minutos." />` | — | No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe. |
-| `StepNumber` | 3 | `<StepNumber value={1} total={3} decorative />` | value | — |
 | `Button` | 1 | `<Button variant="primary" iconEnd="arrow_forward" onClick={() => {}}>Continuar</Button>` | — | — |
 
 Peças fora do DS (só implementadas ou propostas para o DS):
@@ -33,8 +32,7 @@ Peças fora do DS (só implementadas ou propostas para o DS):
 | Peça | Observação |
 |---|---|
 | Barra de status do celular | Mock do sistema operacional (hora, sinal, Wi-Fi, bateria). Não implementar. |
-| Lista de motivos | Lista simples (título + ul). Proposta: usar List do DS. |
-| Cartão de ingresso | Cartão com selo, título, texto e botão (Inteira e Meia-entrada). O DS não tem cartão de ingresso. Proposta para o DS. |
+| Lista de passos com ilustração | Passo com ilustração recortada (fundo #f0f4ef), selo verde numerado e texto, reconstruído do Figma 2643:32429. O StepNumber do DS é cinza e não tem ilustração. Proposta para o DS. |
 
 Os números dos passos usam o `StepNumber` do DS. As ilustrações do Figma por passo não foram exportadas.
 

@@ -138,140 +138,6 @@
    ]
   },
   {
-   "component": "OptionCard",
-   "ds": true,
-   "local": false,
-   "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(1)",
-   "parent": null,
-   "hidden": false,
-   "note": "Componente real do DS, com as props usadas nesta tela.",
-   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/OptionCard/README.md",
-   "unknownProps": null,
-   "id": 3,
-   "dsProps": {
-    "icon": "qr_code_scanner",
-    "title": "Capturar QR Code"
-   },
-   "behavior": {
-    "eventos": "onClick"
-   },
-   "jsx": "<OptionCard icon=\"qr_code_scanner\" title=\"Capturar QR Code\" onClick={() => {}} />",
-   "states": [],
-   "propOptions": {
-    "disabled": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "layout": {
-     "options": [
-      "inline",
-      "stacked"
-     ],
-     "used": null
-    },
-    "selected": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    }
-   },
-   "renderStates": [
-    {
-     "label": "Nesta tela",
-     "props": {
-      "icon": "qr_code_scanner",
-      "title": "Capturar QR Code",
-      "onClick": "(fn)"
-     }
-    }
-   ]
-  },
-  {
-   "component": "OptionCard",
-   "ds": true,
-   "local": false,
-   "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(2)",
-   "parent": null,
-   "hidden": false,
-   "note": "Componente real do DS, com as props usadas nesta tela.",
-   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/OptionCard/README.md",
-   "unknownProps": null,
-   "id": 4,
-   "dsProps": {
-    "icon": "keyboard",
-    "title": "Inserir código ID Jovem"
-   },
-   "behavior": {
-    "eventos": "onClick"
-   },
-   "jsx": "<OptionCard icon=\"keyboard\" title=\"Inserir código ID Jovem\" onClick={() => {}} />",
-   "states": [],
-   "propOptions": {
-    "disabled": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "layout": {
-     "options": [
-      "inline",
-      "stacked"
-     ],
-     "used": null
-    },
-    "selected": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    }
-   },
-   "renderStates": [
-    {
-     "label": "Nesta tela",
-     "props": {
-      "icon": "keyboard",
-      "title": "Inserir código ID Jovem",
-      "onClick": "(fn)"
-     }
-    }
-   ]
-  },
-  {
-   "component": "LegalFooter",
-   "ds": true,
-   "local": false,
-   "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > div:nth-of-type(2) > footer:nth-of-type(1)",
-   "parent": null,
-   "hidden": false,
-   "note": "Componente real do DS, com as props usadas nesta tela.",
-   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/LegalFooter/README.md",
-   "unknownProps": null,
-   "id": 5,
-   "dsProps": {},
-   "behavior": null,
-   "jsx": "<LegalFooter />",
-   "states": [],
-   "propOptions": {},
-   "renderStates": [
-    {
-     "label": "Nesta tela",
-     "props": {}
-    }
-   ]
-  },
-  {
    "component": "Barra de status do celular",
    "ds": false,
    "local": true,
@@ -288,13 +154,33 @@
    "states": [],
    "propOptions": {},
    "renderStates": [],
-   "id": 6
+   "id": 3
+  },
+  {
+   "component": "Card de formato da carteirinha",
+   "ds": false,
+   "local": true,
+   "inDs": false,
+   "selector": "#est-root .ben-fmt",
+   "parent": null,
+   "hidden": false,
+   "note": "Card grande com título, chevron e ilustração do mascote, reconstruído do Figma 2643:32390 e 2643:32396 (usado também na BEN-05, como melhoria). O DS não tem card com ilustração. Proposta para o DS.",
+   "readme": null,
+   "dsProps": {},
+   "behavior": null,
+   "unknownProps": null,
+   "jsx": null,
+   "states": [],
+   "propOptions": {},
+   "renderStates": [],
+   "id": 4
   }
  ],
  "onlyInVariants": [],
  "conditional": [],
  "localClasses": [
-  "est-statusbar"
+  "est-statusbar",
+  "ben-fmt"
  ],
  "source": "Captura da renderização real (build-tools/estrangeiro/capture.js) cruzada com ds-index.d.ts."
 }

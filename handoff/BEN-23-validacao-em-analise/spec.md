@@ -74,6 +74,9 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 | Para | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
 | DEC-19 | Aprovado? | Resultado pronto | Automática (timer) | Variante processando: o resultado aparece na própria tela |
+| AREA-01 | Meu cadastro | Entendi ou Continuar | Caminho principal | Sai para a área do cliente; o resultado chega por e-mail e SMS (proposta do hub: o Figma não desenha a saída) |
+| BEN-28 | Cadastro concluído | Resultado aprovado (espera na página) | Automática (timer) | Proposta do hub: a espera termina em Cadastro concluído. Simulação: ?res=aprovado |
+| BEN-24 | Benefício reprovado | Resultado reprovado (espera na página) | Erro ou nova tentativa | Proposta do hub: a espera termina nos motivos da reprovação. Simulação: ?res=reprovado |
 
 ## Pendências
 

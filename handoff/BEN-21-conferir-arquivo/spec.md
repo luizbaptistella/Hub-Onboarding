@@ -25,7 +25,7 @@ Conferir o PDF oficial enviado antes da validação. Também é a conferência d
 |---|---|---|---|---|
 | `AppHeader` | 1 | `<AppHeader back={{ label: "Voltar" }} title="Validação de benefício" progress={{ current: 4, total: 4 }} language={false} help={{ label: "Ajuda" }} />` | — | — |
 | `PageHeading` | 1 | `<PageHeading tone="neutral" title="Confira se o documento que você enviou está legível." subtitle="É importante que a foto do seu documento esteja legível, para validarmos ele o quanto an…` | — | No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe. |
-| `Image` | 1 | `<Image src="file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-05-crnm-confirmacao-frente/img/frente.jpg" alt="Prévia do documento enviado" fit="contain" round…` | — | — |
+| `Image` | 1 | `<Image src="../DOC-05-crnm-confirmacao-frente/img/frente.jpg" alt="Prévia do documento enviado" fit="contain" round…` | — | — |
 | `Button` | 2 | `<Button variant="primary" iconEnd="arrow_forward" onClick={() => {}}>Continuar</Button>` | children, iconEnd, variant | — |
 
 Peças fora do DS (só implementadas ou propostas para o DS):
@@ -70,6 +70,7 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 - Seis cópias no Figma (1176 a 1181), com uma imagem gerada por IA como exemplo.
 - A prévia do hub é uma foto; para PDF, definir se mostra a primeira página.
 - Mantido com o nome "legível" do Figma; para PDF talvez seja "Confira se o arquivo está completo". Validar com o design.
+- Esta é a conferência do arquivo antes do envio. A leitura de dados e de QR é por OCR depois, na validação (DEC-18/19).
 - O Figma usa rótulos de cabeçalho de outras etapas ("Validação de Identidade", "Validação de Professor", "Validação facial") e mostra 3 de 4 segmentos de progresso nas telas de captura. O hub usa "Validação de benefício" e "Etapa 4 de 4" (benefícios é a última etapa do produto) em toda a raia. As telas de resultado (BEN-23 a BEN-26) não têm barra de progresso no Figma, e o hub segue isso.
 
 ## Critérios de aceite

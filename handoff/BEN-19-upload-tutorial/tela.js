@@ -23,7 +23,9 @@
         label: t.label, title: t.header,
         steps: t.steps.map(function (s) { return { title: s.title, description: s.description, image: s.image, imageAlt: "" }; }),
         defaultStep: props.step || 1, finishLabel: "Continuar",
-        onExit: function () {}, onFinish: B.nav("BEN-20-upload-documento", "vazio")
+        // A carteirinha digital segue para o upload da carteirinha; os demais documentos, para o upload do documento.
+        onExit: function () { window.history.back(); },
+        onFinish: B.nav("BEN-20-upload-documento", props.tipo === "carteirinha-digital" ? "carteirinha" : "vazio")
       }));
   }
 

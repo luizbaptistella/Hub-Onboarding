@@ -56,6 +56,7 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 | De | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
 | BEN-27 | Meia-entrada já validada | Cadastro concluído | Caminho principal | A API já responde benefit APPROVED, sem abrir jornada nova: não há o que validar |
+| BEN-23 | Validação em análise | Resultado aprovado (espera na página) | Automática (timer) | Proposta do hub: a espera termina em Cadastro concluído. Simulação: ?res=aprovado |
 
 **Saídas (para onde se vai)**
 

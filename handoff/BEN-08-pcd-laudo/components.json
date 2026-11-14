@@ -89,12 +89,12 @@
    "unknownProps": null,
    "id": 2,
    "dsProps": {
-    "tone": "neutral",
+    "tone": "brand",
     "title": "Laudo Médico",
     "subtitle": "Preencha corretamente os dados do laudo médico antes de fotografá-lo."
    },
    "behavior": null,
-   "jsx": "<PageHeading tone=\"neutral\" title=\"Laudo Médico\" subtitle=\"Preencha corretamente os dados do laudo médico antes de fotografá-lo.\" />",
+   "jsx": "<PageHeading tone=\"brand\" title=\"Laudo Médico\" subtitle=\"Preencha corretamente os dados do laudo médico antes de fotografá-lo.\" />",
    "states": [],
    "propOptions": {
     "tone": {
@@ -102,7 +102,7 @@
       "brand",
       "neutral"
      ],
-     "used": "neutral"
+     "used": "brand"
     },
     "size": {
      "options": [
@@ -130,7 +130,7 @@
     {
      "label": "Nesta tela",
      "props": {
-      "tone": "neutral",
+      "tone": "brand",
       "title": "Laudo Médico",
       "subtitle": "Preencha corretamente os dados do laudo médico antes de fotografá-lo."
      }
@@ -151,13 +151,12 @@
    "id": 3,
    "dsProps": {
     "variant": "primary",
-    "iconEnd": "arrow_forward",
     "children": "Continuar"
    },
    "behavior": {
     "eventos": "onClick"
    },
-   "jsx": "<Button variant=\"primary\" iconEnd=\"arrow_forward\" onClick={() => {}}>Continuar</Button>",
+   "jsx": "<Button variant=\"primary\" onClick={() => {}}>Continuar</Button>",
    "states": [],
    "propOptions": {
     "variant": {
@@ -204,7 +203,6 @@
      "label": "Nesta tela",
      "props": {
       "variant": "primary",
-      "iconEnd": "arrow_forward",
       "children": "Continuar",
       "onClick": "(fn)"
      }
@@ -237,7 +235,7 @@
    "ds": true,
    "local": false,
    "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
    "parent": null,
    "hidden": false,
    "note": "Componente real do DS, com as props usadas nesta tela.",
@@ -249,12 +247,13 @@
     "id": "ben-crm",
     "label": "CRM do médico",
     "placeholder": "000000",
+    "inputMode": "numeric",
     "value": ""
    },
    "behavior": {
     "eventos": "onChange"
    },
-   "jsx": "<TextField id=\"ben-crm\" label=\"CRM do médico\" placeholder=\"000000\" value=\"\" onChange={() => {}} />",
+   "jsx": "<TextField id=\"ben-crm\" label=\"CRM do médico\" placeholder=\"000000\" inputMode=\"numeric\" value=\"\" onChange={() => {}} />",
    "states": [
     "Vazio",
     "Preenchido"
@@ -330,6 +329,7 @@
       "id": "ben-crm",
       "label": "CRM do médico",
       "placeholder": "000000",
+      "inputMode": "numeric",
       "value": "",
       "onChange": "(fn)"
      }
@@ -340,6 +340,7 @@
       "id": "ben-crm",
       "label": "CRM do médico",
       "placeholder": "000000",
+      "inputMode": "numeric",
       "value": "123456",
       "onChange": "(fn)"
      }
@@ -351,7 +352,7 @@
    "ds": true,
    "local": false,
    "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
    "parent": null,
    "hidden": false,
    "note": "Componente real do DS, com as props usadas nesta tela.",
@@ -363,12 +364,13 @@
     "id": "ben-crm",
     "label": "CRM do médico",
     "placeholder": "000000",
+    "inputMode": "numeric",
     "value": "123456"
    },
    "behavior": {
     "eventos": "onChange"
    },
-   "jsx": "<TextField id=\"ben-crm\" label=\"CRM do médico\" placeholder=\"000000\" value=\"123456\" onChange={() => {}} />",
+   "jsx": "<TextField id=\"ben-crm\" label=\"CRM do médico\" placeholder=\"000000\" inputMode=\"numeric\" value=\"123456\" onChange={() => {}} />",
    "states": [
     "Vazio",
     "Preenchido"
@@ -444,6 +446,7 @@
       "id": "ben-crm",
       "label": "CRM do médico",
       "placeholder": "000000",
+      "inputMode": "numeric",
       "value": "",
       "onChange": "(fn)"
      }
@@ -454,6 +457,7 @@
       "id": "ben-crm",
       "label": "CRM do médico",
       "placeholder": "000000",
+      "inputMode": "numeric",
       "value": "123456",
       "onChange": "(fn)"
      }
@@ -465,7 +469,7 @@
    "ds": true,
    "local": false,
    "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
    "parent": null,
    "hidden": false,
    "note": "Componente real do DS, com as props usadas nesta tela.",
@@ -476,6 +480,7 @@
    "dsProps": {
     "id": "ben-uf",
     "label": "Estado",
+    "width": "short",
     "options": [
      "AC",
      "AL",
@@ -511,7 +516,7 @@
    "behavior": {
     "eventos": "onChange"
    },
-   "jsx": "<Select id=\"ben-uf\" label=\"Estado\" options={[\"AC\", \"AL\", \"AP\", \"AM\", \"BA\", \"CE\", \"DF\", \"ES\", \"GO\", \"MA\", \"MT\", \"MS\", \"MG\", \"PA\", \"PB\", \"PR\", \"PE\", \"PI\", \"RJ\", \"RN\", \"RS\", \"RO\", \"RR\", \"SC\", \"SP\", \"SE\", \"TO\"]} placeholder=\"UF\" value=\"\" onChange={() => {}} />",
+   "jsx": "<Select id=\"ben-uf\" label=\"Estado\" width=\"short\" options={[\"AC\", \"AL\", \"AP\", \"AM\", \"BA\", \"CE\", \"DF\", \"ES\", \"GO\", \"MA\", \"MT\", \"MS\", \"MG\", \"PA\", \"PB\", \"PR\", \"PE\", \"PI\", \"RJ\", \"RN\", \"RS\", \"RO\", \"RR\", \"SC\", \"SP\", \"SE\", \"TO\"]} placeholder=\"UF\" value=\"\" onChange={() => {}} />",
    "states": [
     "Vazio",
     "Preenchido"
@@ -537,7 +542,7 @@
       "half",
       "short"
      ],
-     "used": null
+     "used": "short"
     },
     "disabled": {
      "options": [
@@ -560,6 +565,7 @@
      "props": {
       "id": "ben-uf",
       "label": "Estado",
+      "width": "short",
       "options": [
        "AC",
        "AL",
@@ -599,6 +605,7 @@
      "props": {
       "id": "ben-uf",
       "label": "Estado",
+      "width": "short",
       "options": [
        "AC",
        "AL",
@@ -640,7 +647,7 @@
    "ds": true,
    "local": false,
    "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
    "parent": null,
    "hidden": false,
    "note": "Componente real do DS, com as props usadas nesta tela.",
@@ -651,6 +658,7 @@
    "dsProps": {
     "id": "ben-uf",
     "label": "Estado",
+    "width": "short",
     "options": [
      "AC",
      "AL",
@@ -686,7 +694,7 @@
    "behavior": {
     "eventos": "onChange"
    },
-   "jsx": "<Select id=\"ben-uf\" label=\"Estado\" options={[\"AC\", \"AL\", \"AP\", \"AM\", \"BA\", \"CE\", \"DF\", \"ES\", \"GO\", \"MA\", \"MT\", \"MS\", \"MG\", \"PA\", \"PB\", \"PR\", \"PE\", \"PI\", \"RJ\", \"RN\", \"RS\", \"RO\", \"RR\", \"SC\", \"SP\", \"SE\", \"TO\"]} placeholder=\"UF\" value=\"SP\" onChange={() => {}} />",
+   "jsx": "<Select id=\"ben-uf\" label=\"Estado\" width=\"short\" options={[\"AC\", \"AL\", \"AP\", \"AM\", \"BA\", \"CE\", \"DF\", \"ES\", \"GO\", \"MA\", \"MT\", \"MS\", \"MG\", \"PA\", \"PB\", \"PR\", \"PE\", \"PI\", \"RJ\", \"RN\", \"RS\", \"RO\", \"RR\", \"SC\", \"SP\", \"SE\", \"TO\"]} placeholder=\"UF\" value=\"SP\" onChange={() => {}} />",
    "states": [
     "Vazio",
     "Preenchido"
@@ -712,7 +720,7 @@
       "half",
       "short"
      ],
-     "used": null
+     "used": "short"
     },
     "disabled": {
      "options": [
@@ -735,6 +743,7 @@
      "props": {
       "id": "ben-uf",
       "label": "Estado",
+      "width": "short",
       "options": [
        "AC",
        "AL",
@@ -774,6 +783,7 @@
      "props": {
       "id": "ben-uf",
       "label": "Estado",
+      "width": "short",
       "options": [
        "AC",
        "AL",
@@ -815,7 +825,7 @@
    "ds": true,
    "local": false,
    "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3)",
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
    "parent": null,
    "hidden": false,
    "note": "Componente real do DS, com as props usadas nesta tela.",
@@ -929,7 +939,7 @@
    "ds": true,
    "local": false,
    "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3)",
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
    "parent": null,
    "hidden": false,
    "note": "Componente real do DS, com as props usadas nesta tela.",
@@ -1043,7 +1053,7 @@
    "ds": true,
    "local": false,
    "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4)",
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3)",
    "parent": null,
    "hidden": false,
    "note": "Componente real do DS, com as props usadas nesta tela.",
@@ -1152,7 +1162,7 @@
    "ds": true,
    "local": false,
    "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4)",
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3)",
    "parent": null,
    "hidden": false,
    "note": "Componente real do DS, com as props usadas nesta tela.",
@@ -1261,7 +1271,7 @@
    "ds": true,
    "local": false,
    "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5)",
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4)",
    "parent": null,
    "hidden": false,
    "note": "Componente real do DS, com as props usadas nesta tela.",
@@ -1272,13 +1282,14 @@
    "dsProps": {
     "id": "ben-data",
     "label": "Data do Laudo",
+    "preset": "date",
     "placeholder": "DD/MM/AAAA",
     "value": ""
    },
    "behavior": {
     "eventos": "onChange"
    },
-   "jsx": "<TextField id=\"ben-data\" label=\"Data do Laudo\" placeholder=\"DD/MM/AAAA\" value=\"\" onChange={() => {}} />",
+   "jsx": "<TextField id=\"ben-data\" label=\"Data do Laudo\" preset=\"date\" placeholder=\"DD/MM/AAAA\" value=\"\" onChange={() => {}} />",
    "states": [
     "Vazio",
     "Preenchido"
@@ -1294,7 +1305,7 @@
       "name",
       "password"
      ],
-     "used": null
+     "used": "date"
     },
     "clearable": {
      "options": [
@@ -1353,6 +1364,7 @@
      "props": {
       "id": "ben-data",
       "label": "Data do Laudo",
+      "preset": "date",
       "placeholder": "DD/MM/AAAA",
       "value": "",
       "onChange": "(fn)"
@@ -1363,6 +1375,7 @@
      "props": {
       "id": "ben-data",
       "label": "Data do Laudo",
+      "preset": "date",
       "placeholder": "DD/MM/AAAA",
       "value": "15/08/2026",
       "onChange": "(fn)"
@@ -1375,7 +1388,7 @@
    "ds": true,
    "local": false,
    "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5)",
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4)",
    "parent": null,
    "hidden": false,
    "note": "Componente real do DS, com as props usadas nesta tela.",
@@ -1386,13 +1399,14 @@
    "dsProps": {
     "id": "ben-data",
     "label": "Data do Laudo",
+    "preset": "date",
     "placeholder": "DD/MM/AAAA",
     "value": "15/08/2026"
    },
    "behavior": {
     "eventos": "onChange"
    },
-   "jsx": "<TextField id=\"ben-data\" label=\"Data do Laudo\" placeholder=\"DD/MM/AAAA\" value=\"15/08/2026\" onChange={() => {}} />",
+   "jsx": "<TextField id=\"ben-data\" label=\"Data do Laudo\" preset=\"date\" placeholder=\"DD/MM/AAAA\" value=\"15/08/2026\" onChange={() => {}} />",
    "states": [
     "Vazio",
     "Preenchido"
@@ -1408,7 +1422,7 @@
       "name",
       "password"
      ],
-     "used": null
+     "used": "date"
     },
     "clearable": {
      "options": [
@@ -1467,6 +1481,7 @@
      "props": {
       "id": "ben-data",
       "label": "Data do Laudo",
+      "preset": "date",
       "placeholder": "DD/MM/AAAA",
       "value": "",
       "onChange": "(fn)"
@@ -1477,6 +1492,7 @@
      "props": {
       "id": "ben-data",
       "label": "Data do Laudo",
+      "preset": "date",
       "placeholder": "DD/MM/AAAA",
       "value": "15/08/2026",
       "onChange": "(fn)"

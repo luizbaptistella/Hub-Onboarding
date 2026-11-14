@@ -150,7 +150,7 @@
    "unknownProps": null,
    "id": 3,
    "dsProps": {
-    "src": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-05-crnm-confirmacao-frente/img/frente.jpg",
+    "src": "../DOC-05-crnm-confirmacao-frente/img/frente.jpg",
     "alt": "Prévia do documento enviado",
     "fit": "contain",
     "rounded": true,
@@ -158,7 +158,7 @@
     "height": "100%"
    },
    "behavior": null,
-   "jsx": "<Image src=\"file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-05-crnm-confirmacao-frente/img/frente.jpg\" alt=\"Prévia do documento enviado\" fit=\"contain\" rounded loading=\"eager\" height=\"100%\" />",
+   "jsx": "<Image src=\"../DOC-05-crnm-confirmacao-frente/img/frente.jpg\" alt=\"Prévia do documento enviado\" fit=\"contain\" rounded loading=\"eager\" height=\"100%\" />",
    "states": [],
    "propOptions": {
     "fit": {
@@ -187,7 +187,7 @@
     {
      "label": "Nesta tela",
      "props": {
-      "src": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-05-crnm-confirmacao-frente/img/frente.jpg",
+      "src": "../DOC-05-crnm-confirmacao-frente/img/frente.jpg",
       "alt": "Prévia do documento enviado",
       "fit": "contain",
       "rounded": true,

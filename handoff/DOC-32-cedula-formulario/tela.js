@@ -17,7 +17,7 @@
         h(P.PageHeading, { tone: "neutral", focusOnMount: false, documentTitle: false, title: "Cédula de identidade",
           subtitle: "Informe o país e o documento que você vai enviar. Vamos conferir esses dados com as fotos do documento." }),
         h("div", { className: "est-form" },
-          h(P.Select, { label: "País", options: PAISES, placeholder: "Selecione", value: pais, error: erroPais,
+          h(P.Dropdown, { label: "País", options: PAISES, placeholder: "Selecione", value: pais, error: erroPais,
             onChange: function (e) { setPais(e.target.value); } }),
           h(P.TextField, { label: "Número do documento", value: num, error: erroNum,
             onChange: function (e) { setNum(e.target.value); } })),

@@ -11,7 +11,7 @@
 | Raia | Validação de benefícios (meia-entrada) |
 | Figma | [`2643:31579`](https://www.figma.com/design/apbNVzymCikALAJtrz0Zjp/?node-id=2643-31579) (arquivo `apbNVzymCikALAJtrz0Zjp`) |
 | Status | Desenhada no Figma, com o DS aplicado |
-| Marcação | 2 variantes em [telas/](telas/) ([tela.js](tela.js)) · gerador `build-tools/beneficio/gen-BEN-18.html` |
+| Marcação | 3 variantes em [telas/](telas/) ([tela.js](tela.js)) · gerador `build-tools/beneficio/gen-BEN-18.html` |
 
 ## Objetivo
 
@@ -19,14 +19,14 @@ Conferir se a foto do documento ficou legível antes de enviar. Só para o camin
 
 ## Componentes
 
-4 componentes do DS, 6 instâncias, mais 2 peças fora do DS. Todos são renderizados pelo bundle real do DS (`ellena-hub/ds/bundle.js`). Lista para máquina, com props, opções e estados: [components.json](components.json). Documentação de cada componente no artefato do DS (Palmeiras · Onboarding), em `project/components/<Nome>/README.md`.
+4 componentes do DS, 7 instâncias, mais 2 peças fora do DS. Todos são renderizados pelo bundle real do DS (`ellena-hub/ds/bundle.js`). Lista para máquina, com props, opções e estados: [components.json](components.json). Documentação de cada componente no artefato do DS (Palmeiras · Onboarding), em `project/components/<Nome>/README.md`.
 
 | Componente | Instâncias | JSX (exemplo) | Varia entre variantes | Observação |
 |---|---|---|---|---|
 | `AppHeader` | 1 | `<AppHeader back={{ label: "Voltar" }} title="Validação de benefício" progress={{ current: 4, total: 4 }} language={false} help={{ label: "Ajuda" }} />` | — | — |
-| `Image` | 1 | `<Image src="file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-05-crnm-confirmacao-frente/img/frente.jpg" alt="Foto do documento enviada" fit="contain" rounded…` | — | — |
+| `Image` | 1 | `<Image src="../DOC-05-crnm-confirmacao-frente/img/frente.jpg" alt="Foto do documento enviada" fit="contain" rounded…` | — | — |
 | `Button` | 2 | `<Button variant="primary" iconEnd="arrow_forward" onClick={() => {}}>Continuar</Button>` | children, iconEnd, variant | — |
-| `PageHeading` | 2 | `<PageHeading tone="neutral" title="Confira se a imagem está legível." subtitle="É importante que a foto do seu documento esteja legível, para validarmos ele o quanto antes." />` | subtitle, title | No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe. |
+| `PageHeading` | 3 | `<PageHeading tone="neutral" title="Confira se a imagem está legível." subtitle="É importante que a foto do seu documento esteja legível, para validarmos ele o quanto antes." />` | subtitle, title | No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe. |
 
 Peças fora do DS (só implementadas ou propostas para o DS):
 
@@ -43,6 +43,7 @@ Gerado do mapa do hub (`handoff/flow.json`).
 |---|---|---|---|
 | 1 | Foto do documento | [`2643:31579`](https://www.figma.com/design/apbNVzymCikALAJtrz0Zjp/?node-id=2643-31579) | [telas/documento](telas/documento/screen.html) |
 | 2 | Foto da carteirinha | [`2643:32103`](https://www.figma.com/design/apbNVzymCikALAJtrz0Zjp/?node-id=2643-32103) | [telas/carteirinha](telas/carteirinha/screen.html) |
+| 3 | Cartão ID Jovem | [`2643:31618`](https://www.figma.com/design/apbNVzymCikALAJtrz0Zjp/?node-id=2643-31618) | [telas/idjovem](telas/idjovem/screen.html) |
 
 ## Comportamento
 
@@ -65,7 +66,8 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 | Para | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
 | BEN-16 | Câmera do documento | Tirar outra foto | Voltar | — |
-| DEC-16 | Rodou com sucesso? | Continuar | Caminho principal | — |
+| DEC-16 | Rodou com sucesso? | Continuar | Caminho principal | Foto da carteirinha ou do documento |
+| BEN-15 | Tutorial da captura do comprovante | Continuar | Caminho principal | ID Jovem: depois da foto do cartão, a captura do QR Code |
 
 ## Pendências
 

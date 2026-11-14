@@ -77,7 +77,7 @@
               h("div", { className: "po-tutorial-text" },
                 h("h1", { className: "po-tutorial-title" }, s.title),
                 s.description ? h("p", { className: "po-tutorial-desc" }, s.description) : null),
-              h(P.Button, { size: "sm", fullWidth: true, className: "lv-fill" + (filling ? " is-filling" : ""),
+              h(P.Button, { fullWidth: true, className: "lv-fill" + (filling ? " is-filling" : ""),
                 iconStart: last ? "photo_camera" : undefined, iconEnd: last ? undefined : "arrow_forward",
                 disabled: busy, onClick: next },
                 last ? "Abrir câmera" : "Continuar")))),

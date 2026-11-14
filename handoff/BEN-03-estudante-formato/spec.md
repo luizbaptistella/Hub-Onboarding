@@ -19,20 +19,19 @@ Estudante: escolher se a carteirinha é física ou digital.
 
 ## Componentes
 
-4 componentes do DS, 5 instâncias, mais 1 peça fora do DS. Todos são renderizados pelo bundle real do DS (`ellena-hub/ds/bundle.js`). Lista para máquina, com props, opções e estados: [components.json](components.json). Documentação de cada componente no artefato do DS (Palmeiras · Onboarding), em `project/components/<Nome>/README.md`.
+2 componentes do DS, 2 instâncias, mais 2 peças fora do DS. Todos são renderizados pelo bundle real do DS (`ellena-hub/ds/bundle.js`). Lista para máquina, com props, opções e estados: [components.json](components.json). Documentação de cada componente no artefato do DS (Palmeiras · Onboarding), em `project/components/<Nome>/README.md`.
 
 | Componente | Instâncias | JSX (exemplo) | Varia entre variantes | Observação |
 |---|---|---|---|---|
 | `AppHeader` | 1 | `<AppHeader back={{ label: "Voltar" }} title="Validação estudantil" progress={{ current: 4, total: 4 }} language={false} help={{ label: "Ajuda" }} />` | — | — |
 | `PageHeading` | 1 | `<PageHeading tone="neutral" title="Quase lá! Agora só falta verificar seus dados" subtitle="Primeiramente, selecione o formato da sua carteirinha de estudante para iniciar a validação." />` | — | No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe. |
-| `OptionCard` | 2 | `<OptionCard icon="badge" title="Carteirinha Física" onClick={() => {}} />` | icon, title | — |
-| `LegalFooter` | 1 | `<LegalFooter />` | — | — |
 
 Peças fora do DS (só implementadas ou propostas para o DS):
 
 | Peça | Observação |
 |---|---|
 | Barra de status do celular | Mock do sistema operacional (hora, sinal, Wi-Fi, bateria). Não implementar. |
+| Card de formato da carteirinha | Card grande com título, chevron e ilustração do mascote, reconstruído do Figma 2643:32390 e 2643:32396 (usado também na BEN-05, como melhoria). O DS não tem card com ilustração. Proposta para o DS. |
 
 ## Variantes
 

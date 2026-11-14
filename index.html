@@ -400,7 +400,8 @@ svg.edges { position: absolute; left: 0; top: 0; overflow: visible; pointer-even
   var edgeStyle = "retas";
   try { if (localStorage.getItem("hub-estilo-linhas") === "curvas") edgeStyle = "curvas"; } catch (e) {}
 
-  fetch("handoff/flow.json").then(function (r) { return r.json(); }).then(init).catch(function () {
+  fetch("handoff/flow.json").then(function (r) { return r.json(); }).then(init).catch(function (err) {
+    if (window.console) console.error("Falha ao montar o mapa a partir de handoff/flow.json:", err);
     world.innerHTML = '<p style="padding:40px">Não foi possível carregar handoff/flow.json.</p>';
   });
 

@@ -6,17 +6,26 @@
   "use strict";
   var h = React.createElement, A = window.Acesso;
 
+  // Cópia do Figma. Cada parágrafo é uma lista de trechos; { b: "..." } é negrito e { e: "..." } é emoji.
   var TEXTO = {
-    aprovado: ["🎉 Boas notícias! Seu cadastro de Meia-Entrada foi APROVADO com sucesso.",
-      "Agora você pode acessar nosso site e usar seu benefício para comprar ingressos. Seu benefício está automaticamente liberado na sua conta/perfil.",
-      "Lembre-se: no dia do evento, você deve apresentar o documento de comprovação original (ex.: CIE, ID Jovem ou RG) junto com o ingresso.",
-      "Boas compras! 🎫"],
-    reprovado: ["⚠️ Atenção: seu cadastro de Meia-Entrada foi REPROVADO.",
-      "Verificamos sua solicitação e identificamos que o documento enviado não é o oficial ou aceito para comprovar o benefício de [Tipo de Benefício, ex.: Estudante].",
-      "Lembre-se: para estudantes, é aceita a Carteira de Identificação Estudantil (CIE) padronizada, emitida por entidades nacionais (UNE, UBES, ANPG). Declarações ou boletos não são aceitos pela lei.",
-      "🔄 Por favor, envie o documento correto ([Mencione o documento correto, ex.: CIE/DNE]) para reavaliarmos seu cadastro.",
-      "Obrigado pela compreensão!"]
+    aprovado: [
+      [{ e: "🎉" }, "Boas notícias! Seu cadastro de Meia-Entrada foi APROVADO com sucesso."],
+      ["Agora você pode acessar nosso site e usar seu benefício para comprar ingressos. Seu benefício está automaticamente liberado na sua conta/perfil."],
+      ["Lembre-se: No dia do evento, você deve apresentar o documento de comprovação original (ex: CIE/ID Jovem/RG) junto com o ingresso."],
+      ["Boas compras! ", { e: "🎫" }]],
+    reprovado: [
+      [{ e: "⚠️" }, { b: "Atenção:" }, " Seu cadastro de Meia-Entrada foi ", { b: "REPROVADO" }, "."],
+      ["Verificamos sua solicitação e identificamos que o documento enviado não é o oficial/aceito para comprovar o benefício de Estudante."],
+      ["Lembre-se: Para estudantes, é aceita a Carteira de Identificação Estudantil (CIE) padronizada, emitida por entidades nacionais (UNE, UBES, ANPG). Declarações ou boletos não são aceitos pela lei."],
+      [{ e: "🔄" }, "Por favor, envie o documento correto (CIE/DNE) para reavaliarmos seu cadastro."],
+      [{ b: "Obrigado pela compreensão" }, "!"]]
   };
+
+  function trecho(t, i) {
+    if (typeof t === "string") return t;
+    if (t.b) return h("strong", { key: i }, t.b);
+    return h("span", { key: i, className: "ben-sms-emoji", "aria-hidden": "true" }, t.e);
+  }
 
   function Screen(props) {
     var linhas = TEXTO[props.estado] || TEXTO.aprovado;
@@ -29,7 +38,7 @@
       h("main", { className: "est-sms-thread" },
         h("p", { className: "est-sms-when" }, "HOJE 14:32"),
         h("div", { className: "est-sms-bubble" },
-          linhas.map(function (l, i) { return h("p", { key: i, className: "ben-sms-text" }, l); }),
+          linhas.map(function (l, i) { return h("p", { key: i, className: "ben-sms-text" }, l.map(trecho)); }),
           h("span", { className: "est-sms-time" }, "14:32"))),
       h("div", { className: "est-sms-compose", "aria-hidden": "true" },
         h("span", { className: "po-icon" }, "photo_camera"), h("span", { className: "po-icon" }, "apps"),

@@ -149,27 +149,28 @@ Mapa do fluxo, com as lacunas do Figma: [mapeamento-beneficio.md](mapeamento-ben
 | BEN-03 | Estudante · formato da carteirinha | Desenhada | 2643:32379 | [BEN-03-estudante-formato/](BEN-03-estudante-formato/spec.md) |
 | BEN-04 | Estudante · passo a passo (carteirinha digital) | Desenhada | 2643:32421 | [BEN-04-estudante-passo-a-passo/](BEN-04-estudante-passo-a-passo/spec.md) |
 | BEN-05 | ID Jovem · método de validação | Desenhada | 2643:32025 | [BEN-05-idjovem-metodo/](BEN-05-idjovem-metodo/spec.md) |
-| BEN-06 | ID Jovem · acesse o site | Desenhada | 2643:31807 | [BEN-06-idjovem-acesse-o-site/](BEN-06-idjovem-acesse-o-site/spec.md) |
-| BEN-07 | ID Jovem · código de validação | Desenhada | 2643:31639 | [BEN-07-idjovem-codigo/](BEN-07-idjovem-codigo/spec.md) · 3 telas |
+| BEN-06 | ID Jovem · acesse o site | Desenhada | 2643:31807 | [BEN-06-idjovem-acesse-o-site/](BEN-06-idjovem-acesse-o-site/spec.md) · 2 telas |
+| BEN-07 | ID Jovem · código de validação | Desenhada | 2643:31639 | [BEN-07-idjovem-codigo/](BEN-07-idjovem-codigo/spec.md) · 2 telas |
 | BEN-08 | PcD · dados do laudo médico | Desenhada | 2643:31941 | [BEN-08-pcd-laudo/](BEN-08-pcd-laudo/spec.md) · 2 telas |
 | BEN-09 | Professor · escolha do documento | Desenhada | 2643:34418 | [BEN-09-professor-documento/](BEN-09-professor-documento/spec.md) · 4 telas |
 | BEN-10 | Servidor da rede pública · escolha do documento | Desenhada | 2643:33331 | [BEN-10-servidor-documento/](BEN-10-servidor-documento/spec.md) · 3 telas |
-| BEN-11 | Dados funcionais | Desenhada | 2643:34044 | [BEN-11-servidor-dados/](BEN-11-servidor-dados/spec.md) · 2 telas |
+| BEN-11 | Dados funcionais | Desenhada | 2643:34044 | [BEN-11-servidor-dados/](BEN-11-servidor-dados/spec.md) · 3 telas |
 | BEN-13 | Aposentado pelo INSS · número do benefício | Desenhada | 2643:34439 | [BEN-13-aposentado-inss/](BEN-13-aposentado-inss/spec.md) |
-| BEN-15 | Tutorial da captura do comprovante | Desenhada | 2643:32119 | [BEN-15-tutorial-captura/](BEN-15-tutorial-captura/spec.md) · 7 telas |
-| BEN-16 | Câmera do documento | Desenhada | 2643:31577 | [BEN-16-camera-documento/](BEN-16-camera-documento/spec.md) · 3 telas |
+| BEN-15 | Tutorial da captura do comprovante | Desenhada | 2643:32119 | [BEN-15-tutorial-captura/](BEN-15-tutorial-captura/spec.md) · 8 telas |
+| BEN-16 | Câmera do documento | Desenhada | 2643:31577 | [BEN-16-camera-documento/](BEN-16-camera-documento/spec.md) · 4 telas |
 | BEN-17 | Câmera do QR Code | Desenhada | 2643:32162 | [BEN-17-camera-qr-code/](BEN-17-camera-qr-code/spec.md) · 4 telas |
-| BEN-18 | Conferir a foto | Desenhada | 2643:31579 | [BEN-18-conferir-foto/](BEN-18-conferir-foto/spec.md) · 2 telas |
+| BEN-18 | Conferir a foto | Desenhada | 2643:31579 | [BEN-18-conferir-foto/](BEN-18-conferir-foto/spec.md) · 3 telas |
 | BEN-19 | Tutorial do upload | Desenhada | 2643:32404 | [BEN-19-upload-tutorial/](BEN-19-upload-tutorial/spec.md) · 2 telas |
-| BEN-20 | Upload do documento | Desenhada | 2643:34653 | [BEN-20-upload-documento/](BEN-20-upload-documento/spec.md) · 4 telas |
+| BEN-20 | Upload do documento | Desenhada | 2643:34653 | [BEN-20-upload-documento/](BEN-20-upload-documento/spec.md) · 5 telas |
 | BEN-21 | Conferir o arquivo enviado | Desenhada | 2643:34535 | [BEN-21-conferir-arquivo/](BEN-21-conferir-arquivo/spec.md) |
 | BEN-22 | Status · dados recebidos | Desenhada | 2643:32569 | [BEN-22-dados-recebidos/](BEN-22-dados-recebidos/spec.md) |
 | BEN-23 | Validação em análise | Desenhada | 2643:32526 | [BEN-23-validacao-em-analise/](BEN-23-validacao-em-analise/spec.md) · 4 telas |
-| BEN-24 | Benefício reprovado | Desenhada | 2643:32470 | [BEN-24-reprovado/](BEN-24-reprovado/spec.md) · 4 telas |
+| BEN-24 | Benefício reprovado | Desenhada | 2643:32470 | [BEN-24-reprovado/](BEN-24-reprovado/spec.md) · 5 telas |
 | BEN-25 | Benefício aprovado | Desenhada | 2643:31706 | [BEN-25-aprovado/](BEN-25-aprovado/spec.md) |
-| BEN-26 | Falha de sistema na validação | Desenhada | 2643:31632 | [BEN-26-erro-de-sistema/](BEN-26-erro-de-sistema/spec.md) · 3 telas |
+| BEN-26 | Falha de sistema (tela genérica) | Desenhada | 2643:31627 | [BEN-26-erro-de-sistema/](BEN-26-erro-de-sistema/spec.md) |
 | BEN-27 | Meia-entrada já validada | Desenhada | 2643:32623 | [BEN-27-meia-entrada-validada/](BEN-27-meia-entrada-validada/spec.md) · 7 telas |
 | BEN-28 | Cadastro concluído | Desenhada | 2643:31596 | [BEN-28-cadastro-concluido/](BEN-28-cadastro-concluido/spec.md) |
+| BEN-31 | PcD · como enviar o laudo | Proposta (sem Figma) | None | [BEN-31-pcd-como-enviar/](BEN-31-pcd-como-enviar/spec.md) |
 | BEN-30 | Benefício expirado | Proposta (sem Figma) | None | [BEN-30-beneficio-expirado/](BEN-30-beneficio-expirado/spec.md) |
 | BEN-29 | SMS do resultado (apoio do protótipo) | Desenhada | 2643:32840 | [BEN-29-sms-resultado/](BEN-29-sms-resultado/spec.md) · 2 telas |
 
@@ -232,9 +233,8 @@ Inclusão e gestão de vínculos
 - **DEC-12 · Reprovada?** Sim: BEN-24 (resposta da consulta). Não: BEN-23 (resposta da consulta, em análise).
 - **DEC-13 · Cadastro concluído?** Sim: BEN-25. Não: sem conector no Figma.
 - **DEC-14 · Conexão com a internet está ok?** Antes de abrir o scanner do QR Code. Sim: scanner lendo. Não: aviso de rede no scanner.
-- **DEC-15 · QR Code identificado com sucesso?** Depois da leitura do QR Code. Sim: tutorial da foto da carteirinha (estudante). Não: benefício reprovado com um motivo ("QR Code não identificado"). O QR Code é o do próprio documento e é ele que permite validar: documento sem QR Code não é válido e a validação não segue.
-- **DEC-16 · Rodou com sucesso?** Resposta do envio das capturas. Sim: BEN-22. Não: DEC-17.
-- **DEC-17 · Erro de conexão?** Sim: erro de conexão. Não: erro inesperado.
+- **DEC-15 · QR Code identificado com sucesso?** Depois da leitura do QR Code. Sim: tutorial da foto da carteirinha (estudante). Não: benefício reprovado com um motivo ("QR Code não identificado"). O QR Code do documento é lido por OCR, se houver (resposta do produto). A ausência de QR não é reprovação automática: a confirmar
+- **DEC-16 · Rodou com sucesso?** Resposta do envio das capturas. Sim: BEN-22. Não: falha de sistema, com a tela genérica BEN-26. Não há distinção entre conexão, erro inesperado ou falha de validação: a resposta do sistema não detalha o motivo, para não dar pistas a fraudadores.
 - **DEC-18 · Análise concluída?** Depois de BEN-22. Sim: DEC-19, e o resultado aparece direto. Ainda não, demorou mais de 20 s (seta laranja no Figma): a pessoa fica em "Avaliando as informações preenchidas..." (BEN-23, processando) até o resultado aparecer ali. O resultado também vai por e-mail, SMS e webhook ao cliente; quem fecha a página antes do fim recebe a resposta do mesmo jeito (nota do Figma: a validação fica pendente em segundo plano).
 - **DEC-19 · Aprovado?** Validação automática nas bases oficiais. Se ela não aprova, o comprovante vai para análise manual, feita por pessoas na fila de conferência do backoffice. No Figma, "Reprovada" leva à falha do documento estudantil (BEN-24) e "Aprovada" leva a DEC-20, o que parece o contrário dessa regra (ver mapeamento, ponto 6).
 - **DEC-20 · Enviado para análise?** Sim: DEC-21. Não: reprovação; o benefício fica como não aprovado e a pessoa vê o motivo para corrigir e tentar de novo (BEN-24).
@@ -386,9 +386,10 @@ flowchart LR
     BEN_23["BEN-23<br/>Validação em análise"]
     BEN_24["BEN-24<br/>Benefício reprovado"]
     BEN_25["BEN-25<br/>Benefício aprovado"]
-    BEN_26["BEN-26<br/>Falha de sistema na validação"]
+    BEN_26["BEN-26<br/>Falha de sistema (tela genérica)"]
     BEN_27["BEN-27<br/>Meia-entrada já validada"]
     BEN_28["BEN-28<br/>Cadastro concluído"]
+    BEN_31["BEN-31<br/>PcD · como enviar o laudo"]
     BEN_30["BEN-30<br/>Benefício expirado"]
     BEN_29["BEN-29<br/>SMS do resultado (apoio do protótipo)"]
     DEC_09{"DEC-09<br/>Veio com direcionamento direto para benefício específico?"}
@@ -400,7 +401,6 @@ flowchart LR
     DEC_14{"DEC-14<br/>Conexão com a internet está ok?"}
     DEC_15{"DEC-15<br/>QR Code identificado com sucesso?"}
     DEC_16{"DEC-16<br/>Rodou com sucesso?"}
-    DEC_17{"DEC-17<br/>Erro de conexão?"}
     DEC_18{"DEC-18<br/>Análise concluída?"}
     DEC_19{"DEC-19<br/>Aprovado?"}
     DEC_20{"DEC-20<br/>Enviado para análise?"}
@@ -757,11 +757,13 @@ flowchart LR
   BEN_03 -->|"Carteirinha Física"| BEN_15
   BEN_03 -->|"Carteirinha Digital"| BEN_04
   BEN_04 -->|"Continuar"| BEN_19
-  BEN_05 -->|"Capturar QR Code"| BEN_15
-  BEN_05 -.->|"Inserir código ID Jovem"| BEN_06
+  BEN_05 -->|"Capturar cartão e QR Code pela câmera"| BEN_15
+  BEN_05 -->|"Inserir código ID Jovem"| BEN_06
   BEN_06 -->|"Continuar"| BEN_07
   BEN_07 -->|"Continuar"| DEC_16
-  BEN_08 -->|"Continuar"| BEN_15
+  BEN_08 -->|"Continuar"| BEN_31
+  BEN_31 -->|"Tirar foto do laudo"| BEN_15
+  BEN_31 -->|"Enviar PDF do laudo"| BEN_20
   BEN_09 -->|"Tirar foto ou Fazer upload do documento"| BEN_11
   BEN_10 -->|"Tirar foto ou Fazer upload do documento"| BEN_11
   BEN_11 -->|"Continuar"| BEN_15
@@ -776,19 +778,19 @@ flowchart LR
   DEC_15 -.->|"Não · QR não lido na câmera"| BEN_17
   BEN_16 -->|"Foto tirada"| BEN_18
   BEN_18 -->|"Continuar"| DEC_16
+  BEN_18 -->|"Continuar"| BEN_15
   BEN_19 -->|"Continuar"| BEN_20
   BEN_20 -->|"Enviar documento"| BEN_21
   BEN_20 -->|"Enviar documento"| BEN_21
   BEN_21 -->|"Continuar"| DEC_16
   DEC_16 -->|"Sim"| BEN_22
-  DEC_16 -.->|"Não"| DEC_17
-  DEC_17 -.->|"Sim"| BEN_26
-  DEC_17 -.->|"Não"| BEN_26
+  DEC_16 -.->|"Não"| BEN_26
   BEN_22 ==>|"Resposta do servidor"| DEC_18
   DEC_18 -->|"Sim"| DEC_19
   DEC_18 -->|"Ainda não, demorou mais de 20 s"| BEN_23
   BEN_23 ==>|"Resultado pronto"| DEC_19
   DEC_19 -.->|"Reprovada"| BEN_24
+  DEC_19 -.->|"Dados não conferem"| BEN_24
   DEC_19 -->|"Aprovada"| DEC_20
   DEC_20 -.->|"Não"| BEN_24
   DEC_20 -->|"Sim"| DEC_21
@@ -1208,11 +1210,13 @@ _O diagrama omite as ligações de Voltar; elas estão na tabela abaixo._
 | E1020 | BEN-03 | BEN-15 | Carteirinha Física | Tutorial do QR Code da carteirinha (2643:32119). O passo a passo da física, com selfie, saiu do fluxo | Caminho principal |
 | E1021 | BEN-03 | BEN-04 | Carteirinha Digital | Variante digital | Caminho alternativo |
 | E1023 | BEN-04 | BEN-19 | Continuar | Digital: tutorial do upload | Caminho principal |
-| E1030 | BEN-05 | BEN-15 | Capturar QR Code | Tutorial do QR Code do ID Jovem | Caminho principal |
-| E1031 | BEN-05 | BEN-06 | Inserir código ID Jovem | Sem conector no Figma | Lacuna (a desenhar) |
+| E1030 | BEN-05 | BEN-15 | Capturar cartão e QR Code pela câmera | Caminho 1: foto do cartão ID Jovem, depois o QR Code (câmera) | Caminho principal |
+| E1031 | BEN-05 | BEN-06 | Inserir código ID Jovem | Caminho 2: o código sai do site do ID Jovem, depois do login do usuário | Caminho alternativo |
 | E1032 | BEN-06 | BEN-07 | Continuar | — | Caminho principal |
 | E1033 | BEN-07 | DEC-16 | Continuar | Código preenchido | Caminho principal |
-| E1040 | BEN-08 | BEN-15 | Continuar | Dados do laudo preenchidos: tutorial "Abra o laudo médico" | Caminho principal |
+| E1040 | BEN-08 | BEN-31 | Continuar | Dados do laudo preenchidos: escolha entre foto e PDF | Caminho principal |
+| E1041 | BEN-31 | BEN-15 | Tirar foto do laudo | Câmera do celular: tutorial "Abra o laudo médico" | Caminho principal |
+| E1042 | BEN-31 | BEN-20 | Enviar PDF do laudo | Upload de PDF de qualquer origem; a conferência é por OCR | Caminho alternativo |
 | E1050 | BEN-09 | BEN-11 | Tirar foto ou Fazer upload do documento | CNDB, carteira funcional ou holerite; cada um tem duas versões do formulário (foto e upload) | Caminho principal |
 | E1051 | BEN-10 | BEN-11 | Tirar foto ou Fazer upload do documento | Carteira funcional ou holerite (holerite só tem foto) | Caminho principal |
 | E1052 | BEN-11 | BEN-15 | Continuar | Foto: tutorial do holerite ou da carteira funcional | Caminho principal |
@@ -1227,21 +1231,21 @@ _O diagrama omite as ligações de Voltar; elas estão na tabela abaixo._
 | E1066 | DEC-15 | BEN-17 | Não · QR não lido na câmera | Nova tentativa na própria câmera. A reprovação por QR não identificado vem do backend, depois do envio (DEC-19) | Erro ou nova tentativa |
 | E1067 | BEN-16 | BEN-18 | Foto tirada | Documento enquadrado; a captura leva à conferência (só foto: câmera) | Caminho principal |
 | E1068 | BEN-18 | BEN-16 | Tirar outra foto | — | Voltar |
-| E1069 | BEN-18 | DEC-16 | Continuar | — | Caminho principal |
+| E1069 | BEN-18 | DEC-16 | Continuar | Foto da carteirinha ou do documento | Caminho principal |
+| E1122 | BEN-18 | BEN-15 | Continuar | ID Jovem: depois da foto do cartão, a captura do QR Code | Caminho principal |
 | E1070 | BEN-19 | BEN-20 | Continuar | Depois de escolher o arquivo na galeria do celular | Caminho principal |
 | E1071 | BEN-20 | BEN-21 | Enviar documento | Documento de identidade | Caminho principal |
 | E1072 | BEN-20 | BEN-21 | Enviar documento | Carteirinha digital (PDF oficial): conferência do arquivo, nunca da foto | Caminho alternativo |
 | E1073 | BEN-21 | BEN-20 | Enviar outro arquivo | — | Voltar |
 | E1074 | BEN-21 | DEC-16 | Continuar | — | Caminho principal |
 | E1080 | DEC-16 | BEN-22 | Sim | — | Caminho principal |
-| E1081 | DEC-16 | DEC-17 | Não | — | Erro ou nova tentativa |
-| E1082 | DEC-17 | BEN-26 | Sim | Erro de conexão | Erro ou nova tentativa |
-| E1083 | DEC-17 | BEN-26 | Não | Erro inesperado | Erro ou nova tentativa |
+| E1081 | DEC-16 | BEN-26 | Não | Falha de sistema (tela genérica) | Erro ou nova tentativa |
 | E1084 | BEN-22 | DEC-18 | Resposta do servidor | — | Automática (timer) |
 | E1085 | DEC-18 | DEC-19 | Sim | — | Caminho principal |
 | E1086 | DEC-18 | BEN-23 | Ainda não, demorou mais de 20 s | Fica em "Avaliando as informações preenchidas..." até o resultado aparecer ali; o resultado também vai por e-mail, SMS e webhook | Caminho alternativo |
 | E1093 | BEN-23 | DEC-19 | Resultado pronto | Variante processando: o resultado aparece na própria tela | Automática (timer) |
 | E1087 | DEC-19 | BEN-24 | Reprovada | Falha na validação do documento estudantil | Erro ou nova tentativa |
+| E1123 | DEC-19 | BEN-24 | Dados não conferem | Divergência entre OCR, cadastro e formulário (padrão DOC-22). Mostra a lista de divergências | Erro ou nova tentativa |
 | E1088 | DEC-19 | DEC-20 | Aprovada | — | Caminho principal |
 | E1089 | DEC-20 | BEN-24 | Não | Benefício reprovado com vários motivos | Erro ou nova tentativa |
 | E1090 | DEC-20 | DEC-21 | Sim | — | Caminho principal |
@@ -1261,5 +1265,5 @@ _O diagrama omite as ligações de Voltar; elas estão na tabela abaixo._
 | E1113 | BEN-28 | DEC-23 | Fim da jornada | — | Automática (timer) |
 | E1115 | DEC-23 | AREA-01 | Não · entrou pelo onboarding | Vai para a área do cliente | Caminho principal |
 | E1114 | BEN-28 | BEN-29 | Resultado da análise | Aprovado ou reprovado: SMS ao usuário | Caminho alternativo |
-| E1120 | BEN-24 | BEN-02 | Tentar novamente | Volta à escolha da categoria: o protótipo não guarda o comprovante anterior (ver BEN-24) | Voltar |
-| E1121 | BEN-26 | BEN-20 | Tentar novamente | Erro de sistema refaz o envio do mesmo arquivo; o hub leva ao upload | Voltar |
+| E1120 | BEN-24 | BEN-02 | Tentar novamente | Decisão do produto: volta à escolha da categoria | Voltar |
+| E1121 | BEN-26 | BEN-02 | Tentar novamente | Volta à escolha da categoria (mesma regra da reprovação; o protótipo não guarda o passo anterior) | Voltar |

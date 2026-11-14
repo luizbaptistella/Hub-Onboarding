@@ -63,9 +63,9 @@
     "successMessage": "Perfeito!"
    },
    "behavior": {
-    "eventos": "onBack, onCapture, onUseUpload, onOpenSettings"
+    "eventos": "onBack, onCapture, onOpenSettings"
    },
-   "jsx": "<CameraCapture state=\"aligning\" frame=\"card\" instruction=\"Enquadre o QR Code na moldura\" successMessage=\"Perfeito!\" onBack={() => {}} onCapture={() => {}} onUseUpload={() => {}} onOpenSettings={() => {}} />",
+   "jsx": "<CameraCapture state=\"aligning\" frame=\"card\" instruction=\"Enquadre o QR Code na moldura\" successMessage=\"Perfeito!\" onBack={() => {}} onCapture={() => {}} onOpenSettings={() => {}} />",
    "states": [
     "Lendo o QR Code",
     "QR Code lido"
@@ -114,7 +114,6 @@
       "successMessage": "Perfeito!",
       "onBack": "(fn)",
       "onCapture": "(fn)",
-      "onUseUpload": "(fn)",
       "onOpenSettings": "(fn)"
      }
     },
@@ -127,7 +126,6 @@
       "successMessage": "Perfeito!",
       "onBack": "(fn)",
       "onCapture": "(fn)",
-      "onUseUpload": "(fn)",
       "onOpenSettings": "(fn)"
      }
     }
@@ -153,9 +151,9 @@
     "successMessage": "Perfeito!"
    },
    "behavior": {
-    "eventos": "onBack, onCapture, onUseUpload, onOpenSettings"
+    "eventos": "onBack, onCapture, onOpenSettings"
    },
-   "jsx": "<CameraCapture state=\"aligning\" frame=\"card\" instruction=\"Enquadre o QR Code na moldura\" successMessage=\"Perfeito!\" onBack={() => {}} onCapture={() => {}} onUseUpload={() => {}} onOpenSettings={() => {}} />",
+   "jsx": "<CameraCapture state=\"aligning\" frame=\"card\" instruction=\"Enquadre o QR Code na moldura\" successMessage=\"Perfeito!\" onBack={() => {}} onCapture={() => {}} onOpenSettings={() => {}} />",
    "states": [
     "Lendo o QR Code",
     "QR Code lido"
@@ -204,7 +202,6 @@
       "successMessage": "Perfeito!",
       "onBack": "(fn)",
       "onCapture": "(fn)",
-      "onUseUpload": "(fn)",
       "onOpenSettings": "(fn)"
      }
     },
@@ -217,7 +214,6 @@
       "successMessage": "Perfeito!",
       "onBack": "(fn)",
       "onCapture": "(fn)",
-      "onUseUpload": "(fn)",
       "onOpenSettings": "(fn)"
      }
     }
@@ -243,9 +239,9 @@
     "successMessage": "Perfeito!"
    },
    "behavior": {
-    "eventos": "onBack, onCapture, onUseUpload, onOpenSettings"
+    "eventos": "onBack, onCapture, onOpenSettings"
    },
-   "jsx": "<CameraCapture state=\"aligned\" frame=\"card\" instruction=\"Enquadre o QR Code na moldura\" successMessage=\"Perfeito!\" onBack={() => {}} onCapture={() => {}} onUseUpload={() => {}} onOpenSettings={() => {}} />",
+   "jsx": "<CameraCapture state=\"aligned\" frame=\"card\" instruction=\"Enquadre o QR Code na moldura\" successMessage=\"Perfeito!\" onBack={() => {}} onCapture={() => {}} onOpenSettings={() => {}} />",
    "states": [
     "Lendo o QR Code",
     "QR Code lido"
@@ -294,7 +290,6 @@
       "successMessage": "Perfeito!",
       "onBack": "(fn)",
       "onCapture": "(fn)",
-      "onUseUpload": "(fn)",
       "onOpenSettings": "(fn)"
      }
     },
@@ -307,7 +302,6 @@
       "successMessage": "Perfeito!",
       "onBack": "(fn)",
       "onCapture": "(fn)",
-      "onUseUpload": "(fn)",
       "onOpenSettings": "(fn)"
      }
     }
@@ -333,9 +327,9 @@
     "successMessage": "Perfeito!"
    },
    "behavior": {
-    "eventos": "onBack, onCapture, onUseUpload, onOpenSettings"
+    "eventos": "onBack, onCapture, onOpenSettings"
    },
-   "jsx": "<CameraCapture state=\"aligning\" frame=\"card\" instruction=\"Enquadre o QR Code na moldura\" successMessage=\"Perfeito!\" onBack={() => {}} onCapture={() => {}} onUseUpload={() => {}} onOpenSettings={() => {}} />",
+   "jsx": "<CameraCapture state=\"aligning\" frame=\"card\" instruction=\"Enquadre o QR Code na moldura\" successMessage=\"Perfeito!\" onBack={() => {}} onCapture={() => {}} onOpenSettings={() => {}} />",
    "states": [
     "Lendo o QR Code",
     "QR Code lido"
@@ -384,7 +378,6 @@
       "successMessage": "Perfeito!",
       "onBack": "(fn)",
       "onCapture": "(fn)",
-      "onUseUpload": "(fn)",
       "onOpenSettings": "(fn)"
      }
     },
@@ -397,7 +390,6 @@
       "successMessage": "Perfeito!",
       "onBack": "(fn)",
       "onCapture": "(fn)",
-      "onUseUpload": "(fn)",
       "onOpenSettings": "(fn)"
      }
     }
@@ -460,8 +452,8 @@
      "label": "Sem rede no scanner",
      "props": {
       "tone": "danger",
-      "title": "Sem conexão",
-      "children": "No momento não conseguimos acessar nossa rede. Verifique sua conexão."
+      "title": "Algo deu errado",
+      "children": "Não conseguimos concluir agora. Tente novamente em alguns minutos."
      }
     }
    ]
@@ -481,11 +473,11 @@
    "variant": "Sem rede no scanner",
    "dsProps": {
     "tone": "danger",
-    "title": "Sem conexão",
-    "children": "No momento não conseguimos acessar nossa rede. Verifique sua conexão."
+    "title": "Algo deu errado",
+    "children": "Não conseguimos concluir agora. Tente novamente em alguns minutos."
    },
    "behavior": null,
-   "jsx": "<Alert tone=\"danger\" title=\"Sem conexão\">No momento não conseguimos acessar nossa rede. Verifique sua conexão.</Alert>",
+   "jsx": "<Alert tone=\"danger\" title=\"Algo deu errado\">Não conseguimos concluir agora. Tente novamente em alguns minutos.</Alert>",
    "states": [
     "QR Code não lido (nova tentativa)",
     "Sem rede no scanner"
@@ -523,8 +515,8 @@
      "label": "Sem rede no scanner",
      "props": {
       "tone": "danger",
-      "title": "Sem conexão",
-      "children": "No momento não conseguimos acessar nossa rede. Verifique sua conexão."
+      "title": "Algo deu errado",
+      "children": "Não conseguimos concluir agora. Tente novamente em alguns minutos."
      }
     }
    ]

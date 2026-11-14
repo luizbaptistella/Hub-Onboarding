@@ -11,7 +11,7 @@
 | Raia | Validação de benefícios (meia-entrada) |
 | Figma | [`2643:31577`](https://www.figma.com/design/apbNVzymCikALAJtrz0Zjp/?node-id=2643-31577) (arquivo `apbNVzymCikALAJtrz0Zjp`) |
 | Status | Desenhada no Figma, com o DS aplicado |
-| Marcação | 3 variantes em [telas/](telas/) ([tela.js](tela.js)) · gerador `build-tools/beneficio/gen-BEN-16.html` |
+| Marcação | 4 variantes em [telas/](telas/) ([tela.js](tela.js)) · gerador `build-tools/beneficio/gen-BEN-16.html` |
 
 ## Objetivo
 
@@ -19,11 +19,11 @@ Fotografar o comprovante com a câmera, com moldura de documento aberto.
 
 ## Componentes
 
-1 componente do DS, 3 instâncias, mais 2 peças fora do DS. Todos são renderizados pelo bundle real do DS (`ellena-hub/ds/bundle.js`). Lista para máquina, com props, opções e estados: [components.json](components.json). Documentação de cada componente no artefato do DS (Palmeiras · Onboarding), em `project/components/<Nome>/README.md`.
+1 componente do DS, 4 instâncias, mais 2 peças fora do DS. Todos são renderizados pelo bundle real do DS (`ellena-hub/ds/bundle.js`). Lista para máquina, com props, opções e estados: [components.json](components.json). Documentação de cada componente no artefato do DS (Palmeiras · Onboarding), em `project/components/<Nome>/README.md`.
 
 | Componente | Instâncias | JSX (exemplo) | Varia entre variantes | Observação |
 |---|---|---|---|---|
-| `CameraCapture` | 3 | `<CameraCapture state="aligning" frame="open" instruction="Enquadre o documento no centro da moldura" onBack={() => {}} onCapture={() => {}} onUseUpload={() => {}} onOpenSettings={() => {}…` | state | No app, autoCapture={true} (captura automática decidida). No hub, a captura automática só liga depois do primeiro toque no visor. |
+| `CameraCapture` | 4 | `<CameraCapture state="aligning" frame="open" instruction="Enquadre o documento no centro da moldura" onBack={() => {}} onCapture={() => {}} onOpenSettings={() => {}} />` | state | No app, autoCapture={true} (captura automática decidida). No hub, a captura automática só liga depois do primeiro toque no visor. |
 
 Peças fora do DS (só implementadas ou propostas para o DS):
 
@@ -42,13 +42,14 @@ Gerado do mapa do hub (`handoff/flow.json`).
 |---|---|---|---|
 | 1 | Enquadrando | [`2643:31577`](https://www.figma.com/design/apbNVzymCikALAJtrz0Zjp/?node-id=2643-31577) | [telas/enquadrando](telas/enquadrando/screen.html) |
 | 2 | Enquadrado | [`2643:31578`](https://www.figma.com/design/apbNVzymCikALAJtrz0Zjp/?node-id=2643-31578) | [telas/enquadrado](telas/enquadrado/screen.html) |
-| 3 | Sem acesso à câmera (sem Figma) | sem Figma | [telas/sem-acesso](telas/sem-acesso/screen.html) |
+| 3 | Cartão ID Jovem | [`2643:31577`](https://www.figma.com/design/apbNVzymCikALAJtrz0Zjp/?node-id=2643-31577) | [telas/cartao-idjovem](telas/cartao-idjovem/screen.html) |
+| 4 | Sem acesso à câmera (sem Figma) | sem Figma | [telas/sem-acesso](telas/sem-acesso/screen.html) |
 
 ## Comportamento
 
 - "Enquadre o documento no centro da moldura" e, ao enquadrar, "Enquadramento perfeito!". Captura automática em cerca de 1 s no app; no hub, tocar no visor alterna os estados.
-- "Enviar arquivo" leva ao tutorial do upload (BEN-19). A captura leva à conferência da foto (BEN-18).
-- Sem acesso à câmera (sem Figma): usa o estado `denied` do DS, que oferece "Enviar arquivo" e "Abrir configurações".
+- A captura leva à conferência da foto (BEN-18). Não há atalho para upload na câmera: upload é um caminho separado (BEN-19).
+- Sem acesso à câmera (sem Figma): usa o estado `denied` do DS, que oferece "Enviar arquivo" e "Abrir configurações". Essa é a única exceção ao "sem atalho": o DS exige um caminho alternativo quando a câmera não funciona.
 
 ## Entradas e saídas
 
@@ -66,6 +67,7 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 | Para | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
 | BEN-18 | Conferir a foto | Foto tirada | Caminho principal | Documento enquadrado; a captura leva à conferência (só foto: câmera) |
+| BEN-20 | Upload do documento | Enviar arquivo | Caminho alternativo | Sem acesso à câmera: upload de PDF do tipo do envio (carteirinha, laudo ou documento) |
 
 ## Pendências
 

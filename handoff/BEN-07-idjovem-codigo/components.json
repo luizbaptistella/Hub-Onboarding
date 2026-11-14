@@ -77,6 +77,67 @@
    ]
   },
   {
+   "component": "PageHeading",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela. No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/PageHeading/README.md",
+   "unknownProps": null,
+   "id": 2,
+   "dsProps": {
+    "tone": "neutral",
+    "title": "Código de validação",
+    "subtitle": "Insira no campo abaixo o código de validação de sua carteirinha ID Jovem."
+   },
+   "behavior": null,
+   "jsx": "<PageHeading tone=\"neutral\" title=\"Código de validação\" subtitle=\"Insira no campo abaixo o código de validação de sua carteirinha ID Jovem.\" />",
+   "states": [],
+   "propOptions": {
+    "tone": {
+     "options": [
+      "brand",
+      "neutral"
+     ],
+     "used": "neutral"
+    },
+    "size": {
+     "options": [
+      "md",
+      "sm"
+     ],
+     "used": null
+    },
+    "focusOnMount": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "spaced": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "tone": "neutral",
+      "title": "Código de validação",
+      "subtitle": "Insira no campo abaixo o código de validação de sua carteirinha ID Jovem."
+     }
+    }
+   ]
+  },
+  {
    "component": "Button",
    "ds": true,
    "local": false,
@@ -87,7 +148,7 @@
    "note": "Componente real do DS, com as props usadas nesta tela.",
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Button/README.md",
    "unknownProps": null,
-   "id": 2,
+   "id": 3,
    "dsProps": {
     "variant": "primary",
     "iconEnd": "arrow_forward",
@@ -167,241 +228,10 @@
    "states": [],
    "propOptions": {},
    "renderStates": [],
-   "id": 3
+   "id": 4
   }
  ],
  "onlyInVariants": [
-  {
-   "component": "PageHeading",
-   "ds": true,
-   "local": false,
-   "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1)",
-   "parent": null,
-   "hidden": false,
-   "note": "Componente real do DS, com as props usadas nesta tela. No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe.",
-   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/PageHeading/README.md",
-   "unknownProps": null,
-   "id": 1001,
-   "variant": "Vazio",
-   "dsProps": {
-    "tone": "neutral",
-    "title": "Código de validação",
-    "subtitle": "Insira no campo abaixo o código de validação de sua carteirinha ID Jovem."
-   },
-   "behavior": null,
-   "jsx": "<PageHeading tone=\"neutral\" title=\"Código de validação\" subtitle=\"Insira no campo abaixo o código de validação de sua carteirinha ID Jovem.\" />",
-   "states": [
-    "Vazio",
-    "Cole o código"
-   ],
-   "propOptions": {
-    "tone": {
-     "options": [
-      "brand",
-      "neutral"
-     ],
-     "used": "neutral"
-    },
-    "size": {
-     "options": [
-      "md",
-      "sm"
-     ],
-     "used": null
-    },
-    "focusOnMount": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "spaced": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    }
-   },
-   "renderStates": [
-    {
-     "label": "Vazio",
-     "props": {
-      "tone": "neutral",
-      "focusOnMount": false,
-      "documentTitle": false,
-      "title": "Código de validação",
-      "subtitle": "Insira no campo abaixo o código de validação de sua carteirinha ID Jovem."
-     }
-    },
-    {
-     "label": "Cole o código",
-     "props": {
-      "tone": "neutral",
-      "focusOnMount": false,
-      "documentTitle": false,
-      "title": "Cole o código no campo abaixo.",
-      "subtitle": "Insira o código copiado do site do ID Jovem no campo abaixo para validar seu benefício."
-     }
-    }
-   ]
-  },
-  {
-   "component": "PageHeading",
-   "ds": true,
-   "local": false,
-   "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1)",
-   "parent": null,
-   "hidden": false,
-   "note": "Componente real do DS, com as props usadas nesta tela. No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe.",
-   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/PageHeading/README.md",
-   "unknownProps": null,
-   "id": 1002,
-   "variant": "Preenchido",
-   "dsProps": {
-    "tone": "neutral",
-    "title": "Código de validação",
-    "subtitle": "Insira no campo abaixo o código de validação de sua carteirinha ID Jovem."
-   },
-   "behavior": null,
-   "jsx": "<PageHeading tone=\"neutral\" title=\"Código de validação\" subtitle=\"Insira no campo abaixo o código de validação de sua carteirinha ID Jovem.\" />",
-   "states": [
-    "Vazio",
-    "Cole o código"
-   ],
-   "propOptions": {
-    "tone": {
-     "options": [
-      "brand",
-      "neutral"
-     ],
-     "used": "neutral"
-    },
-    "size": {
-     "options": [
-      "md",
-      "sm"
-     ],
-     "used": null
-    },
-    "focusOnMount": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "spaced": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    }
-   },
-   "renderStates": [
-    {
-     "label": "Vazio",
-     "props": {
-      "tone": "neutral",
-      "focusOnMount": false,
-      "documentTitle": false,
-      "title": "Código de validação",
-      "subtitle": "Insira no campo abaixo o código de validação de sua carteirinha ID Jovem."
-     }
-    },
-    {
-     "label": "Cole o código",
-     "props": {
-      "tone": "neutral",
-      "focusOnMount": false,
-      "documentTitle": false,
-      "title": "Cole o código no campo abaixo.",
-      "subtitle": "Insira o código copiado do site do ID Jovem no campo abaixo para validar seu benefício."
-     }
-    }
-   ]
-  },
-  {
-   "component": "PageHeading",
-   "ds": true,
-   "local": false,
-   "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1)",
-   "parent": null,
-   "hidden": false,
-   "note": "Componente real do DS, com as props usadas nesta tela. No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe.",
-   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/PageHeading/README.md",
-   "unknownProps": null,
-   "id": 1003,
-   "variant": "Cole o código",
-   "dsProps": {
-    "tone": "neutral",
-    "title": "Cole o código no campo abaixo.",
-    "subtitle": "Insira o código copiado do site do ID Jovem no campo abaixo para validar seu benefício."
-   },
-   "behavior": null,
-   "jsx": "<PageHeading tone=\"neutral\" title=\"Cole o código no campo abaixo.\" subtitle=\"Insira o código copiado do site do ID Jovem no campo abaixo para validar seu benefício.\" />",
-   "states": [
-    "Vazio",
-    "Cole o código"
-   ],
-   "propOptions": {
-    "tone": {
-     "options": [
-      "brand",
-      "neutral"
-     ],
-     "used": "neutral"
-    },
-    "size": {
-     "options": [
-      "md",
-      "sm"
-     ],
-     "used": null
-    },
-    "focusOnMount": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "spaced": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    }
-   },
-   "renderStates": [
-    {
-     "label": "Vazio",
-     "props": {
-      "tone": "neutral",
-      "focusOnMount": false,
-      "documentTitle": false,
-      "title": "Código de validação",
-      "subtitle": "Insira no campo abaixo o código de validação de sua carteirinha ID Jovem."
-     }
-    },
-    {
-     "label": "Cole o código",
-     "props": {
-      "tone": "neutral",
-      "focusOnMount": false,
-      "documentTitle": false,
-      "title": "Cole o código no campo abaixo.",
-      "subtitle": "Insira o código copiado do site do ID Jovem no campo abaixo para validar seu benefício."
-     }
-    }
-   ]
-  },
   {
    "component": "TextField",
    "ds": true,
@@ -413,7 +243,7 @@
    "note": "Componente real do DS, com as props usadas nesta tela.",
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/TextField/README.md",
    "unknownProps": null,
-   "id": 1004,
+   "id": 1001,
    "variant": "Vazio",
    "dsProps": {
     "id": "ben-codigo",
@@ -527,122 +357,8 @@
    "note": "Componente real do DS, com as props usadas nesta tela.",
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/TextField/README.md",
    "unknownProps": null,
-   "id": 1005,
+   "id": 1002,
    "variant": "Preenchido",
-   "dsProps": {
-    "id": "ben-codigo",
-    "label": "Código da carteirinha",
-    "placeholder": "Insira aqui o código da sua carteirinha",
-    "value": "ASA8K9J857865AS"
-   },
-   "behavior": {
-    "eventos": "onChange"
-   },
-   "jsx": "<TextField id=\"ben-codigo\" label=\"Código da carteirinha\" placeholder=\"Insira aqui o código da sua carteirinha\" value=\"ASA8K9J857865AS\" onChange={() => {}} />",
-   "states": [
-    "Vazio",
-    "Preenchido"
-   ],
-   "propOptions": {
-    "preset": {
-     "options": [
-      "cpf",
-      "phone",
-      "cep",
-      "date",
-      "email",
-      "name",
-      "password"
-     ],
-     "used": null
-    },
-    "clearable": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "loading": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "hideLabel": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "optional": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "width": {
-     "options": [
-      "full",
-      "half",
-      "short"
-     ],
-     "used": null
-    },
-    "disabled": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "readOnly": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    }
-   },
-   "renderStates": [
-    {
-     "label": "Vazio",
-     "props": {
-      "id": "ben-codigo",
-      "label": "Código da carteirinha",
-      "placeholder": "Insira aqui o código da sua carteirinha",
-      "value": "",
-      "onChange": "(fn)"
-     }
-    },
-    {
-     "label": "Preenchido",
-     "props": {
-      "id": "ben-codigo",
-      "label": "Código da carteirinha",
-      "placeholder": "Insira aqui o código da sua carteirinha",
-      "value": "ASA8K9J857865AS",
-      "onChange": "(fn)"
-     }
-    }
-   ]
-  },
-  {
-   "component": "TextField",
-   "ds": true,
-   "local": false,
-   "inDs": true,
-   "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
-   "parent": null,
-   "hidden": false,
-   "note": "Componente real do DS, com as props usadas nesta tela.",
-   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/TextField/README.md",
-   "unknownProps": null,
-   "id": 1006,
-   "variant": "Cole o código",
    "dsProps": {
     "id": "ben-codigo",
     "label": "Código da carteirinha",

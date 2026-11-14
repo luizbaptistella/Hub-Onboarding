@@ -44,7 +44,7 @@
      {
       "title": "Capture o QR Code",
       "description": "Aponte a câmera para o QR Code presente na sua carteirinha de estudante. Certifique-se de que o código esteja visível e bem iluminado.",
-      "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
+      "image": "../DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
       "imageAlt": ""
      }
     ],
@@ -54,9 +54,10 @@
    "behavior": {
     "eventos": "onExit, onFinish"
    },
-   "jsx": "<Tutorial label=\"Como capturar o QR Code da carteirinha\" title=\"Validação estudantil\" steps={[{ title: \"Capture o QR Code\", description: \"Aponte a câmera para o QR Code presente na sua carteirinha de estudante. Certifique-se de que o código esteja visível e bem iluminado.\", image: \"file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg\", imageAlt: \"\" }]} defaultStep={1} finishLabel=\"Continuar\" onExit={() => {}} onFinish={() => {}} />",
+   "jsx": "<Tutorial label=\"Como capturar o QR Code da carteirinha\" title=\"Validação estudantil\" steps={[{ title: \"Capture o QR Code\", description: \"Aponte a câmera para o QR Code presente na sua carteirinha de estudante. Certifique-se de que o código esteja visível e bem iluminado.\", image: \"../DOC-03-crnm-tutorial-frente/img/passo-1.jpg\", imageAlt: \"\" }]} defaultStep={1} finishLabel=\"Continuar\" onExit={() => {}} onFinish={() => {}} />",
    "states": [
     "QR Code da carteirinha",
+    "Cartão ID Jovem (foto)",
     "QR Code do ID Jovem",
     "Foto da carteirinha",
     "Laudo médico",
@@ -75,8 +76,28 @@
        {
         "title": "Capture o QR Code",
         "description": "Aponte a câmera para o QR Code presente na sua carteirinha de estudante. Certifique-se de que o código esteja visível e bem iluminado.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
         "imageAlt": ""
+       }
+      ],
+      "defaultStep": 1,
+      "finishLabel": "Continuar",
+      "onExit": "(fn)",
+      "onFinish": "(fn)"
+     }
+    },
+    {
+     "label": "Cartão ID Jovem (foto)",
+     "props": {
+      "label": "Como fotografar o cartão ID Jovem",
+      "title": "Validação de benefício",
+      "steps": [
+       {
+        "title": "Fotografe o cartão ID Jovem",
+        "description": "Enquadre o cartão inteiro na moldura, com o nome e os dados legíveis. Em seguida, a leitura do QR Code.",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "imageAlt": "",
+        "frame": true
        }
       ],
       "defaultStep": 1,
@@ -94,7 +115,7 @@
        {
         "title": "Capture o QR Code",
         "description": "Aponte a câmera para o QR Code presente no seu cartão ID Jovem. Certifique-se de que o código esteja visível e bem iluminado.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
         "imageAlt": ""
        }
       ],
@@ -113,7 +134,7 @@
        {
         "title": "Tire uma foto da carteirinha de estudante.",
         "description": "Enquadre a carteirinha de estudante dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -133,13 +154,13 @@
        {
         "title": "Abra o laudo médico",
         "description": "É importante que o laudo não esteja rasgado, amassado, manchado ou ilegível. Posicione-o em uma superfície limpa e bem iluminada.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre o laudo no centro da moldura.",
         "description": "Enquadre o documento dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -159,13 +180,13 @@
        {
         "title": "Abra a carteira funcional",
         "description": "Prepare sua carteira funcional de professor. Deixe-a totalmente visível em uma superfície limpa e bem iluminada.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre a carteira no centro da moldura.",
         "description": "Posicione sua carteira funcional de professor dentro da moldura. Mantenha todos os cantos visíveis e confira se a foto e os dados estão nítidos e legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -185,13 +206,13 @@
        {
         "title": "Abra o holerite",
         "description": "É importante que o holerite não esteja rasgado, amassado, manchado ou ilegível. Posicione-o em uma superfície limpa e bem iluminada.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre o holerite no centro da moldura.",
         "description": "Enquadre o holerite dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -211,13 +232,13 @@
        {
         "title": "Abra a CNDB",
         "description": "Deixe a Carteira Nacional Docente do Brasil atualizada e com o QR Code visível, em um lugar bem iluminado.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre o QR Code da carteira.",
-        "description": "O QR Code é o que valida o documento. Sem QR Code, a validação não segue.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "description": "Enquadre o QR Code para a leitura. A validação também confere os dados do documento por OCR.",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -242,16 +263,17 @@
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Tutorial/README.md",
    "unknownProps": null,
    "id": 1002,
-   "variant": "QR Code do ID Jovem",
+   "variant": "Cartão ID Jovem (foto)",
    "dsProps": {
-    "label": "Como capturar o QR Code do ID Jovem",
+    "label": "Como fotografar o cartão ID Jovem",
     "title": "Validação de benefício",
     "steps": [
      {
-      "title": "Capture o QR Code",
-      "description": "Aponte a câmera para o QR Code presente no seu cartão ID Jovem. Certifique-se de que o código esteja visível e bem iluminado.",
-      "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
-      "imageAlt": ""
+      "title": "Fotografe o cartão ID Jovem",
+      "description": "Enquadre o cartão inteiro na moldura, com o nome e os dados legíveis. Em seguida, a leitura do QR Code.",
+      "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+      "imageAlt": "",
+      "frame": true
      }
     ],
     "defaultStep": 1,
@@ -260,9 +282,10 @@
    "behavior": {
     "eventos": "onExit, onFinish"
    },
-   "jsx": "<Tutorial label=\"Como capturar o QR Code do ID Jovem\" title=\"Validação de benefício\" steps={[{ title: \"Capture o QR Code\", description: \"Aponte a câmera para o QR Code presente no seu cartão ID Jovem. Certifique-se de que o código esteja visível e bem iluminado.\", image: \"file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg\", imageAlt: \"\" }]} defaultStep={1} finishLabel=\"Continuar\" onExit={() => {}} onFinish={() => {}} />",
+   "jsx": "<Tutorial label=\"Como fotografar o cartão ID Jovem\" title=\"Validação de benefício\" steps={[{ title: \"Fotografe o cartão ID Jovem\", description: \"Enquadre o cartão inteiro na moldura, com o nome e os dados legíveis. Em seguida, a leitura do QR Code.\", image: \"../DOC-03-crnm-tutorial-frente/img/passo-3.jpg\", imageAlt: \"\", frame: true }]} defaultStep={1} finishLabel=\"Continuar\" onExit={() => {}} onFinish={() => {}} />",
    "states": [
     "QR Code da carteirinha",
+    "Cartão ID Jovem (foto)",
     "QR Code do ID Jovem",
     "Foto da carteirinha",
     "Laudo médico",
@@ -281,8 +304,28 @@
        {
         "title": "Capture o QR Code",
         "description": "Aponte a câmera para o QR Code presente na sua carteirinha de estudante. Certifique-se de que o código esteja visível e bem iluminado.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
         "imageAlt": ""
+       }
+      ],
+      "defaultStep": 1,
+      "finishLabel": "Continuar",
+      "onExit": "(fn)",
+      "onFinish": "(fn)"
+     }
+    },
+    {
+     "label": "Cartão ID Jovem (foto)",
+     "props": {
+      "label": "Como fotografar o cartão ID Jovem",
+      "title": "Validação de benefício",
+      "steps": [
+       {
+        "title": "Fotografe o cartão ID Jovem",
+        "description": "Enquadre o cartão inteiro na moldura, com o nome e os dados legíveis. Em seguida, a leitura do QR Code.",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "imageAlt": "",
+        "frame": true
        }
       ],
       "defaultStep": 1,
@@ -300,7 +343,7 @@
        {
         "title": "Capture o QR Code",
         "description": "Aponte a câmera para o QR Code presente no seu cartão ID Jovem. Certifique-se de que o código esteja visível e bem iluminado.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
         "imageAlt": ""
        }
       ],
@@ -319,7 +362,7 @@
        {
         "title": "Tire uma foto da carteirinha de estudante.",
         "description": "Enquadre a carteirinha de estudante dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -339,13 +382,13 @@
        {
         "title": "Abra o laudo médico",
         "description": "É importante que o laudo não esteja rasgado, amassado, manchado ou ilegível. Posicione-o em uma superfície limpa e bem iluminada.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre o laudo no centro da moldura.",
         "description": "Enquadre o documento dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -365,13 +408,13 @@
        {
         "title": "Abra a carteira funcional",
         "description": "Prepare sua carteira funcional de professor. Deixe-a totalmente visível em uma superfície limpa e bem iluminada.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre a carteira no centro da moldura.",
         "description": "Posicione sua carteira funcional de professor dentro da moldura. Mantenha todos os cantos visíveis e confira se a foto e os dados estão nítidos e legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -391,13 +434,13 @@
        {
         "title": "Abra o holerite",
         "description": "É importante que o holerite não esteja rasgado, amassado, manchado ou ilegível. Posicione-o em uma superfície limpa e bem iluminada.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre o holerite no centro da moldura.",
         "description": "Enquadre o holerite dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -417,13 +460,13 @@
        {
         "title": "Abra a CNDB",
         "description": "Deixe a Carteira Nacional Docente do Brasil atualizada e com o QR Code visível, em um lugar bem iluminado.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre o QR Code da carteira.",
-        "description": "O QR Code é o que valida o documento. Sem QR Code, a validação não segue.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "description": "Enquadre o QR Code para a leitura. A validação também confere os dados do documento por OCR.",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -448,17 +491,16 @@
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Tutorial/README.md",
    "unknownProps": null,
    "id": 1003,
-   "variant": "Foto da carteirinha",
+   "variant": "QR Code do ID Jovem",
    "dsProps": {
-    "label": "Como fotografar a carteirinha",
-    "title": "Validação estudantil",
+    "label": "Como capturar o QR Code do ID Jovem",
+    "title": "Validação de benefício",
     "steps": [
      {
-      "title": "Tire uma foto da carteirinha de estudante.",
-      "description": "Enquadre a carteirinha de estudante dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
-      "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
-      "imageAlt": "",
-      "frame": true
+      "title": "Capture o QR Code",
+      "description": "Aponte a câmera para o QR Code presente no seu cartão ID Jovem. Certifique-se de que o código esteja visível e bem iluminado.",
+      "image": "../DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
+      "imageAlt": ""
      }
     ],
     "defaultStep": 1,
@@ -467,9 +509,10 @@
    "behavior": {
     "eventos": "onExit, onFinish"
    },
-   "jsx": "<Tutorial label=\"Como fotografar a carteirinha\" title=\"Validação estudantil\" steps={[{ title: \"Tire uma foto da carteirinha de estudante.\", description: \"Enquadre a carteirinha de estudante dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.\", image: \"file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg\", imageAlt: \"\", frame: true }]} defaultStep={1} finishLabel=\"Continuar\" onExit={() => {}} onFinish={() => {}} />",
+   "jsx": "<Tutorial label=\"Como capturar o QR Code do ID Jovem\" title=\"Validação de benefício\" steps={[{ title: \"Capture o QR Code\", description: \"Aponte a câmera para o QR Code presente no seu cartão ID Jovem. Certifique-se de que o código esteja visível e bem iluminado.\", image: \"../DOC-03-crnm-tutorial-frente/img/passo-1.jpg\", imageAlt: \"\" }]} defaultStep={1} finishLabel=\"Continuar\" onExit={() => {}} onFinish={() => {}} />",
    "states": [
     "QR Code da carteirinha",
+    "Cartão ID Jovem (foto)",
     "QR Code do ID Jovem",
     "Foto da carteirinha",
     "Laudo médico",
@@ -488,8 +531,28 @@
        {
         "title": "Capture o QR Code",
         "description": "Aponte a câmera para o QR Code presente na sua carteirinha de estudante. Certifique-se de que o código esteja visível e bem iluminado.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
         "imageAlt": ""
+       }
+      ],
+      "defaultStep": 1,
+      "finishLabel": "Continuar",
+      "onExit": "(fn)",
+      "onFinish": "(fn)"
+     }
+    },
+    {
+     "label": "Cartão ID Jovem (foto)",
+     "props": {
+      "label": "Como fotografar o cartão ID Jovem",
+      "title": "Validação de benefício",
+      "steps": [
+       {
+        "title": "Fotografe o cartão ID Jovem",
+        "description": "Enquadre o cartão inteiro na moldura, com o nome e os dados legíveis. Em seguida, a leitura do QR Code.",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "imageAlt": "",
+        "frame": true
        }
       ],
       "defaultStep": 1,
@@ -507,7 +570,7 @@
        {
         "title": "Capture o QR Code",
         "description": "Aponte a câmera para o QR Code presente no seu cartão ID Jovem. Certifique-se de que o código esteja visível e bem iluminado.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
         "imageAlt": ""
        }
       ],
@@ -526,7 +589,7 @@
        {
         "title": "Tire uma foto da carteirinha de estudante.",
         "description": "Enquadre a carteirinha de estudante dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -546,13 +609,13 @@
        {
         "title": "Abra o laudo médico",
         "description": "É importante que o laudo não esteja rasgado, amassado, manchado ou ilegível. Posicione-o em uma superfície limpa e bem iluminada.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre o laudo no centro da moldura.",
         "description": "Enquadre o documento dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -572,13 +635,13 @@
        {
         "title": "Abra a carteira funcional",
         "description": "Prepare sua carteira funcional de professor. Deixe-a totalmente visível em uma superfície limpa e bem iluminada.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre a carteira no centro da moldura.",
         "description": "Posicione sua carteira funcional de professor dentro da moldura. Mantenha todos os cantos visíveis e confira se a foto e os dados estão nítidos e legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -598,13 +661,13 @@
        {
         "title": "Abra o holerite",
         "description": "É importante que o holerite não esteja rasgado, amassado, manchado ou ilegível. Posicione-o em uma superfície limpa e bem iluminada.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre o holerite no centro da moldura.",
         "description": "Enquadre o holerite dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -624,13 +687,13 @@
        {
         "title": "Abra a CNDB",
         "description": "Deixe a Carteira Nacional Docente do Brasil atualizada e com o QR Code visível, em um lugar bem iluminado.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre o QR Code da carteira.",
-        "description": "O QR Code é o que valida o documento. Sem QR Code, a validação não segue.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "description": "Enquadre o QR Code para a leitura. A validação também confere os dados do documento por OCR.",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -655,21 +718,15 @@
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Tutorial/README.md",
    "unknownProps": null,
    "id": 1004,
-   "variant": "Laudo médico",
+   "variant": "Foto da carteirinha",
    "dsProps": {
-    "label": "Como fotografar o laudo médico",
-    "title": "Laudo Médico",
+    "label": "Como fotografar a carteirinha",
+    "title": "Validação estudantil",
     "steps": [
      {
-      "title": "Abra o laudo médico",
-      "description": "É importante que o laudo não esteja rasgado, amassado, manchado ou ilegível. Posicione-o em uma superfície limpa e bem iluminada.",
-      "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
-      "imageAlt": ""
-     },
-     {
-      "title": "Enquadre o laudo no centro da moldura.",
-      "description": "Enquadre o documento dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
-      "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+      "title": "Tire uma foto da carteirinha de estudante.",
+      "description": "Enquadre a carteirinha de estudante dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
+      "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
       "imageAlt": "",
       "frame": true
      }
@@ -680,9 +737,10 @@
    "behavior": {
     "eventos": "onExit, onFinish"
    },
-   "jsx": "<Tutorial label=\"Como fotografar o laudo médico\" title=\"Laudo Médico\" steps={[{ title: \"Abra o laudo médico\", description: \"É importante que o laudo não esteja rasgado, amassado, manchado ou ilegível. Posicione-o em uma superfície limpa e bem iluminada.\", image: \"file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg\", imageAlt: \"\" }, { title: \"Enquadre o laudo no centro da moldura.\", description: \"Enquadre o documento dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.\", image: \"file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg\", imageAlt: \"\", frame: true }]} defaultStep={1} finishLabel=\"Continuar\" onExit={() => {}} onFinish={() => {}} />",
+   "jsx": "<Tutorial label=\"Como fotografar a carteirinha\" title=\"Validação estudantil\" steps={[{ title: \"Tire uma foto da carteirinha de estudante.\", description: \"Enquadre a carteirinha de estudante dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.\", image: \"../DOC-03-crnm-tutorial-frente/img/passo-3.jpg\", imageAlt: \"\", frame: true }]} defaultStep={1} finishLabel=\"Continuar\" onExit={() => {}} onFinish={() => {}} />",
    "states": [
     "QR Code da carteirinha",
+    "Cartão ID Jovem (foto)",
     "QR Code do ID Jovem",
     "Foto da carteirinha",
     "Laudo médico",
@@ -701,8 +759,28 @@
        {
         "title": "Capture o QR Code",
         "description": "Aponte a câmera para o QR Code presente na sua carteirinha de estudante. Certifique-se de que o código esteja visível e bem iluminado.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
         "imageAlt": ""
+       }
+      ],
+      "defaultStep": 1,
+      "finishLabel": "Continuar",
+      "onExit": "(fn)",
+      "onFinish": "(fn)"
+     }
+    },
+    {
+     "label": "Cartão ID Jovem (foto)",
+     "props": {
+      "label": "Como fotografar o cartão ID Jovem",
+      "title": "Validação de benefício",
+      "steps": [
+       {
+        "title": "Fotografe o cartão ID Jovem",
+        "description": "Enquadre o cartão inteiro na moldura, com o nome e os dados legíveis. Em seguida, a leitura do QR Code.",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "imageAlt": "",
+        "frame": true
        }
       ],
       "defaultStep": 1,
@@ -720,7 +798,7 @@
        {
         "title": "Capture o QR Code",
         "description": "Aponte a câmera para o QR Code presente no seu cartão ID Jovem. Certifique-se de que o código esteja visível e bem iluminado.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
         "imageAlt": ""
        }
       ],
@@ -739,7 +817,7 @@
        {
         "title": "Tire uma foto da carteirinha de estudante.",
         "description": "Enquadre a carteirinha de estudante dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -759,13 +837,13 @@
        {
         "title": "Abra o laudo médico",
         "description": "É importante que o laudo não esteja rasgado, amassado, manchado ou ilegível. Posicione-o em uma superfície limpa e bem iluminada.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre o laudo no centro da moldura.",
         "description": "Enquadre o documento dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -785,13 +863,13 @@
        {
         "title": "Abra a carteira funcional",
         "description": "Prepare sua carteira funcional de professor. Deixe-a totalmente visível em uma superfície limpa e bem iluminada.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre a carteira no centro da moldura.",
         "description": "Posicione sua carteira funcional de professor dentro da moldura. Mantenha todos os cantos visíveis e confira se a foto e os dados estão nítidos e legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -811,13 +889,13 @@
        {
         "title": "Abra o holerite",
         "description": "É importante que o holerite não esteja rasgado, amassado, manchado ou ilegível. Posicione-o em uma superfície limpa e bem iluminada.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre o holerite no centro da moldura.",
         "description": "Enquadre o holerite dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -837,13 +915,13 @@
        {
         "title": "Abra a CNDB",
         "description": "Deixe a Carteira Nacional Docente do Brasil atualizada e com o QR Code visível, em um lugar bem iluminado.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre o QR Code da carteira.",
-        "description": "O QR Code é o que valida o documento. Sem QR Code, a validação não segue.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "description": "Enquadre o QR Code para a leitura. A validação também confere os dados do documento por OCR.",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -868,21 +946,21 @@
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Tutorial/README.md",
    "unknownProps": null,
    "id": 1005,
-   "variant": "Carteira funcional",
+   "variant": "Laudo médico",
    "dsProps": {
-    "label": "Como fotografar a carteira funcional",
-    "title": "Validação da carteira funcional",
+    "label": "Como fotografar o laudo médico",
+    "title": "Laudo Médico",
     "steps": [
      {
-      "title": "Abra a carteira funcional",
-      "description": "Prepare sua carteira funcional de professor. Deixe-a totalmente visível em uma superfície limpa e bem iluminada.",
-      "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+      "title": "Abra o laudo médico",
+      "description": "É importante que o laudo não esteja rasgado, amassado, manchado ou ilegível. Posicione-o em uma superfície limpa e bem iluminada.",
+      "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
       "imageAlt": ""
      },
      {
-      "title": "Enquadre a carteira no centro da moldura.",
-      "description": "Posicione sua carteira funcional de professor dentro da moldura. Mantenha todos os cantos visíveis e confira se a foto e os dados estão nítidos e legíveis.",
-      "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+      "title": "Enquadre o laudo no centro da moldura.",
+      "description": "Enquadre o documento dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
+      "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
       "imageAlt": "",
       "frame": true
      }
@@ -893,9 +971,10 @@
    "behavior": {
     "eventos": "onExit, onFinish"
    },
-   "jsx": "<Tutorial label=\"Como fotografar a carteira funcional\" title=\"Validação da carteira funcional\" steps={[{ title: \"Abra a carteira funcional\", description: \"Prepare sua carteira funcional de professor. Deixe-a totalmente visível em uma superfície limpa e bem iluminada.\", image: \"file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg\", imageAlt: \"\" }, { title: \"Enquadre a carteira no centro da moldura.\", description: \"Posicione sua carteira funcional de professor dentro da moldura. Mantenha todos os cantos visíveis e confira se a foto e os dados estão nítidos e legíveis.\", image: \"file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg\", imageAlt: \"\", frame: true }]} defaultStep={1} finishLabel=\"Continuar\" onExit={() => {}} onFinish={() => {}} />",
+   "jsx": "<Tutorial label=\"Como fotografar o laudo médico\" title=\"Laudo Médico\" steps={[{ title: \"Abra o laudo médico\", description: \"É importante que o laudo não esteja rasgado, amassado, manchado ou ilegível. Posicione-o em uma superfície limpa e bem iluminada.\", image: \"../DOC-03-crnm-tutorial-frente/img/passo-2.jpg\", imageAlt: \"\" }, { title: \"Enquadre o laudo no centro da moldura.\", description: \"Enquadre o documento dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.\", image: \"../DOC-03-crnm-tutorial-frente/img/passo-3.jpg\", imageAlt: \"\", frame: true }]} defaultStep={1} finishLabel=\"Continuar\" onExit={() => {}} onFinish={() => {}} />",
    "states": [
     "QR Code da carteirinha",
+    "Cartão ID Jovem (foto)",
     "QR Code do ID Jovem",
     "Foto da carteirinha",
     "Laudo médico",
@@ -914,8 +993,28 @@
        {
         "title": "Capture o QR Code",
         "description": "Aponte a câmera para o QR Code presente na sua carteirinha de estudante. Certifique-se de que o código esteja visível e bem iluminado.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
         "imageAlt": ""
+       }
+      ],
+      "defaultStep": 1,
+      "finishLabel": "Continuar",
+      "onExit": "(fn)",
+      "onFinish": "(fn)"
+     }
+    },
+    {
+     "label": "Cartão ID Jovem (foto)",
+     "props": {
+      "label": "Como fotografar o cartão ID Jovem",
+      "title": "Validação de benefício",
+      "steps": [
+       {
+        "title": "Fotografe o cartão ID Jovem",
+        "description": "Enquadre o cartão inteiro na moldura, com o nome e os dados legíveis. Em seguida, a leitura do QR Code.",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "imageAlt": "",
+        "frame": true
        }
       ],
       "defaultStep": 1,
@@ -933,7 +1032,7 @@
        {
         "title": "Capture o QR Code",
         "description": "Aponte a câmera para o QR Code presente no seu cartão ID Jovem. Certifique-se de que o código esteja visível e bem iluminado.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
         "imageAlt": ""
        }
       ],
@@ -952,7 +1051,7 @@
        {
         "title": "Tire uma foto da carteirinha de estudante.",
         "description": "Enquadre a carteirinha de estudante dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -972,13 +1071,13 @@
        {
         "title": "Abra o laudo médico",
         "description": "É importante que o laudo não esteja rasgado, amassado, manchado ou ilegível. Posicione-o em uma superfície limpa e bem iluminada.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre o laudo no centro da moldura.",
         "description": "Enquadre o documento dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -998,13 +1097,13 @@
        {
         "title": "Abra a carteira funcional",
         "description": "Prepare sua carteira funcional de professor. Deixe-a totalmente visível em uma superfície limpa e bem iluminada.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre a carteira no centro da moldura.",
         "description": "Posicione sua carteira funcional de professor dentro da moldura. Mantenha todos os cantos visíveis e confira se a foto e os dados estão nítidos e legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -1024,13 +1123,13 @@
        {
         "title": "Abra o holerite",
         "description": "É importante que o holerite não esteja rasgado, amassado, manchado ou ilegível. Posicione-o em uma superfície limpa e bem iluminada.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre o holerite no centro da moldura.",
         "description": "Enquadre o holerite dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -1050,13 +1149,13 @@
        {
         "title": "Abra a CNDB",
         "description": "Deixe a Carteira Nacional Docente do Brasil atualizada e com o QR Code visível, em um lugar bem iluminado.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre o QR Code da carteira.",
-        "description": "O QR Code é o que valida o documento. Sem QR Code, a validação não segue.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "description": "Enquadre o QR Code para a leitura. A validação também confere os dados do documento por OCR.",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -1081,21 +1180,21 @@
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Tutorial/README.md",
    "unknownProps": null,
    "id": 1006,
-   "variant": "Holerite",
+   "variant": "Carteira funcional",
    "dsProps": {
-    "label": "Como fotografar o holerite",
-    "title": "Validação do holerite",
+    "label": "Como fotografar a carteira funcional",
+    "title": "Validação da carteira funcional",
     "steps": [
      {
-      "title": "Abra o holerite",
-      "description": "É importante que o holerite não esteja rasgado, amassado, manchado ou ilegível. Posicione-o em uma superfície limpa e bem iluminada.",
-      "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+      "title": "Abra a carteira funcional",
+      "description": "Prepare sua carteira funcional de professor. Deixe-a totalmente visível em uma superfície limpa e bem iluminada.",
+      "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
       "imageAlt": ""
      },
      {
-      "title": "Enquadre o holerite no centro da moldura.",
-      "description": "Enquadre o holerite dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
-      "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+      "title": "Enquadre a carteira no centro da moldura.",
+      "description": "Posicione sua carteira funcional de professor dentro da moldura. Mantenha todos os cantos visíveis e confira se a foto e os dados estão nítidos e legíveis.",
+      "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
       "imageAlt": "",
       "frame": true
      }
@@ -1106,9 +1205,10 @@
    "behavior": {
     "eventos": "onExit, onFinish"
    },
-   "jsx": "<Tutorial label=\"Como fotografar o holerite\" title=\"Validação do holerite\" steps={[{ title: \"Abra o holerite\", description: \"É importante que o holerite não esteja rasgado, amassado, manchado ou ilegível. Posicione-o em uma superfície limpa e bem iluminada.\", image: \"file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg\", imageAlt: \"\" }, { title: \"Enquadre o holerite no centro da moldura.\", description: \"Enquadre o holerite dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.\", image: \"file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg\", imageAlt: \"\", frame: true }]} defaultStep={1} finishLabel=\"Continuar\" onExit={() => {}} onFinish={() => {}} />",
+   "jsx": "<Tutorial label=\"Como fotografar a carteira funcional\" title=\"Validação da carteira funcional\" steps={[{ title: \"Abra a carteira funcional\", description: \"Prepare sua carteira funcional de professor. Deixe-a totalmente visível em uma superfície limpa e bem iluminada.\", image: \"../DOC-03-crnm-tutorial-frente/img/passo-2.jpg\", imageAlt: \"\" }, { title: \"Enquadre a carteira no centro da moldura.\", description: \"Posicione sua carteira funcional de professor dentro da moldura. Mantenha todos os cantos visíveis e confira se a foto e os dados estão nítidos e legíveis.\", image: \"../DOC-03-crnm-tutorial-frente/img/passo-3.jpg\", imageAlt: \"\", frame: true }]} defaultStep={1} finishLabel=\"Continuar\" onExit={() => {}} onFinish={() => {}} />",
    "states": [
     "QR Code da carteirinha",
+    "Cartão ID Jovem (foto)",
     "QR Code do ID Jovem",
     "Foto da carteirinha",
     "Laudo médico",
@@ -1127,8 +1227,28 @@
        {
         "title": "Capture o QR Code",
         "description": "Aponte a câmera para o QR Code presente na sua carteirinha de estudante. Certifique-se de que o código esteja visível e bem iluminado.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
         "imageAlt": ""
+       }
+      ],
+      "defaultStep": 1,
+      "finishLabel": "Continuar",
+      "onExit": "(fn)",
+      "onFinish": "(fn)"
+     }
+    },
+    {
+     "label": "Cartão ID Jovem (foto)",
+     "props": {
+      "label": "Como fotografar o cartão ID Jovem",
+      "title": "Validação de benefício",
+      "steps": [
+       {
+        "title": "Fotografe o cartão ID Jovem",
+        "description": "Enquadre o cartão inteiro na moldura, com o nome e os dados legíveis. Em seguida, a leitura do QR Code.",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "imageAlt": "",
+        "frame": true
        }
       ],
       "defaultStep": 1,
@@ -1146,7 +1266,7 @@
        {
         "title": "Capture o QR Code",
         "description": "Aponte a câmera para o QR Code presente no seu cartão ID Jovem. Certifique-se de que o código esteja visível e bem iluminado.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
         "imageAlt": ""
        }
       ],
@@ -1165,7 +1285,7 @@
        {
         "title": "Tire uma foto da carteirinha de estudante.",
         "description": "Enquadre a carteirinha de estudante dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -1185,13 +1305,13 @@
        {
         "title": "Abra o laudo médico",
         "description": "É importante que o laudo não esteja rasgado, amassado, manchado ou ilegível. Posicione-o em uma superfície limpa e bem iluminada.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre o laudo no centro da moldura.",
         "description": "Enquadre o documento dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -1211,13 +1331,13 @@
        {
         "title": "Abra a carteira funcional",
         "description": "Prepare sua carteira funcional de professor. Deixe-a totalmente visível em uma superfície limpa e bem iluminada.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre a carteira no centro da moldura.",
         "description": "Posicione sua carteira funcional de professor dentro da moldura. Mantenha todos os cantos visíveis e confira se a foto e os dados estão nítidos e legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -1237,13 +1357,13 @@
        {
         "title": "Abra o holerite",
         "description": "É importante que o holerite não esteja rasgado, amassado, manchado ou ilegível. Posicione-o em uma superfície limpa e bem iluminada.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre o holerite no centro da moldura.",
         "description": "Enquadre o holerite dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -1263,13 +1383,13 @@
        {
         "title": "Abra a CNDB",
         "description": "Deixe a Carteira Nacional Docente do Brasil atualizada e com o QR Code visível, em um lugar bem iluminado.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre o QR Code da carteira.",
-        "description": "O QR Code é o que valida o documento. Sem QR Code, a validação não segue.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "description": "Enquadre o QR Code para a leitura. A validação também confere os dados do documento por OCR.",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -1294,21 +1414,21 @@
    "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Tutorial/README.md",
    "unknownProps": null,
    "id": 1007,
-   "variant": "CNDB (proposta, sem Figma)",
+   "variant": "Holerite",
    "dsProps": {
-    "label": "Como validar a CNDB",
-    "title": "Validação da CNDB",
+    "label": "Como fotografar o holerite",
+    "title": "Validação do holerite",
     "steps": [
      {
-      "title": "Abra a CNDB",
-      "description": "Deixe a Carteira Nacional Docente do Brasil atualizada e com o QR Code visível, em um lugar bem iluminado.",
-      "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+      "title": "Abra o holerite",
+      "description": "É importante que o holerite não esteja rasgado, amassado, manchado ou ilegível. Posicione-o em uma superfície limpa e bem iluminada.",
+      "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
       "imageAlt": ""
      },
      {
-      "title": "Enquadre o QR Code da carteira.",
-      "description": "O QR Code é o que valida o documento. Sem QR Code, a validação não segue.",
-      "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+      "title": "Enquadre o holerite no centro da moldura.",
+      "description": "Enquadre o holerite dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
+      "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
       "imageAlt": "",
       "frame": true
      }
@@ -1319,9 +1439,10 @@
    "behavior": {
     "eventos": "onExit, onFinish"
    },
-   "jsx": "<Tutorial label=\"Como validar a CNDB\" title=\"Validação da CNDB\" steps={[{ title: \"Abra a CNDB\", description: \"Deixe a Carteira Nacional Docente do Brasil atualizada e com o QR Code visível, em um lugar bem iluminado.\", image: \"file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg\", imageAlt: \"\" }, { title: \"Enquadre o QR Code da carteira.\", description: \"O QR Code é o que valida o documento. Sem QR Code, a validação não segue.\", image: \"file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg\", imageAlt: \"\", frame: true }]} defaultStep={1} finishLabel=\"Continuar\" onExit={() => {}} onFinish={() => {}} />",
+   "jsx": "<Tutorial label=\"Como fotografar o holerite\" title=\"Validação do holerite\" steps={[{ title: \"Abra o holerite\", description: \"É importante que o holerite não esteja rasgado, amassado, manchado ou ilegível. Posicione-o em uma superfície limpa e bem iluminada.\", image: \"../DOC-03-crnm-tutorial-frente/img/passo-2.jpg\", imageAlt: \"\" }, { title: \"Enquadre o holerite no centro da moldura.\", description: \"Enquadre o holerite dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.\", image: \"../DOC-03-crnm-tutorial-frente/img/passo-3.jpg\", imageAlt: \"\", frame: true }]} defaultStep={1} finishLabel=\"Continuar\" onExit={() => {}} onFinish={() => {}} />",
    "states": [
     "QR Code da carteirinha",
+    "Cartão ID Jovem (foto)",
     "QR Code do ID Jovem",
     "Foto da carteirinha",
     "Laudo médico",
@@ -1340,8 +1461,28 @@
        {
         "title": "Capture o QR Code",
         "description": "Aponte a câmera para o QR Code presente na sua carteirinha de estudante. Certifique-se de que o código esteja visível e bem iluminado.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
         "imageAlt": ""
+       }
+      ],
+      "defaultStep": 1,
+      "finishLabel": "Continuar",
+      "onExit": "(fn)",
+      "onFinish": "(fn)"
+     }
+    },
+    {
+     "label": "Cartão ID Jovem (foto)",
+     "props": {
+      "label": "Como fotografar o cartão ID Jovem",
+      "title": "Validação de benefício",
+      "steps": [
+       {
+        "title": "Fotografe o cartão ID Jovem",
+        "description": "Enquadre o cartão inteiro na moldura, com o nome e os dados legíveis. Em seguida, a leitura do QR Code.",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "imageAlt": "",
+        "frame": true
        }
       ],
       "defaultStep": 1,
@@ -1359,7 +1500,7 @@
        {
         "title": "Capture o QR Code",
         "description": "Aponte a câmera para o QR Code presente no seu cartão ID Jovem. Certifique-se de que o código esteja visível e bem iluminado.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
         "imageAlt": ""
        }
       ],
@@ -1378,7 +1519,7 @@
        {
         "title": "Tire uma foto da carteirinha de estudante.",
         "description": "Enquadre a carteirinha de estudante dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -1398,13 +1539,13 @@
        {
         "title": "Abra o laudo médico",
         "description": "É importante que o laudo não esteja rasgado, amassado, manchado ou ilegível. Posicione-o em uma superfície limpa e bem iluminada.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre o laudo no centro da moldura.",
         "description": "Enquadre o documento dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -1424,13 +1565,13 @@
        {
         "title": "Abra a carteira funcional",
         "description": "Prepare sua carteira funcional de professor. Deixe-a totalmente visível em uma superfície limpa e bem iluminada.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre a carteira no centro da moldura.",
         "description": "Posicione sua carteira funcional de professor dentro da moldura. Mantenha todos os cantos visíveis e confira se a foto e os dados estão nítidos e legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -1450,13 +1591,13 @@
        {
         "title": "Abra o holerite",
         "description": "É importante que o holerite não esteja rasgado, amassado, manchado ou ilegível. Posicione-o em uma superfície limpa e bem iluminada.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre o holerite no centro da moldura.",
         "description": "Enquadre o holerite dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }
@@ -1476,13 +1617,247 @@
        {
         "title": "Abra a CNDB",
         "description": "Deixe a Carteira Nacional Docente do Brasil atualizada e com o QR Code visível, em um lugar bem iluminado.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
         "imageAlt": ""
        },
        {
         "title": "Enquadre o QR Code da carteira.",
-        "description": "O QR Code é o que valida o documento. Sem QR Code, a validação não segue.",
-        "image": "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "description": "Enquadre o QR Code para a leitura. A validação também confere os dados do documento por OCR.",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "imageAlt": "",
+        "frame": true
+       }
+      ],
+      "defaultStep": 1,
+      "finishLabel": "Continuar",
+      "onExit": "(fn)",
+      "onFinish": "(fn)"
+     }
+    }
+   ]
+  },
+  {
+   "component": "Tutorial",
+   "ds": true,
+   "local": false,
+   "inDs": true,
+   "selector": "#est-root > div:nth-of-type(1) > section:nth-of-type(1)",
+   "parent": null,
+   "hidden": false,
+   "note": "Componente real do DS, com as props usadas nesta tela.",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Tutorial/README.md",
+   "unknownProps": null,
+   "id": 1008,
+   "variant": "CNDB (proposta, sem Figma)",
+   "dsProps": {
+    "label": "Como validar a CNDB",
+    "title": "Validação da CNDB",
+    "steps": [
+     {
+      "title": "Abra a CNDB",
+      "description": "Deixe a Carteira Nacional Docente do Brasil atualizada e com o QR Code visível, em um lugar bem iluminado.",
+      "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+      "imageAlt": ""
+     },
+     {
+      "title": "Enquadre o QR Code da carteira.",
+      "description": "Enquadre o QR Code para a leitura. A validação também confere os dados do documento por OCR.",
+      "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+      "imageAlt": "",
+      "frame": true
+     }
+    ],
+    "defaultStep": 1,
+    "finishLabel": "Continuar"
+   },
+   "behavior": {
+    "eventos": "onExit, onFinish"
+   },
+   "jsx": "<Tutorial label=\"Como validar a CNDB\" title=\"Validação da CNDB\" steps={[{ title: \"Abra a CNDB\", description: \"Deixe a Carteira Nacional Docente do Brasil atualizada e com o QR Code visível, em um lugar bem iluminado.\", image: \"../DOC-03-crnm-tutorial-frente/img/passo-2.jpg\", imageAlt: \"\" }, { title: \"Enquadre o QR Code da carteira.\", description: \"Enquadre o QR Code para a leitura. A validação também confere os dados do documento por OCR.\", image: \"../DOC-03-crnm-tutorial-frente/img/passo-3.jpg\", imageAlt: \"\", frame: true }]} defaultStep={1} finishLabel=\"Continuar\" onExit={() => {}} onFinish={() => {}} />",
+   "states": [
+    "QR Code da carteirinha",
+    "Cartão ID Jovem (foto)",
+    "QR Code do ID Jovem",
+    "Foto da carteirinha",
+    "Laudo médico",
+    "Carteira funcional",
+    "Holerite",
+    "CNDB (proposta, sem Figma)"
+   ],
+   "propOptions": {},
+   "renderStates": [
+    {
+     "label": "QR Code da carteirinha",
+     "props": {
+      "label": "Como capturar o QR Code da carteirinha",
+      "title": "Validação estudantil",
+      "steps": [
+       {
+        "title": "Capture o QR Code",
+        "description": "Aponte a câmera para o QR Code presente na sua carteirinha de estudante. Certifique-se de que o código esteja visível e bem iluminado.",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
+        "imageAlt": ""
+       }
+      ],
+      "defaultStep": 1,
+      "finishLabel": "Continuar",
+      "onExit": "(fn)",
+      "onFinish": "(fn)"
+     }
+    },
+    {
+     "label": "Cartão ID Jovem (foto)",
+     "props": {
+      "label": "Como fotografar o cartão ID Jovem",
+      "title": "Validação de benefício",
+      "steps": [
+       {
+        "title": "Fotografe o cartão ID Jovem",
+        "description": "Enquadre o cartão inteiro na moldura, com o nome e os dados legíveis. Em seguida, a leitura do QR Code.",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "imageAlt": "",
+        "frame": true
+       }
+      ],
+      "defaultStep": 1,
+      "finishLabel": "Continuar",
+      "onExit": "(fn)",
+      "onFinish": "(fn)"
+     }
+    },
+    {
+     "label": "QR Code do ID Jovem",
+     "props": {
+      "label": "Como capturar o QR Code do ID Jovem",
+      "title": "Validação de benefício",
+      "steps": [
+       {
+        "title": "Capture o QR Code",
+        "description": "Aponte a câmera para o QR Code presente no seu cartão ID Jovem. Certifique-se de que o código esteja visível e bem iluminado.",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-1.jpg",
+        "imageAlt": ""
+       }
+      ],
+      "defaultStep": 1,
+      "finishLabel": "Continuar",
+      "onExit": "(fn)",
+      "onFinish": "(fn)"
+     }
+    },
+    {
+     "label": "Foto da carteirinha",
+     "props": {
+      "label": "Como fotografar a carteirinha",
+      "title": "Validação estudantil",
+      "steps": [
+       {
+        "title": "Tire uma foto da carteirinha de estudante.",
+        "description": "Enquadre a carteirinha de estudante dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "imageAlt": "",
+        "frame": true
+       }
+      ],
+      "defaultStep": 1,
+      "finishLabel": "Continuar",
+      "onExit": "(fn)",
+      "onFinish": "(fn)"
+     }
+    },
+    {
+     "label": "Laudo médico",
+     "props": {
+      "label": "Como fotografar o laudo médico",
+      "title": "Laudo Médico",
+      "steps": [
+       {
+        "title": "Abra o laudo médico",
+        "description": "É importante que o laudo não esteja rasgado, amassado, manchado ou ilegível. Posicione-o em uma superfície limpa e bem iluminada.",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "imageAlt": ""
+       },
+       {
+        "title": "Enquadre o laudo no centro da moldura.",
+        "description": "Enquadre o documento dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "imageAlt": "",
+        "frame": true
+       }
+      ],
+      "defaultStep": 1,
+      "finishLabel": "Continuar",
+      "onExit": "(fn)",
+      "onFinish": "(fn)"
+     }
+    },
+    {
+     "label": "Carteira funcional",
+     "props": {
+      "label": "Como fotografar a carteira funcional",
+      "title": "Validação da carteira funcional",
+      "steps": [
+       {
+        "title": "Abra a carteira funcional",
+        "description": "Prepare sua carteira funcional de professor. Deixe-a totalmente visível em uma superfície limpa e bem iluminada.",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "imageAlt": ""
+       },
+       {
+        "title": "Enquadre a carteira no centro da moldura.",
+        "description": "Posicione sua carteira funcional de professor dentro da moldura. Mantenha todos os cantos visíveis e confira se a foto e os dados estão nítidos e legíveis.",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "imageAlt": "",
+        "frame": true
+       }
+      ],
+      "defaultStep": 1,
+      "finishLabel": "Continuar",
+      "onExit": "(fn)",
+      "onFinish": "(fn)"
+     }
+    },
+    {
+     "label": "Holerite",
+     "props": {
+      "label": "Como fotografar o holerite",
+      "title": "Validação do holerite",
+      "steps": [
+       {
+        "title": "Abra o holerite",
+        "description": "É importante que o holerite não esteja rasgado, amassado, manchado ou ilegível. Posicione-o em uma superfície limpa e bem iluminada.",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "imageAlt": ""
+       },
+       {
+        "title": "Enquadre o holerite no centro da moldura.",
+        "description": "Enquadre o holerite dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
+        "imageAlt": "",
+        "frame": true
+       }
+      ],
+      "defaultStep": 1,
+      "finishLabel": "Continuar",
+      "onExit": "(fn)",
+      "onFinish": "(fn)"
+     }
+    },
+    {
+     "label": "CNDB (proposta, sem Figma)",
+     "props": {
+      "label": "Como validar a CNDB",
+      "title": "Validação da CNDB",
+      "steps": [
+       {
+        "title": "Abra a CNDB",
+        "description": "Deixe a Carteira Nacional Docente do Brasil atualizada e com o QR Code visível, em um lugar bem iluminado.",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-2.jpg",
+        "imageAlt": ""
+       },
+       {
+        "title": "Enquadre o QR Code da carteira.",
+        "description": "Enquadre o QR Code para a leitura. A validação também confere os dados do documento por OCR.",
+        "image": "../DOC-03-crnm-tutorial-frente/img/passo-3.jpg",
         "imageAlt": "",
         "frame": true
        }

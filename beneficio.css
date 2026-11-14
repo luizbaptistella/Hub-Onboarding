@@ -4,36 +4,87 @@
 
 /* Lista de categorias e de tipos de ingresso */
 .ben-options { display: flex; flex-direction: column; gap: var(--space-stack-related); }
-.ben-note { display: flex; gap: var(--space-200); align-items: flex-start; padding: var(--space-200) var(--space-300); border-radius: var(--radius-md, 6px); background: var(--bg-subtle, #eeeef0); color: var(--text-subtle, #55555f); font: 400 14px/20px var(--font-body); }
-.ben-note .po-icon { flex: none; font-size: 20px; }
 
-/* Ingresso: dois cartões grandes (inteira e meia-entrada) */
-.ben-ticket { display: flex; flex-direction: column; gap: var(--space-200); padding: var(--space-300); border-radius: var(--radius-lg, 8px); border: 1px solid var(--border-default); background: var(--bg-surface); }
-.ben-ticket-bold { background: var(--bg-brand-bold, #00522e); border-color: transparent; color: var(--text-on-brand, #fff); }
-.ben-ticket-bold .ben-ticket-title, .ben-ticket-bold .ben-ticket-text { color: inherit; }
-.ben-ticket-kicker { font: 800 12px/16px var(--font-body); letter-spacing: .08em; text-transform: uppercase; color: #c9ff63; margin: 0; }
-.ben-ticket-title { font: 700 28px/32px var(--font-body); margin: 0; color: var(--text-brand, #02472a); }
-.ben-ticket-text { font: 400 14px/20px var(--font-body); margin: 0; color: var(--text-subtle, #55555f); }
+/* Ingresso: dois cartões que imitam ingresso (BEN-01), reconstruídos do Figma 2643:31760 e 2643:31780.
+   O recorte com picotes, a borda verde e o degradê da inteira vêm do vetor original (img/ingresso-*.svg),
+   que inclui a sombra: por isso a imagem ultrapassa o cartão nas margens (valores do Figma). */
+.ben-escolha { display: flex; flex-direction: column; gap: 16px; }
+.ben-escolha-q { margin: 0; font: 600 16px/normal var(--font-body, Inter); color: var(--text-default); }
+.ben-tickets { display: flex; flex-direction: column; gap: 16px; }
+.ben-tk { position: relative; width: 327px; height: 179px; flex: none; }
+.ben-tk-meia { height: 182px; }
+.ben-tk-bg { position: absolute; left: 1px; top: 1px; width: 326px; height: 178px; pointer-events: none; }
+.ben-tk-meia .ben-tk-bg { left: 2px; top: 2px; width: 325px; }
+.ben-tk-bg img { position: absolute; display: block; max-width: none; left: -2.91%; top: -4.21%; width: 105.82%; height: 110.67%; }
+.ben-tk-meia .ben-tk-bg img { left: -2.92%; width: 105.84%; }
+.ben-tk-text { position: absolute; left: 22px; top: 19px; width: 195px; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.ben-tk-meia .ben-tk-text { top: 22px; }
+.ben-tk-head { display: flex; flex-direction: column; align-items: flex-start; }
+.ben-tk-kicker { margin: 0; font: 800 12px/normal var(--font-body, Inter); letter-spacing: 0.96px; color: #c9ff63; white-space: nowrap; }
+.ben-tk-title { margin: 0; width: 195px; font: 700 28px/normal var(--font-body, Inter); }
+.ben-tk-inteira .ben-tk-title { color: var(--text-inverse); }
+.ben-tk-meia .ben-tk-title { color: #02472a; }
+.ben-tk-desc { margin: 0; width: 187px; font: 400 14px/1.3 var(--font-body, Inter); color: var(--text-on-brand); }
+.ben-tk-meia .ben-tk-desc { width: 195px; font-size: 12px; color: var(--text-subtle); opacity: 0.85; }
+.ben-tk-badge { display: inline-flex; align-items: center; justify-content: center; padding: 2px 10px; border-radius: 6px; background: var(--bg-warning-subtle); color: var(--text-warning); font: 500 10px/1.5 var(--font-body, Inter); white-space: nowrap; }
+.ben-tk-btn { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 32px; padding: 6px 12px; border-radius: 6px; font: 500 13px/normal var(--font-body, Inter); white-space: nowrap; cursor: pointer; }
+.ben-tk-btn img { display: block; width: 16px; height: 16px; }
+.ben-tk-btn-primary { border: 0; background: var(--bg-brand-bold); color: var(--text-on-brand); filter: drop-shadow(0 1px 1.5px rgba(0, 0, 0, 0.08)); }
+.ben-tk-btn-outline { border: 1px solid var(--border-default); background: var(--bg-surface); color: var(--text-brand); filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.05)); }
+.ben-tk-btn:focus-visible { outline: 2px solid var(--border-focused); outline-offset: 2px; }
+.ben-tk-side { position: absolute; }
+.ben-tk-inteira .ben-tk-side { left: 259px; top: 64px; width: 51px; height: 51px; }
+.ben-tk-meia .ben-tk-side { left: 256px; top: 57px; width: 61px; height: 58px; }
+.ben-tk-side-icon { position: absolute; top: 0; display: block; }
+.ben-tk-inteira .ben-tk-side-icon { left: 7px; width: 38px; height: 38px; }
+.ben-tk-meia .ben-tk-side-icon { left: 16px; width: 30px; height: 30px; }
+.ben-tk-side-label { position: absolute; margin: 0; font: 800 11px/normal var(--font-body, Inter); letter-spacing: 1.1px; white-space: nowrap; }
+.ben-tk-inteira .ben-tk-side-label { left: 0; top: 38px; color: var(--text-on-brand); }
+.ben-tk-meia .ben-tk-side-label { left: 30.5px; top: 32px; transform: translateX(-50%); text-align: center; color: #0c8556; }
 
-/* Banner da meia-entrada validada */
-.ben-banner { display: flex; flex-direction: column; gap: var(--space-200); padding: var(--space-400) var(--space-300); border-radius: var(--radius-lg, 12px); background: var(--bg-brand-bold, #00522e); color: #fff; }
-.ben-banner-badge { align-self: flex-start; padding: 2px 10px; border-radius: 6px; background: #aff062; color: #0b3d22; font: 800 12px/18px var(--font-body); letter-spacing: .06em; }
-.ben-banner-who { margin: 0; font: 800 36px/40px var(--font-body); text-transform: uppercase; }
-.ben-banner-pct { margin: 0; font: 800 56px/56px var(--font-body); color: #aff062; }
-.ben-banner-pct small { font-size: 28px; }
-.ben-banner-text { margin: 0; font: 400 14px/20px var(--font-body); }
+/* Tela "Meia-entrada já validada" (BEN-27), pixel a pixel como o Figma 2643:32623 a 32809. As cores e medidas abaixo são as do Figma (o DS não tem
+   banner de ingresso nem o verde #006437 do Figma como token): banner de 332 x 450 com camadas absolutas, mascote por público e grafismo. */
+.ben-validada { background: #f8f9fa; }
+.ben-validada .est-body { box-sizing: border-box; align-items: center; gap: 24px; padding: 24px; background: #f7f7f8; border-top: 1px solid #d9d9de; }
+.ben-validada .est-body > .po-heading { align-self: stretch; gap: 8px; }
+.ben-validada .po-heading-title { font: 700 24px/1.25 var(--font-body, Inter); color: #006437; }
+.ben-validada .po-heading-sub { font: 500 14px/1.5 var(--font-body, Inter); color: #55555f; }
+.ben-copy-wrap { padding: 8px 16px 24px; text-align: center; }
+.ben-copy { margin: 0; font: 400 11px/normal var(--font-body, Inter); color: #92929d; }
+.ben-banner { position: relative; flex: none; box-sizing: border-box; width: 332px; height: 450px; border-radius: 13px; background: #006437; color: #fff; font-family: var(--font-body, Inter); }
+.ben-banner-graf { position: absolute; right: 1.5px; top: 76px; width: 213px; height: 270px; display: block; }
+.ben-banner-mascote { position: absolute; overflow: hidden; pointer-events: none; }
+.ben-banner-mascote img { position: absolute; display: block; max-width: none; object-fit: cover; }
+.ben-banner-head { position: absolute; left: 22.5px; top: 32px; width: 285px; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.ben-banner-badge { padding: 4px 20px; border-radius: 6px; background: #aff062; color: #002313; font: 700 16px/normal var(--font-body, Inter); white-space: nowrap; }
+.ben-banner-who { margin: 0; width: 100%; font: 800 46px/1.15 var(--font-body, Inter); text-align: center; text-transform: uppercase; }
+.ben-banner-who-extra { display: block; font-size: 17px; }
+.ben-banner-offer { position: absolute; left: 23.5px; width: 178px; display: flex; flex-direction: column; gap: 3px; }
+.ben-banner-text { margin: 0; font: 700 26px/1.1 var(--font-body, Inter); }
+.ben-banner-text-sm { font-size: 22px; }
+.ben-banner-pct { position: relative; height: 89px; margin: 0; font-weight: 900; white-space: nowrap; color: #aff062; }
+.ben-banner-pct-num { position: absolute; left: 0; top: 0; font-size: 101px; line-height: .88; }
+.ben-banner-pct-sign { position: absolute; left: 140px; top: 10px; font-size: 34px; line-height: .98; }
+.ben-banner .po-btn { position: absolute; left: 17px; top: 382px; box-sizing: border-box; width: 301px; height: 48px; padding: 8px 16px; border: 1px solid #d9d9de; border-radius: 8px;
+  background: #fff; color: #006437; font: 500 14px/normal var(--font-body, Inter); white-space: nowrap; box-shadow: 0 1px 1px rgba(0, 0, 0, .05); }
 
-/* Motivos da reprovação e linhas de apoio */
-.ben-motivos { display: flex; flex-direction: column; gap: 8px; font: 400 14px/20px var(--font-body); color: var(--text-default); }
-.ben-motivos-title { margin: 0; font-weight: 600; }
-.ben-motivos ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; }
+/* Cartão dos motivos (Figma 2643:32470 e 2643:32502): fundo e borda de erro do DS, raio 16 do Figma (o DS não tem token acima de 8). */
+.ben-motivos { box-sizing: border-box; width: 100%; display: flex; flex-direction: column; gap: var(--space-200); padding: var(--space-300); border: 2px solid var(--border-danger); border-radius: 16px; background: var(--bg-danger-subtlest); font: 400 14px/1.4 var(--font-body); color: var(--text-danger); }
+.ben-motivos-title { margin: 0; font-weight: 700; line-height: 1.25; }
+.ben-motivos ul { margin: 0; padding-left: 21px; display: flex; flex-direction: column; gap: var(--space-stack-related); }
+
+/* Evita quebra em hífen (ex.: "e-mail" em duas linhas). */
+.ben-nowrap { white-space: nowrap; }
 
 /* Campo de rádio em linha (esfera do órgão) */
 .ben-field { display: flex; flex-direction: column; gap: var(--space-stack-section); }
 
-/* SMS do resultado: mock do sistema, não implementar */
-.ben-sms-text { margin: 0 0 8px; }
-.ben-sms-text:last-of-type { margin-bottom: 0; }
+/* SMS do resultado: mock do sistema, não implementar. Seletores com .est-sms-bubble para vencer "p { margin: 0 }" de acesso.css.
+   Parágrafos separados por 20 px, negrito em preto (Figma 2643:32840 e 2643:32883) e emoji com espaço próprio. */
+.est-sms-bubble .ben-sms-text { margin: 0 0 20px; font-size: 14px; line-height: 24px; }
+.est-sms-bubble .ben-sms-text:last-of-type { margin-bottom: 0; }
+.est-sms-bubble .ben-sms-text strong { color: inherit; font-weight: 700; }
+.ben-sms-emoji { display: inline-block; margin-right: 6px; }
 
 /* Regras de layout que as telas de documento (estrangeiro) trazem inline no screen.html e que acesso.css não tem. */
 /* Tutorial ocupa a altura da tela e o botão do passo fica no rodapé (layout da página; o componente do DS não muda). */
@@ -48,5 +99,76 @@
 .est-device-camera > .po-camera { flex: 1 1 auto; min-height: 0; }
 .est-camera-feed { cursor: pointer; }
 /* Tela de status: barra de status branca sobre o verde da marca. */
-.est-statusbar-light { background: transparent; color: #ffffff; }
+.est-statusbar-light { background: transparent; color: var(--text-on-brand); }
 .est-device > .po-status-screen { flex: 1 1 auto; }
+
+/* Categorias de meia-entrada (BEN-02): BenefitOption do Figma 2421:33718, reconstruído como peça local.
+   Linha inteira clicável; borda --border-default, raio 8, sombra leve; ícone 20 num círculo de 40 (--bg-brand-subtlest); chevron cinza (SVG). */
+.ben-cats { display: flex; flex-direction: column; gap: 24px; }
+.ben-opts { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.ben-opt { box-sizing: border-box; width: 100%; display: flex; align-items: center; gap: 12px; padding: 14px 12px 14px 16px; border: 1px solid var(--border-default); border-radius: 8px; background: var(--bg-surface); filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.05)); text-align: left; cursor: pointer; font: inherit; color: inherit; }
+.ben-opt:hover { border-color: var(--border-success-bold); }
+.ben-opt:focus-visible { outline: 2px solid var(--border-focused); outline-offset: 2px; }
+.ben-opt-icon { flex: none; width: 40px; height: 40px; border-radius: 20px; background: var(--bg-brand-subtlest); display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.ben-opt-icon img { display: block; width: 20px; height: 20px; }
+.ben-opt-text { flex: 1 0 0; min-width: 1px; display: flex; flex-direction: column; gap: 2px; overflow: hidden; }
+.ben-opt-title { font: 600 16px/1.3 var(--font-body, Inter); color: var(--text-default); }
+.ben-opt-desc { font: 400 12px/1.4 var(--font-body, Inter); color: var(--text-subtle); }
+.ben-opt-chevron { flex: none; display: block; width: 20px; height: 20px; }
+/* Nota do idoso (Figma 2643:31742) */
+.ben-nota { display: flex; gap: 8px; align-items: flex-start; padding: 10px 12px; border-radius: 6px; background: var(--bg-neutral); overflow: hidden; }
+.ben-nota img { flex: none; display: block; width: 16px; height: 16px; }
+.ben-nota p { flex: 1 0 0; min-width: 1px; margin: 0; font: 400 12px/1.4 var(--font-body, Inter); color: var(--text-subtle); }
+
+/* Formato da carteirinha (BEN-03): cards do Figma 2643:32390 e 2643:32396, reconstruídos como peça local.
+   Os dois dividem 484 px de altura (gap 12); borda --border-success-bold de 1,5 px; ilustração recortada com os valores do Figma. */
+.ben-fmts { display: flex; flex-direction: column; gap: 12px; height: 484px; width: 327px; filter: drop-shadow(0 3px 1.5px rgba(0, 0, 0, 0.04)); }
+.ben-fmt { box-sizing: border-box; flex: 1 0 0; min-height: 1px; width: 100%; display: flex; flex-direction: column; align-items: flex-end; gap: 8px;
+  padding: 16px 16px 0; border: 1.5px solid var(--border-success-bold); border-radius: 8px; background: var(--bg-surface); overflow: hidden; cursor: pointer; font: inherit; text-align: left;
+  box-shadow: 0 4px 16px 0 rgba(0, 0, 0, 0.04), 0 2px 8px 0 rgba(0, 0, 0, 0.08); }
+.ben-fmt:focus-visible { outline: 2px solid var(--border-focused); outline-offset: 2px; }
+.ben-fmt-head { display: flex; align-items: center; gap: 8px; width: 100%; flex: none; }
+.ben-fmt-title { flex: 1 0 0; min-width: 1px; font: 700 16px/normal var(--font-body, Inter); color: var(--text-brand); }
+.ben-fmt-chevron { flex: none; display: block; width: 22px; height: 24px; }
+.ben-fmt-art { position: relative; display: block; flex: 1 0 0; min-height: 1px; overflow: hidden; }
+.ben-fmt-fisica .ben-fmt-art { aspect-ratio: 261 / 183; }
+.ben-fmt-digital .ben-fmt-art { aspect-ratio: 262 / 183; }
+.ben-fmt-art img { position: absolute; display: block; max-width: none; }
+.ben-fmt-fisica .ben-fmt-art img { left: -2.41%; top: -0.26%; width: 113.56%; height: 243.12%; }
+.ben-fmt-digital .ben-fmt-art img { left: -0.15%; top: -3.61%; width: 110.08%; height: 235.93%; }
+
+/* BEN-04 · lista de passos (Figma 2643:32429): ilustração 168x140, selo verde de 24 px e texto ao lado. */
+.ben-passos { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 16px; width: 100%; }
+.ben-passo { display: flex; gap: 16px; border-radius: 8px; width: 100%; }
+.ben-passo-1 { align-items: flex-end; }
+.ben-passo-2 { align-items: center; }
+.ben-passo-3 { align-items: flex-start; }
+.ben-passo-art { position: relative; display: block; flex: none; width: 168px; height: 140px; }
+.ben-passo-3 .ben-passo-art { width: 166px; height: 139px; overflow: hidden; }
+.ben-passo-box { position: absolute; left: 10px; top: 9px; width: 158px; height: 131px; overflow: hidden; border-radius: 8px; background: var(--bg-neutral); }
+.ben-passo-3 .ben-passo-box { width: 157px; height: 130px; }
+.ben-passo-box img { position: absolute; display: block; max-width: none; object-fit: cover; }
+.ben-passo-1 .ben-passo-box img { left: -10px; top: -9px; width: 165px; height: 148px; }
+.ben-passo-2 .ben-passo-box img { left: -20px; top: -21px; width: 191px; height: 191px; }
+.ben-passo-3 .ben-passo-box img { left: -13px; top: -15px; width: 184px; height: 184px; }
+.ben-passo-num { position: absolute; left: 0; top: 0; display: flex; align-items: center; justify-content: center; width: 24px; height: 24px;
+  border-radius: 16px; background: var(--bg-brand-bold); color: var(--text-on-brand); font: 700 14px/normal var(--font-body, Inter); }
+.ben-passo-text { display: flex; flex-direction: column; justify-content: center; gap: 4px; overflow-wrap: break-word; }
+.ben-passo-1 .ben-passo-text { flex: 1 0 0; min-width: 1px; height: 129px; }
+.ben-passo-2 .ben-passo-text { flex: none; width: 143px; height: 118px; }
+.ben-passo-3 .ben-passo-text { flex: 1 0 0; min-width: 1px; align-self: stretch; }
+.ben-passo-title { display: block; font: 600 14px/normal var(--font-body, Inter); color: var(--text-default); }
+.ben-passo-desc { display: block; font: 400 12px/1.4 var(--font-body, Inter); color: var(--text-subtle); }
+.ben-passo-3 .ben-passo-desc { font-size: 13px; }
+
+
+/* BEN-08 · formulário do laudo (Figma 2643:31993): 16px entre os campos e CRM + Estado na mesma linha. */
+.ben-form { display: flex; flex-direction: column; gap: var(--space-200); }
+.ben-form-row { display: flex; align-items: flex-start; gap: var(--space-inline-group); }
+.ben-form-row > :first-child { flex: 1 1 0; min-width: 0; }
+
+/* Aviso acima da câmera (BEN-17): alinhado à margem da página, como o resto do conteúdo. */
+.ben-cam-alert { padding: var(--space-200) var(--space-page-inline) 0; }
+/* BEN-27: anel de foco claro sobre o banner verde (o verde do DS some no fundo #006437) e o banner inteiro é clicável ("Clique no banner abaixo"). */
+.ben-banner { cursor: pointer; }
+.ben-banner .po-btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
