@@ -13,15 +13,18 @@
       var panel = opt.querySelector(".po-docopt-panel");
       var on = input.checked;
       opt.classList.toggle("po-docopt-selected", on);
-      input.setAttribute("aria-expanded", String(on));
       if (chevron) chevron.classList.toggle("po-docopt-chevron-up", on);
       if (on && !panel) {
         panel = tpl.content.firstElementChild.cloneNode(true);
-        panel.id = input.getAttribute("aria-controls");
+        panel.id = input.id + "-panel";
         opt.appendChild(panel);
       } else if (!on && panel) {
         panel.remove();
+        panel = null;
       }
+      // aria-controls só existe enquanto o painel existe: apontar para um id ausente é ARIA inválido.
+      if (panel && panel.id) input.setAttribute("aria-controls", panel.id);
+      else input.removeAttribute("aria-controls");
     });
   }
 
