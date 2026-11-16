@@ -11,7 +11,7 @@
 | Raia | Validação de benefícios (meia-entrada) |
 | Figma | [`2643:32119`](https://www.figma.com/design/apbNVzymCikALAJtrz0Zjp/?node-id=2643-32119) (arquivo `apbNVzymCikALAJtrz0Zjp`) |
 | Status | Desenhada no Figma, com o DS aplicado |
-| Marcação | 8 variantes em [telas/](telas/) ([tela.js](tela.js)) · gerador `build-tools/beneficio/gen-BEN-15.html` |
+| Marcação | 9 variantes em [telas/](telas/) ([tela.js](tela.js)) · gerador `build-tools/beneficio/gen-BEN-15.html` · versão desktop em [telas/desktop-continue-celular](telas/desktop-continue-celular/screen.html) (Figma `1619:13171`) |
 
 ## Objetivo
 
@@ -90,3 +90,5 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 
 - O último passo leva à câmera ou ao scanner.
 - Voltar no primeiro passo sai do tutorial.
+
+- Versão desktop "Continue no celular" (Figma 1619:13171): não há texto no spec para esta tela. O copy veio do Figma e está como lacuna: "Continue a validação pelo celular.", a introdução, os dois cartões (QR Code e e-mail) e a nota de atualização automática. Copy do Figma aprovado pela pessoa que pediu a inclusão (2026-11-15). O e-mail mostrado é um dado de exemplo. O botão "Enviar link por e-mail" não tem destino no hub.

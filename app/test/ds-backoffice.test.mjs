@@ -77,8 +77,12 @@ test('parseBackofficeRules: caveats, adições e adaptações do README', () => 
   assert.deepEqual(r.decisions.map((d) => d.id), ['A1', 'O1']);
 });
 
-test('loadBackofficeDs lê o snapshot do repositório', async () => {
-  const ds = await loadBackofficeDs({ hubRoot });
+test('loadBackofficeDs lê o snapshot do repositório com os arquivos do design_system.md', async () => {
+  // Mesmos caminhos que design-system-backoffice/design_system.md declara (o registro é quem os lê de lá).
+  const pasta = 'design-system-backoffice';
+  const tokens = ['colors.css', 'ds-tokens.css', 'brand.css', 'typography.css', 'spacing.css', 'effects.css', 'motion.css']
+    .map((f) => ({ file: `${pasta}/tokens/${f}`, titulo: f }));
+  const ds = await loadBackofficeDs({ hubRoot, dir: pasta, tokens, bundle: `${pasta}/bundle.js`, rules: `${pasta}/README.md` });
   assert.equal(ds.title, '[P - ELL] Backoffice');
   assert.ok(ds.tokens.total > 100);
   assert.ok(ds.components.total > 100);

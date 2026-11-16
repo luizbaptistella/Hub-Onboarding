@@ -113,3 +113,39 @@ html, body { margin: 0; padding: 0; background: var(--bg-surface); }
 .est-mail-foot p { margin: 0; font: 400 14px/20px var(--font-body); } .est-mail-foot a { color: #d9b95c; font-weight: 600; text-decoration: none; }
 .est-mail-foot-hr { width: 100%; border: 0; border-top: 1px solid rgba(255,255,255,.2); margin: 4px 0; }
 .est-mail-copy, .est-mail-addr { font-size: 12px !important; line-height: 18px !important; } .est-mail-addr { opacity: .6; }
+
+/* Versão desktop (1440 × 950) do login, ENT-01. Figma 1666:34104. Só layout: os componentes vêm do DS. */
+.est-desk { width: 1440px; height: 950px; display: flex; overflow: hidden; background: var(--bg-page); font-family: var(--font-body); }
+.est-desk-work { width: 641px; flex: none; display: flex; flex-direction: column; background: var(--bg-page); }
+.est-desk-nav { flex: none; height: 73px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; padding: 0 40px; border-bottom: 1px solid var(--border-default); }
+.est-desk-nav-start { display: flex; align-items: center; gap: var(--space-4); }
+.est-desk-back { width: 36px; height: 36px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 1px solid var(--border-default); border-radius: 18px; background: var(--bg-surface); }
+.est-desk-back img { width: 16px; height: 16px; }
+.est-desk-title { display: flex; flex-direction: column; gap: 2px; white-space: nowrap; }
+.est-desk-title b { font-size: 14px; font-weight: 500; line-height: 1.5; color: var(--text-default); }
+.est-desk-title span { font-size: 12px; line-height: 1.5; color: var(--text-subtle); }
+.est-desk-steps { display: flex; gap: var(--space-1-5); }
+.est-desk-steps i { display: block; width: 32px; height: 6px; border-radius: 3px; background: var(--color-progress-track); }
+.est-desk-steps i:first-child { width: 48px; }
+.est-desk-steps i.is-on { background: var(--color-brand-progress); }
+.est-desk-lang { display: flex; align-items: center; gap: var(--space-2); padding: 8px 14px; border: 1px solid var(--border-default); border-radius: 20px; background: var(--bg-surface); font-size: 12px; font-weight: 600; line-height: 1.5; color: var(--text-default); }
+.est-desk-lang img:first-child { width: 18px; height: 18px; border-radius: 9px; }
+.est-desk-lang img:last-child { width: 12px; height: 12px; }
+.est-desk-body { flex: 1; min-height: 0; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; padding: 36px 40px 40px; }
+.est-desk-card { width: 561px; box-sizing: border-box; display: flex; flex-direction: column; gap: var(--space-6); padding: 48px; border: 1px solid var(--border-default); border-radius: 16px; background: var(--bg-surface); box-shadow: 0 4px 8px rgba(12, 12, 13, 0.05); }
+.est-desk-card .est-actions { margin-top: 0; }
+.est-desk-card .est-legal { display: none; }
+.est-desk-brand { position: relative; flex: 1; min-width: 0; overflow: hidden; background: var(--brand-950); color: #ffffff; }
+.est-desk-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
+.est-desk-copy { position: absolute; left: 60px; top: 605px; width: 442px; display: flex; flex-direction: column; gap: var(--space-4); }
+.est-desk-claim { margin: 0; font-size: 44px; font-weight: 700; line-height: 42px; }
+.est-desk-claim-sub { margin: 0; font-size: 16px; font-weight: 500; line-height: 22px; }
+/* CAD-01 desktop: bloco de Termos e novidades abaixo dos campos */
+.est-cad-checks { display: flex; flex-direction: column; gap: var(--space-stack-related); }
+/* Casca desktop das telas de criação de senha (CAD-09, CAD-10): rodapé da coluna e carregamento no cartão */
+.est-desk-legal { flex: none; margin: 0; padding: 8px 16px 24px; text-align: center; font-size: 11px; line-height: 1.5; color: var(--text-subtle); }
+.est-desk-loading { width: 100%; display: flex; flex-direction: column; align-items: center; gap: var(--space-stack-section); padding: var(--space-400) 0; }
+.est-desk-loading .est-loadbar { max-width: 280px; }
+.est-desk-mark { display: flex; justify-content: center; }
+/* Endereço desktop (CAD-07): dois campos lado a lado */
+.est-cad-row { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-stack-loose); align-items: start; }

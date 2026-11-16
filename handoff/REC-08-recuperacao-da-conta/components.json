@@ -642,15 +642,15 @@
    ]
   },
   {
-   "component": "Select",
+   "component": "Dropdown",
    "ds": true,
    "local": false,
-   "inDs": true,
+   "inDs": false,
    "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
    "parent": null,
    "hidden": false,
    "note": "Componente real do DS, com as props usadas nesta tela.",
-   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Select/README.md",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Dropdown/README.md",
    "unknownProps": null,
    "id": 1004,
    "variant": "Vazio (sem Figma)",
@@ -667,50 +667,13 @@
    "behavior": {
     "eventos": "onChange"
    },
-   "jsx": "<Select label=\"O que aconteceu\" options={[\"Perdi o acesso ao e-mail e ao celular cadastrados\", \"Acho que minha conta foi comprometida\", \"Outro motivo\"]} placeholder=\"Selecione\" value=\"\" onChange={() => {}} />",
+   "jsx": "<Dropdown label=\"O que aconteceu\" options={[\"Perdi o acesso ao e-mail e ao celular cadastrados\", \"Acho que minha conta foi comprometida\", \"Outro motivo\"]} placeholder=\"Selecione\" value=\"\" onChange={() => {}} />",
    "states": [
     "Vazio (sem Figma)",
     "Preenchido (sem Figma)",
     "Erro nos campos (sem Figma)"
    ],
-   "propOptions": {
-    "hideLabel": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "optional": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "width": {
-     "options": [
-      "full",
-      "half",
-      "short"
-     ],
-     "used": null
-    },
-    "disabled": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "readOnly": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    }
-   },
+   "propOptions": {},
    "renderStates": [
     {
      "label": "Vazio (sem Figma)",
@@ -758,15 +721,15 @@
    ]
   },
   {
-   "component": "Select",
+   "component": "Dropdown",
    "ds": true,
    "local": false,
-   "inDs": true,
+   "inDs": false,
    "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
    "parent": null,
    "hidden": false,
    "note": "Componente real do DS, com as props usadas nesta tela.",
-   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Select/README.md",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Dropdown/README.md",
    "unknownProps": null,
    "id": 1005,
    "variant": "Preenchido (sem Figma)",
@@ -783,50 +746,13 @@
    "behavior": {
     "eventos": "onChange"
    },
-   "jsx": "<Select label=\"O que aconteceu\" options={[\"Perdi o acesso ao e-mail e ao celular cadastrados\", \"Acho que minha conta foi comprometida\", \"Outro motivo\"]} placeholder=\"Selecione\" value=\"Perdi o acesso ao e-mail e ao celular cadastrados\" onChange={() => {}} />",
+   "jsx": "<Dropdown label=\"O que aconteceu\" options={[\"Perdi o acesso ao e-mail e ao celular cadastrados\", \"Acho que minha conta foi comprometida\", \"Outro motivo\"]} placeholder=\"Selecione\" value=\"Perdi o acesso ao e-mail e ao celular cadastrados\" onChange={() => {}} />",
    "states": [
     "Vazio (sem Figma)",
     "Preenchido (sem Figma)",
     "Erro nos campos (sem Figma)"
    ],
-   "propOptions": {
-    "hideLabel": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "optional": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "width": {
-     "options": [
-      "full",
-      "half",
-      "short"
-     ],
-     "used": null
-    },
-    "disabled": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "readOnly": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    }
-   },
+   "propOptions": {},
    "renderStates": [
     {
      "label": "Vazio (sem Figma)",
@@ -874,15 +800,15 @@
    ]
   },
   {
-   "component": "Select",
+   "component": "Dropdown",
    "ds": true,
    "local": false,
-   "inDs": true,
+   "inDs": false,
    "selector": "#est-root > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
    "parent": null,
    "hidden": false,
    "note": "Componente real do DS, com as props usadas nesta tela.",
-   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Select/README.md",
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Dropdown/README.md",
    "unknownProps": null,
    "id": 1006,
    "variant": "Erro nos campos (sem Figma)",
@@ -900,50 +826,13 @@
    "behavior": {
     "eventos": "onChange"
    },
-   "jsx": "<Select label=\"O que aconteceu\" options={[\"Perdi o acesso ao e-mail e ao celular cadastrados\", \"Acho que minha conta foi comprometida\", \"Outro motivo\"]} placeholder=\"Selecione\" value=\"\" error=\"Escolha o que aconteceu.\" onChange={() => {}} />",
+   "jsx": "<Dropdown label=\"O que aconteceu\" options={[\"Perdi o acesso ao e-mail e ao celular cadastrados\", \"Acho que minha conta foi comprometida\", \"Outro motivo\"]} placeholder=\"Selecione\" value=\"\" error=\"Escolha o que aconteceu.\" onChange={() => {}} />",
    "states": [
     "Vazio (sem Figma)",
     "Preenchido (sem Figma)",
     "Erro nos campos (sem Figma)"
    ],
-   "propOptions": {
-    "hideLabel": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "optional": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "width": {
-     "options": [
-      "full",
-      "half",
-      "short"
-     ],
-     "used": null
-    },
-    "disabled": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    },
-    "readOnly": {
-     "options": [
-      "true",
-      "false"
-     ],
-     "used": null
-    }
-   },
+   "propOptions": {},
    "renderStates": [
     {
      "label": "Vazio (sem Figma)",

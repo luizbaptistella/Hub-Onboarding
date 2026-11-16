@@ -256,3 +256,29 @@ test('handoff: nenhum link absoluto file:///Users/ (AGENTS.md)', () => {
   walk(handoffDir);
   assert.deepEqual(hits, [], `${hits.length} arquivo(s) com link absoluto:\n${hits.join('\n')}`);
 });
+
+test('spec: a subseção Desktop de cada tela base lista as arestas das variantes -D', () => {
+  const problems = [];
+  const bases = new Set(edges.flatMap((e) => [e.src, e.dst]).filter((c) => /-D$/.test(c)).map((c) => c.replace(/-D$/, '')));
+  for (const b of bases) {
+    const node = byCode.get(b);
+    if (!node || !existsSync(fileOf(node.spec))) { problems.push(`${b}: tela base sem spec`); continue; }
+    const text = readText(fileOf(node.spec));
+    const i = text.indexOf('**Desktop (variantes -D)**');
+    if (i < 0) { problems.push(`${b}: falta a subseção Desktop`); continue; }
+    const rest = text.slice(i);
+    const endAt = rest.search(/\n## /);
+    const block = endAt < 0 ? rest : rest.slice(0, endAt);
+    const listed = new Set();
+    for (const line of block.split('\n')) {
+      if (!line.startsWith('|') || /^\|[\s-|]+\|$/.test(line) || /^\| De /.test(line)) continue;
+      const cells = line.split('|').slice(1, -1).map((c) => c.trim());
+      if (cells.length >= 2) listed.add(`${cells[0]}>${cells[1]}`);
+    }
+    const expected = new Set(edges.filter((e) => e.src.replace(/-D$/, '') === b || e.dst.replace(/-D$/, '') === b)
+      .filter((e) => /-D$/.test(e.src) || /-D$/.test(e.dst)).map((e) => `${e.src}>${e.dst}`));
+    for (const x of expected) if (!listed.has(x)) problems.push(`${b}: ligação ${x} do flow não está na subseção Desktop`);
+    for (const x of listed) if (!expected.has(x)) problems.push(`${b}: ${x} na subseção Desktop, mas não existe no flow`);
+  }
+  assert.deepEqual(problems, [], `${problems.length} divergência(s) desktop:\n${problems.join('\n')}`);
+});

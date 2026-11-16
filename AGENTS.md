@@ -33,6 +33,8 @@ da sua mudança, diga isso no resumo em vez de mascarar.
 - `ds/bundle.js` e `ds/bundle.css`: bundle do DS Palmeiras · Onboarding (`window.PalmeirasOnboarding`), copiado do artefato do DS.
 - `design-system/`: tokens (`tokens-onboarding.css`, `tokens.css`) e `components.css`.
 - `design-system-backoffice/`: DS Ellena do backoffice (desktop, tema escuro). É outro produto; não misture com o onboarding mobile.
+- `design_system.md` dentro de cada pasta de DS (`design-system/`, `design-system-backoffice/`): manifesto que o hub lê.
+  Declara id, nome, formato, bundle, regras e a lista de tokens em `## Tokens`. Caminhos são relativos à pasta. Ver `app/src/design-systems.mjs`.
 - `app/src/`: servidor HTTP (`server.mjs`), API (`api.mjs`), login (`auth.mjs`), DS no hub (`ds.mjs`, `ds-backoffice.mjs`),
   propostas (`propostas.mjs`) e histórico/Em validação (`versioning.mjs`). `app/public/`: interface da app.
 - `mcp-server/src/`: `hub.mjs` lê e indexa o handoff (usado também pela app); `server.mjs` registra as ferramentas MCP.

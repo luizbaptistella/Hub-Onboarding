@@ -1252,6 +1252,8 @@
   function Dropdown(props) {
     var id = useFieldId(props.id, "po-dropdown-");
     var variant = ["icon", "description", "avatar"].indexOf(props.variant) !== -1 ? props.variant : "simple";
+    // Tamanho do campo e dos itens: sm (40px de campo, itens de 40px), md (padrão: 44px e 48px), lg (48px e 56px).
+    var size = props.size === "sm" || props.size === "lg" ? props.size : "md";
     // Opções como texto (igual ao Select) viram { value, label }.
     var opts = (props.options || []).map(function (o) { return typeof o === "string" ? { value: o, label: o } : o; });
     var controlled = props.value !== undefined;
@@ -1329,7 +1331,7 @@
     }
 
     return Field(props, id, function (a) {
-      return h("div", { ref: rootRef, className: cx("po-field-control", "po-dropdown", open ? "is-open" : null, current ? null : "po-dropdown-empty") },
+      return h("div", { ref: rootRef, className: cx("po-field-control", "po-dropdown", "po-dropdown-" + size, open ? "is-open" : null, current ? null : "po-dropdown-empty") },
         h("button", { type: "button", id: id, ref: trigRef, className: "po-dropdown-trigger",
           "aria-haspopup": "listbox", "aria-expanded": open ? "true" : "false", "aria-controls": open ? listId : undefined,
           "aria-describedby": a.describedBy, "aria-invalid": a.invalid || undefined, disabled: props.disabled || undefined,

@@ -10,7 +10,7 @@
 | Raia | Entrada e cadastro · Etapa 1 de 4 · dados pessoais, contatos e endereço |
 | Figma | `1620:29884` (arquivo `apbNVzymCikALAJtrz0Zjp`) |
 | Status | Desenhada no Figma |
-| Marcação | [screen.html](screen.html) (Padrão) |
+| Marcação | [screen.html](screen.html) (Padrão) · versão desktop em [telas/](telas/) (4 variantes: Padrão, Erro, Bloqueado e Código expirado; Figma `1619:13117`) |
 | Entradas / saídas | 4 / 4 |
 
 **Seções:** 1. Objetivo · 2. Componentes · 3. Campos e validações · 4. Ações · 5. Estados · 6. Comportamento · 7. Entradas · 8. Saídas · 9. Dados · 10. Lacunas · 11. Critérios de aceite
@@ -97,6 +97,16 @@ As ações sem destino que dependem de script (envio de formulário, timers) est
 | [CAD-03 · Editar celular](../CAD-03-editar-celular/spec.md) | Editar celular | — | Caminho alternativo |
 | [CAD-01 · Cadastro · Dados pessoais](../CAD-01-cadastro-dados-pessoais/spec.md) | Voltar | — | Voltar |
 
+**Desktop (variantes -D)**
+
+Ligações da versão desktop. A marcação fica em `telas/desktop-*` desta pasta.
+
+| De | Para | Gatilho | Tipo | Condição |
+|---|---|---|---|---|
+| CAD-01-D | CAD-02-D | Iniciar validação | Caminho principal | CPF, data, celular e e-mail válidos e Termos aceitos |
+| CAD-02-D | CAD-01-D | Voltar | Voltar | — |
+| CAD-04-D | CAD-02-D | Voltar | Voltar | — |
+
 ## 9. Dados
 
 - Lê `celular` (mascarado).
@@ -108,6 +118,8 @@ Visão geral: [dados.md](../dados.md).
 
 - O botão Ajuda do cabeçalho não tem ação.
 - Tempo real do bloqueio: o texto diz 30 min, mas a implementação atual não conta o tempo.
+
+- Versão desktop: o estado "Código expirado" (alerta "Código Expirado" e botão "Reenviar código de validação") não existe neste spec. O texto veio do Figma e precisa de confirmação de copy. A variante Padrão não tem desenho no Figma.
 
 ## 11. Critérios de aceite
 

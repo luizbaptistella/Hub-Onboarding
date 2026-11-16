@@ -11,7 +11,7 @@
 | Raia | Entrada e cadastro · depois da Etapa 1 de 4 (cadastro concluído) |
 | Figma | `1676:35028` (frame `screen-welcome`, arquivo `apbNVzymCikALAJtrz0Zjp`) |
 | Status | Desenhada no Figma |
-| Marcação | Pendente (`screen.html` ainda não gerado) |
+| Marcação | [screen.html](screen.html) (mobile, Padrão) · versão desktop em [telas/desktop-padrao](telas/desktop-padrao/screen.html) (Figma `2173:30820`) |
 | Entradas / saídas | 1 / 2 |
 
 **Seções:** 1. Objetivo · 2. Componentes · 3. Campos e validações · 4. Ações · 5. Estados · 6. Comportamento · 7. Entradas · 8. Saídas · 9. Dados · 10. Lacunas · 11. Critérios de aceite
@@ -68,6 +68,15 @@ _Sem campos._
 | [CAD-10 · Criação de senha](../CAD-10-criacao-de-senha/spec.md) | Continuar | — | Caminho principal |
 | [CAD-08 · Status · dados recebidos](../CAD-08-status-dados-recebidos/spec.md) | Voltar | — | Voltar |
 
+**Desktop (variantes -D)**
+
+Ligações da versão desktop. A marcação fica em `telas/desktop-*` desta pasta.
+
+| De | Para | Gatilho | Tipo | Condição |
+|---|---|---|---|---|
+| CAD-09-D | CAD-10-D | Continuar | Caminho principal | — |
+| CAD-10-D | CAD-09-D | Voltar | Voltar | — |
+
 ## 9. Dados
 
 _Nenhum dado compartilhado._
@@ -78,6 +87,8 @@ Visão geral: [dados.md](../dados.md).
 
 - Esta tela não tem título na barra ("Primeiro Acesso") igual ao da tela seguinte ("Crie sua senha"); confirmar que é o comportamento desejado.
 - Marcação (`screen.html`) ainda não gerada a partir do Figma.
+
+- Versão desktop: o cabeçalho é o do Figma (Cadastro de Torcedor, Passo 1 de 4), e a casca desktop reaproveita o layout de ENT-01. O "Primeiro Acesso" do cabeçalho mobile não aparece nela.
 
 ## 11. Critérios de aceite
 

@@ -37,7 +37,44 @@
               { title: "Enquadre o holerite no centro da moldura.", description: "Enquadre o holerite dentro da moldura, certifique-se de que a imagem está nítida e todas as informações legíveis.", image: I.passo3, frame: true }] }
   };
 
+  // Versão desktop (1440 × 950), "Continue no celular": o computador mostra o QR Code e o celular faz a captura.
+  // Figma 1619:13171 (qr-code-redirect). Não há texto no spec para esta tela: o copy é do Figma e está como lacuna.
+  // Chrome próprio do desenho (marca, sino e avatar), sem a casca do onboarding.
+  function QrDesktop() {
+    var A = window.Acesso;
+    function icone(nome) { return h("span", { className: "po-icon", "aria-hidden": "true" }, nome); }
+    return h("div", { className: "ben-qr-page" },
+      h("header", { className: "ben-qr-top" },
+        h("img", { className: "ben-qr-logo", src: A.ASSETS + "logo-palmeiras.png", alt: "Palmeiras" }),
+        h("div", { className: "ben-qr-actions", "aria-hidden": "true" }, icone("notifications"), h("span", { className: "ben-qr-avatar" }, "JD"))),
+      h("main", { className: "ben-qr-dialog" },
+        h("button", { type: "button", className: "ben-qr-close", "aria-label": "Fechar", onClick: function () { window.history.back(); } }, icone("close")),
+        h("h1", { className: "ben-qr-title" }, "Continue a validação pelo celular."),
+        h("p", { className: "ben-qr-lead" }, "Para concluir, você vai fotografar sua carteirinha de estudante e confirmar sua identidade pelo celular. O processo leva cerca de 2 minutos."),
+        h("div", { className: "ben-qr-req" },
+          h("div", { className: "ben-qr-req-item" }, h("span", { className: "ben-qr-req-icone" }, icone("badge")),
+            h("div", null, h("b", null, "Tenha sua carteirinha de estudante em mãos"), h("span", null, "Você vai fotografá-la na próxima etapa."))),
+          h("span", { className: "ben-qr-req-sep", "aria-hidden": "true" }),
+          h("div", { className: "ben-qr-req-item" }, h("span", { className: "ben-qr-req-icone" }, icone("smartphone")),
+            h("div", null, h("b", null, "Use um celular com câmera"), h("span", null, "As próximas etapas serão feitas pelo celular.")))),
+        h("div", { className: "ben-qr-options" },
+          h("section", { className: "ben-qr-primary" },
+            h("h2", null, "Continue pelo QR Code"),
+            h("p", null, "Abra a câmera do celular e aponte para o código abaixo."),
+            h("img", { className: "ben-qr-code", src: A.deskAssets + "qr-pattern.png", alt: "QR Code para continuar pelo celular", width: 189, height: 189 }),
+            h("span", { className: "ben-qr-hint" }, icone("photo_camera"), "Aponte a câmera para o QR code")),
+          h("section", { className: "ben-qr-secondary" },
+            h("h2", null, "Ou receba o link por e-mail"),
+            h("p", null, "Enviaremos para o e-mail que você já confirmou."),
+            h("p", { className: "ben-qr-label" }, "E-mail confirmado"),
+            h("p", { className: "ben-qr-email" }, "usuario@email.com"),
+            h(P.Button, { variant: "primary", type: "button", fullWidth: true }, "Enviar link por e-mail"),
+            h("p", { className: "ben-qr-note" }, icone("schedule"), "Assim que a captura começar no celular, esta tela é atualizada automaticamente."))),
+        h("p", { className: "ben-qr-foot" }, "Não conseguiu escanear? Certifique-se de que a iluminação está adequada ou tente usar outro leitor de QR Code.")));
+  }
+
   function Screen(props) {
+    if (props.device === "desktop") return QrDesktop();
     var t = PASSOS[props.tipo] || PASSOS.holerite;
     return h("div", { className: "est-device" },
       h(window.Est.StatusBar),

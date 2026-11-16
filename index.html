@@ -377,6 +377,8 @@ svg.edges { position: absolute; left: 0; top: 0; overflow: visible; pointer-even
 
   // Medidas do canvas
   var CARD_W = 150, THUMB_H = 325, COL_W = 280, ROW_H = 520, LANE_PAD_TOP = 74, LANE_PAD_BOTTOM = 40, LANE_GAP = 60, X0 = 150;
+  var DESK_W = 240, DESK_H = Math.round(DESK_W * 950 / 1440);   // miniatura de tela desktop (1440 × 950) em formato paisagem
+  function isDesk(n) { return Boolean(n.variants && n.variants[0] && n.variants[0].device === "desktop"); }
   var KIND_COLOR = { principal: "--accent", alternativa: "--alt", erro: "--err", automatica: "--auto", voltar: "--back", saida: "--exit", lacuna: "--gap" };
 
   var flow, byCode = {}, byProto = {}, byFolder = {}, screens = [], laneBox = {};
@@ -454,7 +456,8 @@ svg.edges { position: absolute; left: 0; top: 0; overflow: visible; pointer-even
         el.innerHTML = '<div class="diamond"><span>' + esc(n.name) + '</span></div><div class="meta"><span class="code">' + n.code + "</span></div>";
         el.setAttribute("aria-label", "Decisão " + n.code + ": " + n.name);
       } else {
-        n.box = { x: n.x, y: n.y, w: CARD_W, h: THUMB_H };
+        var dk = isDesk(n);
+        n.box = { x: n.x, y: n.y, w: dk ? DESK_W : CARD_W, h: dk ? DESK_H : THUMB_H };
         var tags = "";
         if (n.type === "gap") tags = '<span class="tag warn">A desenhar</span>';
         else {
@@ -465,7 +468,7 @@ svg.edges { position: absolute; left: 0; top: 0; overflow: visible; pointer-even
         }
         var thumb = n.type === "gap"
           ? '<div class="thumb"><b>Lacuna</b><p>' + esc(n.note) + "</p></div>"
-          : '<div class="thumb"><span class="ph">' + n.code + "</span></div>";
+          : '<div class="thumb"' + (isDesk(n) ? ' style="width:' + DESK_W + "px;height:" + DESK_H + 'px"' : "") + '><span class="ph">' + n.code + "</span></div>";
         el.innerHTML = thumb + '<div class="meta"><span class="code">' + n.code + '</span><span class="name">' + esc(n.name) + '</span><div class="tags">' + tags + "</div></div>";
         el.setAttribute("aria-label", n.code + ": " + n.name);
       }
@@ -596,7 +599,7 @@ svg.edges { position: absolute; left: 0; top: 0; overflow: visible; pointer-even
     function mid(key) { var c = chan(key); return (c.lo + c.hi) / 2; }
     var rowOf = function (n) { return rowIdx[n.lane + ":" + n.row]; };
     // Obstáculos: card + legenda, ou o losango da decisão
-    var obst = flow.nodes.map(function (n) { return { n: n, x1: n.x - 4, x2: n.x + CARD_W + 4, y1: n.box.y - 4, y2: bottomOf(n) + 4 }; });
+    var obst = flow.nodes.map(function (n) { return { n: n, x1: n.x - 4, x2: n.box.x + n.box.w + 4, y1: n.box.y - 4, y2: bottomOf(n) + 4 }; });
     function clearH(y, x1, x2, A, B) {
       var lo = Math.min(x1, x2), hi = Math.max(x1, x2);
       return !obst.some(function (o) { return o.n !== A && o.n !== B && y > o.y1 && y < o.y2 && o.x2 > lo && o.x1 < hi; });
@@ -797,6 +800,11 @@ svg.edges { position: absolute; left: 0; top: 0; overflow: visible; pointer-even
         f.title = n.code + " " + n.name; f.tabIndex = -1; f.setAttribute("aria-hidden", "true");
         f.addEventListener("load", function () { active--; next(); }, { once: true });
         f.src = n.variants[0].file;
+        // Variante desktop (1440 × 950) numa miniatura de 150 × 325: escala para a largura e centraliza na vertical.
+        if (n.variants[0].device === "desktop") {
+          var k = DESK_W / 1440;
+          f.style.width = "1440px"; f.style.height = "950px"; f.style.transform = "scale(" + k + ")"; f.style.top = "0px";
+        }
         n.el.querySelector(".thumb").appendChild(f);
       }
     }
@@ -1262,8 +1270,12 @@ svg.edges { position: absolute; left: 0; top: 0; overflow: visible; pointer-even
   function sizeDevice() {
     var fr = $("#v-frame"), dev = $("#v-device"), ifr = $("#v-iframe");
     if (!fr.clientHeight) return;
-    var k = Math.min(1, (fr.clientWidth - 32) / 375, (fr.clientHeight - 32) / 812);
-    dev.style.width = 375 * k + "px"; dev.style.height = 812 * k + "px"; dev.style.borderRadius = 26 * k + "px";
+    // Variante desktop (device: "desktop" no flow.json): moldura 1440 × 950 em vez do celular 375 × 812.
+    var v = sel && sel.variants && sel.variants[variant], desk = Boolean(v && v.device === "desktop") && mode === "static";
+    var W = desk ? 1440 : 375, H = desk ? 950 : 812;
+    var k = Math.min(1, (fr.clientWidth - 32) / W, (fr.clientHeight - 32) / H);
+    dev.style.width = W * k + "px"; dev.style.height = H * k + "px"; dev.style.borderRadius = 26 * k + "px";
+    ifr.style.width = desk ? "1440px" : ""; ifr.style.height = desk ? "950px" : "";
     ifr.style.transform = "scale(" + k + ")";
   }
 

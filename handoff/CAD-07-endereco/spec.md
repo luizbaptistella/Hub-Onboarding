@@ -10,7 +10,7 @@
 | Raia | Entrada e cadastro · Etapa 1 de 4 · dados pessoais, contatos e endereço |
 | Figma | `1619:11471` (arquivo `apbNVzymCikALAJtrz0Zjp`) |
 | Status | Desenhada no Figma |
-| Marcação | [screen.html](screen.html) (Padrão) |
+| Marcação | [screen.html](screen.html) (Padrão) · versão desktop em [telas/](telas/) (3 variantes: Vazio, Preenchido e Erro por campo; Figma `1845:55450` e `1868:56278`) |
 | Entradas / saídas | 1 / 2 |
 
 **Seções:** 1. Objetivo · 2. Componentes · 3. Campos e validações · 4. Ações · 5. Estados · 6. Comportamento · 7. Entradas · 8. Saídas · 9. Dados · 10. Lacunas · 11. Critérios de aceite
@@ -113,6 +113,8 @@ Visão geral: [dados.md](../dados.md).
 - Busca de endereço pelo CEP: não existe; a cidade vem do estado, com uma lista de demonstração.
 - Os estados de erro não existem no Figma; os textos são provisórios.
 - O node do Figma citado (1619:11471) é o mesmo de CAD-04. Conferir o node certo.
+
+- Versão desktop: o título do Figma é "Endereço", mas o spec usa "Qual é o seu endereço?". Mantive o spec. A variante Erro por campo não tem desenho no Figma.
 
 ## 11. Critérios de aceite
 

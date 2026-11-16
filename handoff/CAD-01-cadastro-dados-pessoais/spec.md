@@ -10,7 +10,7 @@
 | Raia | Entrada e cadastro · Etapa 1 de 4 · dados pessoais, contatos e endereço |
 | Figma | `1619:11919` (arquivo `apbNVzymCikALAJtrz0Zjp`) |
 | Status | Desenhada no Figma |
-| Marcação | [screen.html](screen.html) (Padrão) |
+| Marcação | [screen.html](screen.html) (Padrão) · versão desktop em [telas/](telas/) (4 variantes) |
 | Entradas / saídas | 3 / 2 |
 
 **Seções:** 1. Objetivo · 2. Componentes · 3. Campos e validações · 4. Ações · 5. Estados · 6. Comportamento · 7. Entradas · 8. Saídas · 9. Dados · 10. Lacunas · 11. Critérios de aceite
@@ -82,6 +82,7 @@ As ações sem destino que dependem de script (envio de formulário, timers) est
 - Vazio
 - Preenchido
 - Erro por campo (4 frames de erro no Figma, um por campo)
+- Versão desktop (1440 × 950, Figma 1619:13586): Padrão, Preenchido, Erro no CPF e Erro no e-mail. Mesmo conteúdo do spec; só o layout muda.
 
 ## 6. Comportamento
 
@@ -106,6 +107,17 @@ As ações sem destino que dependem de script (envio de formulário, timers) est
 | [ENT-01 · Login](../ENT-01-login/spec.md) | Voltar | — | Voltar |
 | [CAD-02 · Código por SMS](../CAD-02-codigo-por-sms/spec.md) | Iniciar validação | CPF, data, celular e e-mail válidos e Termos aceitos | Caminho principal |
 
+**Desktop (variantes -D)**
+
+Ligações da versão desktop. A marcação fica em `telas/desktop-*` desta pasta.
+
+| De | Para | Gatilho | Tipo | Condição |
+|---|---|---|---|---|
+| CAD-01-D | ENT-01-D | Voltar | Voltar | — |
+| CAD-01-D | CAD-02-D | Iniciar validação | Caminho principal | CPF, data, celular e e-mail válidos e Termos aceitos |
+| CAD-02-D | CAD-01-D | Voltar | Voltar | — |
+| ENT-01-D | CAD-01-D | Criar cadastro | Caminho principal | — |
+
 ## 9. Dados
 
 - Grava `celular` e `email` para as telas de código.
@@ -117,6 +129,7 @@ Visão geral: [dados.md](../dados.md).
 - Formulário da aba Estrangeiro.
 - Destino do link Termos de Uso.
 - Os textos de erro de CPF, data e e-mail são provisórios; só o do celular vem do Figma.
+- Versão desktop: o Figma traz "Código de Uso" e a "Verification checkbox" e não traz celular nem Termos. Ficaram de fora para manter o conteúdo do spec; confirmar com o time.
 
 ## 11. Critérios de aceite
 

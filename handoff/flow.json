@@ -50,6 +50,30 @@
    "title": "Familiares",
    "sub": "Inclusão e gestão de vínculos",
    "rows": 6
+  },
+  {
+   "id": "desk-acesso",
+   "title": "Desktop · Acesso",
+   "sub": "Login desktop · Figma 1666:34104",
+   "rows": 1
+  },
+  {
+   "id": "desk-cadastro",
+   "title": "Desktop · Entrada e cadastro",
+   "sub": "Dados pessoais, códigos e endereço · Figma 1619:13586 e 1619:13117",
+   "rows": 1
+  },
+  {
+   "id": "desk-senha",
+   "title": "Desktop · Criação de senha",
+   "sub": "Primeiro acesso e criação de senha · Figma 2173:31712",
+   "rows": 1
+  },
+  {
+   "id": "desk-beneficio",
+   "title": "Desktop · Validação de benefícios",
+   "sub": "Continue no celular · Figma 1619:13117",
+   "rows": 1
   }
  ],
  "kinds": {
@@ -462,6 +486,13 @@
      "id": "ben-15--cndb",
      "label": "CNDB (proposta, sem Figma)",
      "file": "handoff/BEN-15-tutorial-captura/telas/cndb/screen.html"
+    },
+    {
+     "id": "ben-15--desktop-continue-celular",
+     "label": "Desktop · Continue no celular",
+     "file": "handoff/BEN-15-tutorial-captura/telas/desktop-continue-celular/screen.html",
+     "figma": "1619:13171",
+     "device": "desktop"
     }
    ],
    "inputs": 7,
@@ -1244,6 +1275,27 @@
      "id": "ent-01--social-abrindo",
      "label": "Abrindo o login do Google (sem Figma)",
      "file": "handoff/ENT-01-login/telas/social-abrindo/screen.html"
+    },
+    {
+     "id": "ent-01--desktop-padrao",
+     "label": "Desktop · Padrão",
+     "file": "handoff/ENT-01-login/telas/desktop-padrao/screen.html",
+     "figma": "1666:34106",
+     "device": "desktop"
+    },
+    {
+     "id": "ent-01--desktop-preenchido",
+     "label": "Desktop · Preenchido",
+     "file": "handoff/ENT-01-login/telas/desktop-preenchido/screen.html",
+     "figma": "1666:34153",
+     "device": "desktop"
+    },
+    {
+     "id": "ent-01--desktop-credenciais-invalidas",
+     "label": "Desktop · Credenciais inválidas",
+     "file": "handoff/ENT-01-login/telas/desktop-credenciais-invalidas/screen.html",
+     "figma": "1889:57270",
+     "device": "desktop"
     }
    ],
    "inputs": 20,
@@ -1719,6 +1771,34 @@
      "id": "cadastro",
      "label": "Padrão",
      "file": "handoff/CAD-01-cadastro-dados-pessoais/screen.html"
+    },
+    {
+     "id": "cad-01--desktop-padrao",
+     "label": "Desktop · Padrão",
+     "file": "handoff/CAD-01-cadastro-dados-pessoais/telas/desktop-padrao/screen.html",
+     "figma": "1619:13588",
+     "device": "desktop"
+    },
+    {
+     "id": "cad-01--desktop-preenchido",
+     "label": "Desktop · Preenchido",
+     "file": "handoff/CAD-01-cadastro-dados-pessoais/telas/desktop-preenchido/screen.html",
+     "figma": "1619:13635",
+     "device": "desktop"
+    },
+    {
+     "id": "cad-01--desktop-erro-cpf",
+     "label": "Desktop · Erro no CPF",
+     "file": "handoff/CAD-01-cadastro-dados-pessoais/telas/desktop-erro-cpf/screen.html",
+     "figma": "1619:13682",
+     "device": "desktop"
+    },
+    {
+     "id": "cad-01--desktop-erro-email",
+     "label": "Desktop · Erro no e-mail",
+     "file": "handoff/CAD-01-cadastro-dados-pessoais/telas/desktop-erro-email/screen.html",
+     "figma": "1619:13729",
+     "device": "desktop"
     }
    ],
    "components": "handoff/CAD-01-cadastro-dados-pessoais/components.json",
@@ -1741,6 +1821,32 @@
      "id": "otp-sms",
      "label": "Padrão",
      "file": "handoff/CAD-02-codigo-por-sms/screen.html"
+    },
+    {
+     "id": "cad-02--desktop-padrao",
+     "label": "Desktop · Padrão",
+     "file": "handoff/CAD-02-codigo-por-sms/telas/desktop-padrao/screen.html",
+     "device": "desktop"
+    },
+    {
+     "id": "cad-02--desktop-erro",
+     "label": "Desktop · Erro",
+     "file": "handoff/CAD-02-codigo-por-sms/telas/desktop-erro/screen.html",
+     "device": "desktop"
+    },
+    {
+     "id": "cad-02--desktop-bloqueado",
+     "label": "Desktop · Bloqueado",
+     "file": "handoff/CAD-02-codigo-por-sms/telas/desktop-bloqueado/screen.html",
+     "device": "desktop",
+     "figma": "1619:13406"
+    },
+    {
+     "id": "cad-02--desktop-expirado",
+     "label": "Desktop · Código expirado",
+     "file": "handoff/CAD-02-codigo-por-sms/telas/desktop-expirado/screen.html",
+     "device": "desktop",
+     "figma": "1619:13364"
     }
    ],
    "components": "handoff/CAD-02-codigo-por-sms/components.json",
@@ -1796,6 +1902,27 @@
      "id": "otp-email",
      "label": "Padrão",
      "file": "handoff/CAD-04-codigo-por-e-mail/screen.html"
+    },
+    {
+     "id": "cad-04--desktop-padrao",
+     "label": "Desktop · Padrão",
+     "file": "handoff/CAD-04-codigo-por-e-mail/telas/desktop-padrao/screen.html",
+     "device": "desktop",
+     "figma": "1619:13242"
+    },
+    {
+     "id": "cad-04--desktop-preenchido",
+     "label": "Desktop · Preenchido",
+     "file": "handoff/CAD-04-codigo-por-e-mail/telas/desktop-preenchido/screen.html",
+     "device": "desktop",
+     "figma": "1619:13283"
+    },
+    {
+     "id": "cad-04--desktop-erro",
+     "label": "Desktop · Erro",
+     "file": "handoff/CAD-04-codigo-por-e-mail/telas/desktop-erro/screen.html",
+     "device": "desktop",
+     "figma": "1619:13324"
     }
    ],
    "components": "handoff/CAD-04-codigo-por-e-mail/components.json",
@@ -1872,6 +1999,26 @@
      "id": "endereco",
      "label": "Padrão",
      "file": "handoff/CAD-07-endereco/screen.html"
+    },
+    {
+     "id": "cad-07--desktop-vazio",
+     "label": "Desktop · Vazio",
+     "file": "handoff/CAD-07-endereco/telas/desktop-vazio/screen.html",
+     "device": "desktop",
+     "figma": "1845:55450"
+    },
+    {
+     "id": "cad-07--desktop-preenchido",
+     "label": "Desktop · Preenchido",
+     "file": "handoff/CAD-07-endereco/telas/desktop-preenchido/screen.html",
+     "device": "desktop",
+     "figma": "1868:56278"
+    },
+    {
+     "id": "cad-07--desktop-erro",
+     "label": "Desktop · Erro por campo",
+     "file": "handoff/CAD-07-endereco/telas/desktop-erro/screen.html",
+     "device": "desktop"
     }
    ],
    "components": "handoff/CAD-07-endereco/components.json",
@@ -1916,6 +2063,13 @@
      "id": "primeiro-acesso",
      "label": "Padrão",
      "file": "handoff/CAD-09-primeiro-acesso-criar-senha/screen.html"
+    },
+    {
+     "id": "cad-09--desktop-padrao",
+     "label": "Desktop · Padrão",
+     "file": "handoff/CAD-09-primeiro-acesso-criar-senha/telas/desktop-padrao/screen.html",
+     "figma": "2173:30820",
+     "device": "desktop"
     }
    ],
    "components": "handoff/CAD-09-primeiro-acesso-criar-senha/components.json",
@@ -1980,6 +2134,62 @@
      "label": "Carregando",
      "file": "handoff/CAD-10-criacao-de-senha/telas/carregando/screen.html",
      "figma": "1676:35023"
+    },
+    {
+     "id": "cad-10--desktop-padrao",
+     "label": "Desktop · Padrão",
+     "file": "handoff/CAD-10-criacao-de-senha/telas/desktop-padrao/screen.html",
+     "figma": "2173:30869",
+     "device": "desktop"
+    },
+    {
+     "id": "cad-10--desktop-requisitos-atendidos",
+     "label": "Desktop · Requisitos atendidos",
+     "file": "handoff/CAD-10-criacao-de-senha/telas/desktop-requisitos-atendidos/screen.html",
+     "figma": "2173:30967",
+     "device": "desktop"
+    },
+    {
+     "id": "cad-10--desktop-carregando",
+     "label": "Desktop · Carregando",
+     "file": "handoff/CAD-10-criacao-de-senha/telas/desktop-carregando/screen.html",
+     "figma": "2173:31085",
+     "device": "desktop"
+    },
+    {
+     "id": "cad-10--desktop-requisitos-pendentes",
+     "label": "Desktop · Requisitos pendentes",
+     "file": "handoff/CAD-10-criacao-de-senha/telas/desktop-requisitos-pendentes/screen.html",
+     "figma": "2173:31128",
+     "device": "desktop"
+    },
+    {
+     "id": "cad-10--desktop-senhas-diferentes",
+     "label": "Desktop · Senhas diferentes",
+     "file": "handoff/CAD-10-criacao-de-senha/telas/desktop-senhas-diferentes/screen.html",
+     "figma": "2173:31231",
+     "device": "desktop"
+    },
+    {
+     "id": "cad-10--desktop-campos-obrigatorios",
+     "label": "Desktop · Campos obrigatórios",
+     "file": "handoff/CAD-10-criacao-de-senha/telas/desktop-campos-obrigatorios/screen.html",
+     "figma": "2173:31349",
+     "device": "desktop"
+    },
+    {
+     "id": "cad-10--desktop-senha-usada",
+     "label": "Desktop · Senha já utilizada",
+     "file": "handoff/CAD-10-criacao-de-senha/telas/desktop-senha-usada/screen.html",
+     "figma": "2173:31447",
+     "device": "desktop"
+    },
+    {
+     "id": "cad-10--desktop-senha-palmeiras",
+     "label": "Desktop · Senha relacionada ao Palmeiras",
+     "file": "handoff/CAD-10-criacao-de-senha/telas/desktop-senha-palmeiras/screen.html",
+     "figma": "2173:31580",
+     "device": "desktop"
     }
    ],
    "components": "handoff/CAD-10-criacao-de-senha/components.json",
@@ -5246,6 +5456,327 @@
    ],
    "inputs": 1,
    "outputs": 6
+  },
+  {
+   "code": "ENT-01-D",
+   "name": "Login",
+   "lane": "desk-acesso",
+   "col": 0,
+   "row": 0,
+   "type": "screen",
+   "status": "desenhada",
+   "folder": null,
+   "components": "handoff/ENT-01-login/components.json",
+   "spec": "handoff/ENT-01-login/spec.md",
+   "variants": [
+    {
+     "id": "d-ent-01--desktop-padrao",
+     "label": "Desktop · Padrão",
+     "file": "handoff/ENT-01-login/telas/desktop-padrao/screen.html",
+     "figma": "1666:34106",
+     "device": "desktop"
+    },
+    {
+     "id": "d-ent-01--desktop-preenchido",
+     "label": "Desktop · Preenchido",
+     "file": "handoff/ENT-01-login/telas/desktop-preenchido/screen.html",
+     "figma": "1666:34153",
+     "device": "desktop"
+    },
+    {
+     "id": "d-ent-01--desktop-credenciais-invalidas",
+     "label": "Desktop · Credenciais inválidas",
+     "file": "handoff/ENT-01-login/telas/desktop-credenciais-invalidas/screen.html",
+     "figma": "1889:57270",
+     "device": "desktop"
+    }
+   ],
+   "figma": "1666:34104",
+   "inputs": 1,
+   "outputs": 1
+  },
+  {
+   "code": "CAD-01-D",
+   "name": "Cadastro · Dados pessoais",
+   "lane": "desk-cadastro",
+   "col": 0,
+   "row": 0,
+   "type": "screen",
+   "status": "desenhada",
+   "folder": null,
+   "components": "handoff/CAD-01-cadastro-dados-pessoais/components.json",
+   "spec": "handoff/CAD-01-cadastro-dados-pessoais/spec.md",
+   "variants": [
+    {
+     "id": "d-cad-01--desktop-padrao",
+     "label": "Desktop · Padrão",
+     "file": "handoff/CAD-01-cadastro-dados-pessoais/telas/desktop-padrao/screen.html",
+     "figma": "1619:13588",
+     "device": "desktop"
+    },
+    {
+     "id": "d-cad-01--desktop-preenchido",
+     "label": "Desktop · Preenchido",
+     "file": "handoff/CAD-01-cadastro-dados-pessoais/telas/desktop-preenchido/screen.html",
+     "figma": "1619:13635",
+     "device": "desktop"
+    },
+    {
+     "id": "d-cad-01--desktop-erro-cpf",
+     "label": "Desktop · Erro no CPF",
+     "file": "handoff/CAD-01-cadastro-dados-pessoais/telas/desktop-erro-cpf/screen.html",
+     "figma": "1619:13682",
+     "device": "desktop"
+    },
+    {
+     "id": "d-cad-01--desktop-erro-email",
+     "label": "Desktop · Erro no e-mail",
+     "file": "handoff/CAD-01-cadastro-dados-pessoais/telas/desktop-erro-email/screen.html",
+     "figma": "1619:13729",
+     "device": "desktop"
+    }
+   ],
+   "figma": "1619:13586",
+   "inputs": 2,
+   "outputs": 2
+  },
+  {
+   "code": "CAD-02-D",
+   "name": "Código por SMS",
+   "lane": "desk-cadastro",
+   "col": 1,
+   "row": 0,
+   "type": "screen",
+   "status": "desenhada",
+   "folder": null,
+   "components": "handoff/CAD-02-codigo-por-sms/components.json",
+   "spec": "handoff/CAD-02-codigo-por-sms/spec.md",
+   "variants": [
+    {
+     "id": "d-cad-02--desktop-padrao",
+     "label": "Desktop · Padrão",
+     "file": "handoff/CAD-02-codigo-por-sms/telas/desktop-padrao/screen.html",
+     "device": "desktop"
+    },
+    {
+     "id": "d-cad-02--desktop-erro",
+     "label": "Desktop · Erro",
+     "file": "handoff/CAD-02-codigo-por-sms/telas/desktop-erro/screen.html",
+     "device": "desktop"
+    },
+    {
+     "id": "d-cad-02--desktop-bloqueado",
+     "label": "Desktop · Bloqueado",
+     "file": "handoff/CAD-02-codigo-por-sms/telas/desktop-bloqueado/screen.html",
+     "device": "desktop",
+     "figma": "1619:13406"
+    },
+    {
+     "id": "d-cad-02--desktop-expirado",
+     "label": "Desktop · Código expirado",
+     "file": "handoff/CAD-02-codigo-por-sms/telas/desktop-expirado/screen.html",
+     "device": "desktop",
+     "figma": "1619:13364"
+    }
+   ],
+   "inputs": 2,
+   "outputs": 1
+  },
+  {
+   "code": "CAD-04-D",
+   "name": "Código por e-mail",
+   "lane": "desk-cadastro",
+   "col": 2,
+   "row": 0,
+   "type": "screen",
+   "status": "desenhada",
+   "folder": null,
+   "components": "handoff/CAD-04-codigo-por-e-mail/components.json",
+   "spec": "handoff/CAD-04-codigo-por-e-mail/spec.md",
+   "variants": [
+    {
+     "id": "d-cad-04--desktop-padrao",
+     "label": "Desktop · Padrão",
+     "file": "handoff/CAD-04-codigo-por-e-mail/telas/desktop-padrao/screen.html",
+     "device": "desktop",
+     "figma": "1619:13242"
+    },
+    {
+     "id": "d-cad-04--desktop-preenchido",
+     "label": "Desktop · Preenchido",
+     "file": "handoff/CAD-04-codigo-por-e-mail/telas/desktop-preenchido/screen.html",
+     "device": "desktop",
+     "figma": "1619:13283"
+    },
+    {
+     "id": "d-cad-04--desktop-erro",
+     "label": "Desktop · Erro",
+     "file": "handoff/CAD-04-codigo-por-e-mail/telas/desktop-erro/screen.html",
+     "device": "desktop",
+     "figma": "1619:13324"
+    }
+   ],
+   "figma": "1619:13117",
+   "inputs": 0,
+   "outputs": 1
+  },
+  {
+   "code": "CAD-07-D",
+   "name": "Endereço",
+   "lane": "desk-cadastro",
+   "col": 3,
+   "row": 0,
+   "type": "screen",
+   "status": "desenhada",
+   "folder": null,
+   "components": "handoff/CAD-07-endereco/components.json",
+   "spec": "handoff/CAD-07-endereco/spec.md",
+   "variants": [
+    {
+     "id": "d-cad-07--desktop-vazio",
+     "label": "Desktop · Vazio",
+     "file": "handoff/CAD-07-endereco/telas/desktop-vazio/screen.html",
+     "device": "desktop",
+     "figma": "1845:55450"
+    },
+    {
+     "id": "d-cad-07--desktop-preenchido",
+     "label": "Desktop · Preenchido",
+     "file": "handoff/CAD-07-endereco/telas/desktop-preenchido/screen.html",
+     "device": "desktop",
+     "figma": "1868:56278"
+    },
+    {
+     "id": "d-cad-07--desktop-erro",
+     "label": "Desktop · Erro por campo",
+     "file": "handoff/CAD-07-endereco/telas/desktop-erro/screen.html",
+     "device": "desktop"
+    }
+   ],
+   "figma": "1845:55450",
+   "inputs": 0,
+   "outputs": 0
+  },
+  {
+   "code": "CAD-09-D",
+   "name": "Primeiro acesso · criar senha",
+   "lane": "desk-senha",
+   "col": 0,
+   "row": 0,
+   "type": "screen",
+   "status": "desenhada",
+   "folder": null,
+   "components": "handoff/CAD-09-primeiro-acesso-criar-senha/components.json",
+   "spec": "handoff/CAD-09-primeiro-acesso-criar-senha/spec.md",
+   "variants": [
+    {
+     "id": "d-cad-09--desktop-padrao",
+     "label": "Desktop · Padrão",
+     "file": "handoff/CAD-09-primeiro-acesso-criar-senha/telas/desktop-padrao/screen.html",
+     "figma": "2173:30820",
+     "device": "desktop"
+    }
+   ],
+   "figma": "2173:30820",
+   "inputs": 1,
+   "outputs": 1
+  },
+  {
+   "code": "CAD-10-D",
+   "name": "Criação de senha",
+   "lane": "desk-senha",
+   "col": 1,
+   "row": 0,
+   "type": "screen",
+   "status": "desenhada",
+   "folder": null,
+   "components": "handoff/CAD-10-criacao-de-senha/components.json",
+   "spec": "handoff/CAD-10-criacao-de-senha/spec.md",
+   "variants": [
+    {
+     "id": "d-cad-10--desktop-padrao",
+     "label": "Desktop · Padrão",
+     "file": "handoff/CAD-10-criacao-de-senha/telas/desktop-padrao/screen.html",
+     "figma": "2173:30869",
+     "device": "desktop"
+    },
+    {
+     "id": "d-cad-10--desktop-requisitos-atendidos",
+     "label": "Desktop · Requisitos atendidos",
+     "file": "handoff/CAD-10-criacao-de-senha/telas/desktop-requisitos-atendidos/screen.html",
+     "figma": "2173:30967",
+     "device": "desktop"
+    },
+    {
+     "id": "d-cad-10--desktop-carregando",
+     "label": "Desktop · Carregando",
+     "file": "handoff/CAD-10-criacao-de-senha/telas/desktop-carregando/screen.html",
+     "figma": "2173:31085",
+     "device": "desktop"
+    },
+    {
+     "id": "d-cad-10--desktop-requisitos-pendentes",
+     "label": "Desktop · Requisitos pendentes",
+     "file": "handoff/CAD-10-criacao-de-senha/telas/desktop-requisitos-pendentes/screen.html",
+     "figma": "2173:31128",
+     "device": "desktop"
+    },
+    {
+     "id": "d-cad-10--desktop-senhas-diferentes",
+     "label": "Desktop · Senhas diferentes",
+     "file": "handoff/CAD-10-criacao-de-senha/telas/desktop-senhas-diferentes/screen.html",
+     "figma": "2173:31231",
+     "device": "desktop"
+    },
+    {
+     "id": "d-cad-10--desktop-campos-obrigatorios",
+     "label": "Desktop · Campos obrigatórios",
+     "file": "handoff/CAD-10-criacao-de-senha/telas/desktop-campos-obrigatorios/screen.html",
+     "figma": "2173:31349",
+     "device": "desktop"
+    },
+    {
+     "id": "d-cad-10--desktop-senha-usada",
+     "label": "Desktop · Senha já utilizada",
+     "file": "handoff/CAD-10-criacao-de-senha/telas/desktop-senha-usada/screen.html",
+     "figma": "2173:31447",
+     "device": "desktop"
+    },
+    {
+     "id": "d-cad-10--desktop-senha-palmeiras",
+     "label": "Desktop · Senha relacionada ao Palmeiras",
+     "file": "handoff/CAD-10-criacao-de-senha/telas/desktop-senha-palmeiras/screen.html",
+     "figma": "2173:31580",
+     "device": "desktop"
+    }
+   ],
+   "figma": "2173:30869",
+   "inputs": 1,
+   "outputs": 1
+  },
+  {
+   "code": "BEN-15-D",
+   "name": "Tutorial do QR Code da carteirinha",
+   "lane": "desk-beneficio",
+   "col": 0,
+   "row": 0,
+   "type": "screen",
+   "status": "desenhada",
+   "folder": null,
+   "components": "handoff/BEN-15-tutorial-captura/components.json",
+   "spec": "handoff/BEN-15-tutorial-captura/spec.md",
+   "variants": [
+    {
+     "id": "d-ben-15--desktop-continue-celular",
+     "label": "Desktop · Continue no celular",
+     "file": "handoff/BEN-15-tutorial-captura/telas/desktop-continue-celular/screen.html",
+     "figma": "1619:13171",
+     "device": "desktop"
+    }
+   ],
+   "figma": "1619:13171",
+   "inputs": 0,
+   "outputs": 0
   }
  ],
  "edges": [
@@ -8936,6 +9467,62 @@
    "trigger": "Salvar e continuar",
    "cond": "RG ou CNH: captura do verso",
    "id": "E1136"
+  },
+  {
+   "src": "CAD-01-D",
+   "dst": "ENT-01-D",
+   "kind": "voltar",
+   "trigger": "Voltar",
+   "cond": "",
+   "id": "DE03"
+  },
+  {
+   "src": "CAD-01-D",
+   "dst": "CAD-02-D",
+   "kind": "principal",
+   "trigger": "Iniciar validação",
+   "cond": "CPF, data, celular e e-mail válidos e Termos aceitos",
+   "id": "DE04"
+  },
+  {
+   "src": "CAD-02-D",
+   "dst": "CAD-01-D",
+   "kind": "voltar",
+   "trigger": "Voltar",
+   "cond": "",
+   "id": "DE10"
+  },
+  {
+   "src": "CAD-04-D",
+   "dst": "CAD-02-D",
+   "kind": "voltar",
+   "trigger": "Voltar",
+   "cond": "",
+   "id": "DE16"
+  },
+  {
+   "src": "CAD-09-D",
+   "dst": "CAD-10-D",
+   "kind": "principal",
+   "trigger": "Continuar",
+   "cond": "",
+   "id": "DE850"
+  },
+  {
+   "src": "CAD-10-D",
+   "dst": "CAD-09-D",
+   "kind": "voltar",
+   "trigger": "Voltar",
+   "cond": "",
+   "id": "DE854"
+  },
+  {
+   "id": "DE02",
+   "src": "ENT-01-D",
+   "dst": "CAD-01-D",
+   "kind": "principal",
+   "trigger": "Criar cadastro",
+   "cond": ""
   }
  ],
  "decisions": {

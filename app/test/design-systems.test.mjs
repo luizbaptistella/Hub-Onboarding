@@ -1,10 +1,12 @@
 import { test, before, after } from 'node:test';
 import assert from 'node:assert/strict';
+import { mkdtemp, mkdir, writeFile, rm } from 'node:fs/promises';
+import os from 'node:os';
 import path from 'node:path';
 import { createApp } from '../src/server.mjs';
 import { handleApi } from '../src/api.mjs';
-import { loadDesignSystems, DEFAULT_DESIGN_SYSTEM } from '../src/design-systems.mjs';
-import { parseTokens, parseBundleNamespace } from '../src/ds.mjs';
+import { loadDesignSystems, parseManifesto, DEFAULT_DESIGN_SYSTEM } from '../src/design-systems.mjs';
+import { parseBundleNamespace } from '../src/ds.mjs';
 import { loadHub } from '../../mcp-server/src/hub.mjs';
 import { handoffDir } from '../../mcp-server/src/handoff-path.mjs';
 
@@ -13,21 +15,34 @@ const handoff = { dir: hub.dir, decisions: hub.decisions, componentDocs: hub.com
 // ellena-hub/ (dono de handoff/, design-system/, ds/ e design-system-backoffice/).
 const hubRoot = path.resolve(handoffDir, '..');
 
-// Um design system que não existe no repositório: entra pelo mesmo caminho dos dois de verdade.
-const ACME_TOKENS = ':root { --acme-brand: #123456; --acme-gap: 8px; } [data-theme="dark"] { --acme-brand: #abcdef; }';
-const acme = {
-  id: 'acme',
-  name: 'Acme · Teste',
-  labels: { conventions: 'Regras da Acme', attention: 'Atenção', decisions: 'Decisões' },
-  async load() {
-    return {
-      tokens: parseTokens(ACME_TOKENS),
-      components: { total: 1, categories: ['Ações'], items: [{ name: 'Botao', category: 'Ações', inBundle: true, examples: [] }] },
-      rules: { conventions: ['Só um exemplo.'], attention: [], decisions: [{ id: 'A1', text: 'Fixture.' }] },
-      preview: { namespace: 'AcmeDS', script: 'acme/bundle.js', styles: ['acme/tokens.css'] },
-    };
-  },
+// Raízes temporárias: cada uma tem pastas com design_system.md e os arquivos que o manifesto aponta.
+const temporarias = [];
+async function raizTemporaria(pastas) {
+  const root = await mkdtemp(path.join(os.tmpdir(), 'ds-hub-'));
+  temporarias.push(root);
+  for (const [pasta, { manifesto, arquivos }] of Object.entries(pastas)) {
+    await mkdir(path.join(root, pasta), { recursive: true });
+    await writeFile(path.join(root, pasta, 'design_system.md'), manifesto);
+    for (const [nome, conteudo] of Object.entries(arquivos)) await writeFile(path.join(root, pasta, nome), conteudo);
+  }
+  return root;
+}
+
+// Um design system que não existe no repositório, no formato onboarding (bundle com namespace próprio).
+const ARQUIVOS_ACME = {
+  'tokens.css': ':root { --acme-brand: #123456; --acme-gap: 8px; } [data-theme="dark"] { --acme-brand: #abcdef; }',
+  'bundle.js': '/* @ds-bundle: {"format":4,"namespace":"AcmeDS","components":[{"name":"Botao"}]} */\nwindow.AcmeDS = {};',
+  'regras.md': '## Pontos de atenção\n\n1. **Teste** — nada a ver\n',
 };
+function manifestoAcme(trocar = {}) {
+  const meta = {
+    id: 'acme', nome: 'Acme · Teste', formato: 'onboarding', bundle: 'bundle.js', regras: 'regras.md',
+    rotulo_convencoes: 'Regras da Acme', rotulo_atencao: 'Atenção', rotulo_decisoes: 'Decisões', ...trocar,
+  };
+  const linhas = Object.entries(meta).filter(([, v]) => v !== undefined).map(([k, v]) => `${k}: ${v}`);
+  return `---\n${linhas.join('\n')}\n---\n\n# Acme\n\n## Tokens\n\n- tokens.css\n`;
+}
+const acmeDe = (trocar) => ({ manifesto: manifestoAcme(trocar), arquivos: ARQUIVOS_ACME });
 
 let server, base;
 before(async () => {
@@ -35,10 +50,22 @@ before(async () => {
   await new Promise((r) => server.listen(0, '127.0.0.1', r));
   base = `http://127.0.0.1:${server.address().port}`;
 });
-after(() => server.close());
+after(async () => {
+  server.close();
+  await Promise.all(temporarias.map((root) => rm(root, { recursive: true, force: true })));
+});
+
+test('manifesto: front matter, chaves e lista de tokens com título opcional', () => {
+  const r = parseManifesto([
+    '---', 'id: x', 'nome: X', 'formato: backoffice', 'bundle: b.js', 'regras: r.md',
+    'rotulo_convencoes: a', 'rotulo_atencao: b', 'rotulo_decisoes: c', '---', '', '## Tokens', '', '- t/a.css — Grupo A', '- t/b.css', '',
+  ].join('\n'), 'x/design_system.md');
+  assert.equal(r.meta.id, 'x');
+  assert.deepEqual(r.tokens, [{ file: 't/a.css', titulo: 'Grupo A' }, { file: 't/b.css', titulo: null }]);
+});
 
 test('registro padrão: Palmeiras é o padrão, Backoffice vem depois; só o Palmeiras tem prévia', async () => {
-  const all = await loadDesignSystems({ hubRoot: hubRoot, handoff });
+  const all = await loadDesignSystems({ hubRoot, handoff });
   assert.equal(all.defaultId, DEFAULT_DESIGN_SYSTEM);
   assert.deepEqual(all.list.map((d) => d.id), ['palmeiras', 'backoffice']);
   const pal = all.get('palmeiras');
@@ -54,20 +81,32 @@ test('registro padrão: Palmeiras é o padrão, Backoffice vem depois; só o Pal
   assert.equal(all.get('inexistente'), null);
 });
 
-test('um terceiro DS entra pelo registro sem tocar na API nem na interface', async () => {
-  const all = await loadDesignSystems({ hubRoot: hubRoot, handoff }, [acme]);
+test('um terceiro DS entra só com a pasta e o design_system.md, sem código', async () => {
+  const root = await raizTemporaria({ acme: acmeDe() });
+  const all = await loadDesignSystems({ hubRoot: root, handoff });
   const ds = all.get('acme');
   assert.equal(ds.name, 'Acme · Teste');
   assert.equal(ds.tokens.total, 2);
   assert.equal(ds.defaultTheme, ds.tokens.themes[0].id);
+  assert.equal(ds.preview.namespace, 'AcmeDS');
   assert.equal(ds.preview.script, '/hub/acme/bundle.js');
-  assert.equal(all.defaultId, 'acme', 'sem o Palmeiras no registro, o primeiro vira o padrão');
+  assert.deepEqual(ds.preview.styles, ['/hub/acme/tokens.css']);
+  assert.equal(ds.rules.labels.conventions, 'Regras da Acme');
+  assert.equal(all.defaultId, 'acme', 'sem o Palmeiras na raiz, o primeiro vira o padrão');
 });
 
-test('id repetido ou carregador sem tokens falha ao iniciar', async () => {
-  await assert.rejects(loadDesignSystems({ hubRoot: '/nao-existe', handoff }, [acme, acme]), /id ausente ou repetido: acme/);
-  const vazio = { id: 'vazio', name: 'Vazio', labels: {}, async load() { return { components: {}, rules: {} }; } };
-  await assert.rejects(loadDesignSystems({ hubRoot: '/nao-existe', handoff }, [vazio]), /não devolveu tokens/);
+test('manifesto inválido falha ao iniciar, com o arquivo e o motivo', async () => {
+  const semArquivo = { acme: { manifesto: manifestoAcme(), arquivos: { 'bundle.js': ARQUIVOS_ACME['bundle.js'], 'regras.md': ARQUIVOS_ACME['regras.md'] } } };
+  await assert.rejects(loadDesignSystems({ hubRoot: await raizTemporaria(semArquivo), handoff }), /acme\/design_system\.md: arquivo não encontrado: tokens\.css/);
+
+  await assert.rejects(loadDesignSystems({ hubRoot: await raizTemporaria({ a: acmeDe(), b: acmeDe() }), handoff }), /id repetido: acme \(b\/design_system\.md\)/);
+  await assert.rejects(loadDesignSystems({ hubRoot: await raizTemporaria({ acme: acmeDe({ bundle: '../../fora.js' }) }), handoff }), /caminho fora do hub/);
+  await assert.rejects(loadDesignSystems({ hubRoot: await raizTemporaria({ acme: acmeDe({ tokne: 'x' }) }), handoff }), /chave desconhecida "tokne"/);
+  await assert.rejects(loadDesignSystems({ hubRoot: await raizTemporaria({ acme: acmeDe({ formato: 'xpto' }) }), handoff }), /formato desconhecido "xpto"/);
+  await assert.rejects(loadDesignSystems({ hubRoot: await raizTemporaria({ acme: acmeDe({ tema_padrao: 'nao-existe' }) }), handoff }), /tema_padrao "nao-existe" não existe/);
+  await assert.rejects(loadDesignSystems({ hubRoot: await raizTemporaria({ acme: acmeDe({ id: undefined }) }), handoff }), /falta "id"/);
+  const semTokens = { acme: { manifesto: manifestoAcme().replace('## Tokens', '## Outra'), arquivos: ARQUIVOS_ACME } };
+  await assert.rejects(loadDesignSystems({ hubRoot: await raizTemporaria(semTokens), handoff }), /falta a lista de arquivos de tokens/);
 });
 
 test('API: lista com resumo, id explícito, 404 para id desconhecido e prévia só quando existe', async () => {
@@ -82,6 +121,7 @@ test('API: lista com resumo, id explícito, 404 para id desconhecido e prévia s
   const bo = await (await fetch(`${base}/api/design-systems/backoffice`)).json();
   assert.equal(bo.id, 'backoffice');
   assert.equal(bo.title, '[P - ELL] Backoffice');
+  assert.equal(bo.sources.tokens.length, 7);
 
   assert.equal((await fetch(`${base}/api/design-systems/nao-existe`)).status, 404);
   assert.equal((await fetch(`${base}/api/design-systems/backoffice/preview`)).status, 404);
@@ -96,8 +136,9 @@ test('rotas antigas /api/design-system continuam: sem id é o padrão, com id é
   assert.equal(bo.id, 'backoffice');
 });
 
-test('a API atende um terceiro DS injetado no registro (handleApi direto)', async () => {
-  const all = await loadDesignSystems({ hubRoot: hubRoot, handoff }, [acme]);
+test('a API atende um terceiro DS descoberto na raiz (handleApi direto)', async () => {
+  const root = await raizTemporaria({ acme: acmeDe() });
+  const all = await loadDesignSystems({ hubRoot: root, handoff });
   const list = await handleApi(handoff, '/api/design-systems', new URLSearchParams(), { designSystems: all });
   assert.equal(list.status, 200);
   assert.deepEqual(JSON.parse(list.body).designSystems.map((d) => d.id), ['acme']);

@@ -11,7 +11,7 @@ Splash, login, carregamento e recuperação de senha · Figma 1620:31761 e 1620:
 | Código | Tela | Status | Figma | Pasta |
 |---|---|---|---|---|
 | ENT-00 | Splash | Desenhada | 1620:26697 | [ENT-00-splash/](ENT-00-splash/spec.md) |
-| ENT-01 | Login | Desenhada | 1620:26870 | [ENT-01-login/](ENT-01-login/spec.md) · 6 telas |
+| ENT-01 | Login | Desenhada | 1620:26870 | [ENT-01-login/](ENT-01-login/spec.md) · 9 telas |
 | ENT-02 | Carregando login | Desenhada | 1620:27173 | [ENT-02-carregando-login/](ENT-02-carregando-login/spec.md) |
 | REC-01 | Recuperar senha | Desenhada | 1741:42053 | [REC-01-recuperar-senha/](REC-01-recuperar-senha/spec.md) · 6 telas |
 | REC-02 | Código por SMS (recuperação) | Desenhada | 1914:60064 | [REC-02-codigo-sms/](REC-02-codigo-sms/spec.md) · 5 telas |

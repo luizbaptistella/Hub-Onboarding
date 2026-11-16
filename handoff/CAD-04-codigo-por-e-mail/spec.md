@@ -10,7 +10,7 @@
 | Raia | Entrada e cadastro · Etapa 1 de 4 · dados pessoais, contatos e endereço |
 | Figma | `1619:11471` (arquivo `apbNVzymCikALAJtrz0Zjp`) |
 | Status | Desenhada no Figma |
-| Marcação | [screen.html](screen.html) (Padrão) |
+| Marcação | [screen.html](screen.html) (Padrão) · versão desktop em [telas/](telas/) (3 variantes: Padrão, Preenchido e Erro; Figma `1619:13117`) |
 | Entradas / saídas | 4 / 4 |
 
 **Seções:** 1. Objetivo · 2. Componentes · 3. Campos e validações · 4. Ações · 5. Estados · 6. Comportamento · 7. Entradas · 8. Saídas · 9. Dados · 10. Lacunas · 11. Critérios de aceite
@@ -96,6 +96,14 @@ As ações sem destino que dependem de script (envio de formulário, timers) est
 | [CAD-05 · Editar e-mail](../CAD-05-editar-e-mail/spec.md) | Editar e-mail | — | Caminho alternativo |
 | [CAD-02 · Código por SMS](../CAD-02-codigo-por-sms/spec.md) | Voltar | — | Voltar |
 
+**Desktop (variantes -D)**
+
+Ligações da versão desktop. A marcação fica em `telas/desktop-*` desta pasta.
+
+| De | Para | Gatilho | Tipo | Condição |
+|---|---|---|---|---|
+| CAD-04-D | CAD-02-D | Voltar | Voltar | — |
+
 ## 9. Dados
 
 - Lê `email` (mascarado).
@@ -106,6 +114,8 @@ Visão geral: [dados.md](../dados.md).
 ## 10. Lacunas e perguntas
 
 - A duração do toast não está definida no Figma.
+
+- Versão desktop: o botão "Confirmar código" do Figma não entra. O spec valida sozinho ao completar o 6º dígito.
 
 ## 11. Critérios de aceite
 

@@ -11,7 +11,7 @@
 | Raia | Entrada e cadastro · depois de CAD-09 |
 | Figma | `1676:35055` (frame `screen-define`), com estados em `1676:35111`, `1676:35023` (carregando), `1845:55507`, `1845:55547`, `1845:55587`, `2070:19955`, `2104:20483` · arquivo `apbNVzymCikALAJtrz0Zjp` |
 | Status | Desenhada no Figma (seção `1676:35192`) |
-| Marcação | 8 variantes: [screen.html](screen.html) (Padrão) e [telas/](telas/) (7 variações) |
+| Marcação | 8 variantes: [screen.html](screen.html) (Padrão) e [telas/](telas/) (7 variações) · versão desktop em [telas/desktop-*](telas/) (8 variantes, Figma `2173:31712`) |
 | Entradas / saídas | 1 / 2 |
 
 **Seções:** 1. Objetivo · 2. Componentes · 3. Campos e validações · 4. Ações · 5. Estados e variantes · 6. Comportamento · 7. Entradas · 8. Saídas · 9. Dados · 10. Lacunas · 11. Critérios de aceite
@@ -72,6 +72,17 @@ Cada estado é uma variante da tela, na pasta [telas/](telas/), com o mesmo padr
 | Senha relacionada ao Palmeiras | [telas/senha-palmeiras](telas/senha-palmeiras/screen.html) | `2104:20483` | Senha com termos do Palmeiras: notificação no topo do formulário. |
 | Carregando | [telas/carregando](telas/carregando/screen.html) | `1676:35023` | Após Confirmar válido: logo, barra de progresso e "Carregando informações...". |
 
+| Variante desktop | Arquivo | Figma | Quando |
+|---|---|---|---|
+| Desktop · Padrão | [telas/desktop-padrao](telas/desktop-padrao/screen.html) | `2173:30869` | Campos vazios, requisitos pendentes (layout desktop). |
+| Desktop · Requisitos atendidos | [telas/desktop-requisitos-atendidos](telas/desktop-requisitos-atendidos/screen.html) | `2173:30967` | Os 4 requisitos cumpridos, confirmação igual. |
+| Desktop · Carregando | [telas/desktop-carregando](telas/desktop-carregando/screen.html) | `2173:31085` | Após Confirmar válido: logo, barra e "Carregando informações...". |
+| Desktop · Requisitos pendentes | [telas/desktop-requisitos-pendentes](telas/desktop-requisitos-pendentes/screen.html) | `2173:31128` | Erro no campo Nova senha. |
+| Desktop · Senhas diferentes | [telas/desktop-senhas-diferentes](telas/desktop-senhas-diferentes/screen.html) | `2173:31231` | Erro no campo Confirmar senha. |
+| Desktop · Campos obrigatórios | [telas/desktop-campos-obrigatorios](telas/desktop-campos-obrigatorios/screen.html) | `2173:31349` | Erro "Digite sua senha" e "Repita sua senha". |
+| Desktop · Senha já utilizada | [telas/desktop-senha-usada](telas/desktop-senha-usada/screen.html) | `2173:31447` | Notificação no topo do formulário. |
+| Desktop · Senha relacionada ao Palmeiras | [telas/desktop-senha-palmeiras](telas/desktop-senha-palmeiras/screen.html) | `2173:31580` | Notificação no topo do formulário. |
+
 ## 6. Comportamento
 
 - Os requisitos e a força mudam ao digitar. O botão Confirmar fica ativo e valida ao tocar.
@@ -95,6 +106,15 @@ Cada estado é uma variante da tela, na pasta [telas/](telas/), com o mesmo padr
 | [DOC-02 · Seleção do documento · estrangeiro](../DOC-02-selecao-documento-estrangeiro/spec.md) | Confirmar (carregando concluído) | Usuário estrangeiro · 4 requisitos, confirmação igual e sem bloqueio | Caminho principal |
 | [CAD-09 · Primeiro acesso · criar senha](../CAD-09-primeiro-acesso-criar-senha/spec.md) | Voltar | — | Voltar |
 
+**Desktop (variantes -D)**
+
+Ligações da versão desktop. A marcação fica em `telas/desktop-*` desta pasta.
+
+| De | Para | Gatilho | Tipo | Condição |
+|---|---|---|---|---|
+| CAD-09-D | CAD-10-D | Continuar | Caminho principal | — |
+| CAD-10-D | CAD-09-D | Voltar | Voltar | — |
+
 ## 9. Dados
 
 - A senha é enviada ao servidor só ao confirmar; não é guardada no dispositivo.
@@ -114,6 +134,8 @@ Visão geral: [dados.md](../dados.md).
 - **Erro de rede ao confirmar:** não desenhado. Ver DOC-12/13/14 para o padrão de erro de sistema.
 - **Força da senha:** o Figma não mostra o medidor de força; REC-06 usa um. Confirmar se aqui também entra.
 - **Relação com FAM-G2:** FAM-G2 diz que a senha é criada no celular do titular (spec §6.5), e FAM-14 diz que o familiar cria a senha no fim do cadastro. Esta tela assume o primeiro acesso do próprio titular.
+
+- Versão desktop (Figma `2173:31712`): o cabeçalho e o progresso são os do Figma (Cadastro de Torcedor, Passo 1 de 4). A força da senha descrita acima não aparece no desenho desktop e não foi incluída. Os requisitos usam o componente compartilhado de REC-06 (título "Sua senha deve conter").
 
 ## 11. Critérios de aceite
 

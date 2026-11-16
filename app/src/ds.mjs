@@ -1,12 +1,8 @@
-// Visão do Design System no hub: tokens, componentes e regras. Lê os arquivos do repositório
-// (design-system/, ds/ e handoff/) na inicialização do servidor; nada é copiado.
+// Visão do Design System Palmeiras · Onboarding: tokens, componentes e regras. Os arquivos de DS vêm do
+// design_system.md (ver design-systems.mjs) e os da ficha vêm de handoff/. Lidos na inicialização; nada é copiado.
 import { readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
 
-const TOKENS_FILE = 'design-system/tokens-onboarding.css';
-const RULES_FILE = 'design-system/DESIGN-SYSTEM.md';
-const BUNDLE_FILE = 'ds/bundle.js';
-const BUNDLE_CSS_FILE = 'ds/bundle.css';
 const MAX_EXAMPLES = 12;
 
 // Grupos na ordem em que aparecem. O prefixo do nome do token (ex.: --green-800) define o grupo.
@@ -50,15 +46,17 @@ const COMPONENT_CATEGORIES = [
 ];
 const CATEGORY_INDEX = new Map(COMPONENT_CATEGORIES.flatMap(([cat, names], i) => names.map((n) => [n, { cat, i }])));
 
-// hubRoot = ellena-hub/ (dono de design-system/ e ds/); handoffDir = pasta handoff/.
-export async function loadDesignSystem({ hubRoot, handoffDir, decisions }) {
+// hubRoot = ellena-hub/. files = caminhos relativos à raiz: { tokens, rules, bundle?, styles? }.
+// handoffDir = pasta handoff/ (README das convenções e componentes).
+export async function loadDesignSystem({ hubRoot, files, handoffDir, decisions }) {
   const [tokensCss, rulesMd, readme, bundleJs] = await Promise.all([
-    readText(path.join(hubRoot, TOKENS_FILE)),
-    readText(path.join(hubRoot, RULES_FILE)),
+    readText(path.join(hubRoot, files.tokens)),
+    readText(path.join(hubRoot, files.rules)),
     readText(path.join(handoffDir, 'README.md')),
-    readText(path.join(hubRoot, BUNDLE_FILE)),
+    files.bundle ? readText(path.join(hubRoot, files.bundle)) : '',
   ]);
   return {
+    files,
     tokens: parseTokens(tokensCss),
     rules: parseRules({ rulesMd, readme, decisions }),
     bundleComponents: parseBundleManifest(bundleJs),
@@ -96,12 +94,13 @@ export async function getComponents(ds, componentDocs) {
 
 // Prévia: o bundle do DS (React) renderiza os exemplos em ds-render.html. Sem namespace no manifesto, não há prévia.
 export function buildDesignSystemPayload(ds, components) {
+  const { files } = ds;
   return {
-    sources: { tokens: TOKENS_FILE, bundle: BUNDLE_FILE, components: 'handoff/componentes/', rules: [RULES_FILE, 'handoff/README.md'] },
+    sources: { tokens: files.tokens, bundle: files.bundle ?? null, components: 'handoff/componentes/', rules: [files.rules, 'handoff/README.md'] },
     tokens: ds.tokens,
     components,
     rules: ds.rules,
-    preview: ds.bundleNamespace ? { namespace: ds.bundleNamespace, script: BUNDLE_FILE, styles: [TOKENS_FILE, BUNDLE_CSS_FILE] } : null,
+    preview: ds.bundleNamespace ? { namespace: ds.bundleNamespace, script: files.bundle, styles: [files.tokens, files.styles].filter(Boolean) } : null,
   };
 }
 

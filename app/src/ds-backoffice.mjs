@@ -1,21 +1,8 @@
-// DS do backoffice (Ellena) no hub. É um snapshot do artefato "[P - ELL] Backoffice" copiado para
-// design-system-backoffice/ (tokens/, bundle.js, README.md, design-system.json). Lido na inicialização do servidor.
-// Não é o DS Palmeiras · Onboarding: tem tokens em HSL (colors.css) e hex (ds-tokens.css) e outro manifesto de componentes.
+// Leitor do formato "backoffice" do registro (design-systems.mjs). É um snapshot do artefato "[P - ELL] Backoffice"
+// copiado para design-system-backoffice/. Não é o DS Palmeiras · Onboarding: tem tokens em HSL (colors.css) e hex
+// (ds-tokens.css) e outro manifesto de componentes. Os arquivos e os títulos dos grupos vêm do design_system.md.
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
-
-const DIR = 'design-system-backoffice';
-
-// Arquivos de tokens na ordem em que aparecem, com o título do grupo na tela.
-const TOKEN_FILES = [
-  ['tokens/colors.css', 'Cores · semânticas (HSL)'],
-  ['tokens/ds-tokens.css', 'Cores · nativas --ds-* (hex)'],
-  ['tokens/brand.css', 'Marca · site Ellena'],
-  ['tokens/typography.css', 'Tipografia · escala'],
-  ['tokens/spacing.css', 'Espaçamento, raio e layout'],
-  ['tokens/effects.css', 'Sombras e efeitos'],
-  ['tokens/motion.css', 'Movimento · durações e curvas'],
-];
 
 const THEMES = [
   { id: 'dark', name: 'Escuro' },
@@ -39,18 +26,18 @@ const COLOR_RE = /^(#[0-9a-f]{3,8}|rgba?\(|hsla?\()/i;
 // Triplet HSL do colors.css: "198.6 38.9% 37.3%" (sem hsl()). Vira hsl(...) para o navegador.
 const HSL_TRIPLET_RE = /^-?[\d.]+\s+[\d.]+%\s+[\d.]+%$/;
 
-// hubRoot = ellena-hub/
-export async function loadBackofficeDs({ hubRoot }) {
-  const base = path.join(hubRoot, DIR);
+// hubRoot = ellena-hub/. dir, bundle e rules são caminhos relativos à raiz; tokens é [{ file, titulo }] na ordem da tela.
+export async function loadBackofficeDs({ hubRoot, dir, tokens, bundle, rules }) {
   const [title, readme, bundleJs, ...css] = await Promise.all([
-    readJsonTitle(path.join(base, 'design-system.json')),
-    readText(path.join(base, 'README.md')),
-    readText(path.join(base, 'bundle.js')),
-    ...TOKEN_FILES.map(([file]) => readText(path.join(base, file))),
+    readJsonTitle(path.join(hubRoot, dir, 'design-system.json')),
+    readText(path.join(hubRoot, rules)),
+    readText(path.join(hubRoot, bundle)),
+    ...tokens.map((t) => readText(path.join(hubRoot, t.file))),
   ]);
   return {
     title,
-    tokens: parseBackofficeTokens(TOKEN_FILES.map(([, group], i) => ({ group, css: css[i] }))),
+    sources: { tokens: tokens.map((t) => t.file), bundle, rules },
+    tokens: parseBackofficeTokens(tokens.map((t, i) => ({ group: t.titulo, css: css[i] }))),
     components: parseBackofficeComponents(bundleJs),
     rules: parseBackofficeRules(readme),
   };
@@ -213,7 +200,7 @@ export function parseBackofficeRules(md) {
 export function buildBackofficePayload(ds) {
   return {
     title: ds.title,
-    sources: { tokens: `${DIR}/tokens/`, bundle: `${DIR}/bundle.js`, rules: `${DIR}/README.md` },
+    sources: ds.sources,
     tokens: ds.tokens,
     components: ds.components,
     rules: ds.rules,

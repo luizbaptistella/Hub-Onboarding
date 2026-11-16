@@ -172,3 +172,40 @@
 /* BEN-27: anel de foco claro sobre o banner verde (o verde do DS some no fundo #006437) e o banner inteiro é clicável ("Clique no banner abaixo"). */
 .ben-banner { cursor: pointer; }
 .ben-banner .po-btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+
+/* BEN-15 · versão desktop (1440 × 950): "Continue no celular". Figma 1619:13171. Layout próprio, fora do DS. */
+.ben-qr-page { position: relative; width: 1440px; height: 950px; overflow: hidden; background: var(--bg-page); font-family: var(--font-body); color: var(--text-default); }
+.ben-qr-top { height: 56px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; padding: 12px 24px; background: var(--bg-surface); border-bottom: 1px solid var(--border-default); }
+.ben-qr-logo { width: 36px; height: 36px; display: block; }
+.ben-qr-actions { display: flex; align-items: center; gap: var(--space-3); }
+.ben-qr-actions .po-icon { font-size: 24px; color: var(--text-default); }
+.ben-qr-avatar { width: 32px; height: 32px; border-radius: 16px; display: flex; align-items: center; justify-content: center; background: var(--color-progress-track); font-size: 12px; font-weight: 600; color: var(--text-subtle); }
+.ben-qr-dialog { position: absolute; left: 50%; top: calc(50% + 28px); transform: translate(-50%, -50%); width: 1200px; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px; padding: 36px 48px; background: var(--bg-surface); border: 1px solid var(--border-default); border-radius: 16px; }
+.ben-qr-close { position: absolute; top: 23px; right: 23px; width: 24px; height: 24px; padding: 0; border: 0; background: none; cursor: pointer; color: var(--text-default); }
+.ben-qr-close .po-icon { font-size: 24px; }
+.ben-qr-title { margin: 0; font-size: 30px; font-weight: 700; line-height: 1.2; color: var(--text-default); }
+.ben-qr-lead { margin: 4px 0 0; font-size: 15px; line-height: 1.6; color: var(--text-subtle); }
+.ben-qr-req { display: flex; align-items: center; gap: 12px; padding: 14px 16px; background: var(--bg-page); border-radius: 10px; }
+.ben-qr-req-item { flex: 1; display: flex; align-items: center; gap: 10px; min-width: 0; }
+.ben-qr-req-item div { display: flex; flex-direction: column; gap: 2px; }
+.ben-qr-req-item b { font-size: 13px; font-weight: 600; color: var(--text-default); }
+.ben-qr-req-item span:not(.ben-qr-req-icone) { font-size: 12px; color: var(--text-subtle); }
+.ben-qr-req-icone { width: 36px; height: 36px; flex: none; display: flex; align-items: center; justify-content: center; border-radius: 8px; background: var(--brand-50); }
+.ben-qr-req-icone .po-icon { font-size: 20px; color: var(--text-brand); }
+.ben-qr-req-sep { width: 1px; height: 36px; background: var(--border-default); }
+.ben-qr-options { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.ben-qr-primary, .ben-qr-secondary { display: flex; flex-direction: column; gap: 16px; padding: 24px; border-radius: 14px; border: 1px solid var(--border-default); }
+.ben-qr-primary { align-items: center; background: var(--bg-page); border-color: var(--brand-300); }
+.ben-qr-primary h2 { align-self: flex-start; margin: 0; font-size: 17px; font-weight: 700; color: var(--text-brand); }
+.ben-qr-primary > p { align-self: flex-start; margin: -8px 0 0; font-size: 13px; color: var(--text-subtle); }
+.ben-qr-code { width: 189px; height: 189px; border: 1px solid var(--border-default); border-radius: 4px; background: #ffffff; }
+.ben-qr-hint { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 20px; background: var(--color-progress-track); font-size: 13px; font-weight: 600; color: var(--text-brand); }
+.ben-qr-hint .po-icon { font-size: 16px; }
+.ben-qr-secondary { align-items: stretch; }
+.ben-qr-secondary h2 { margin: 0; font-size: 17px; font-weight: 700; color: var(--text-default); }
+.ben-qr-secondary > p { margin: -8px 0 0; font-size: 13px; color: var(--text-subtle); }
+.ben-qr-label { margin: 8px 0 -8px !important; font-size: 12px !important; font-weight: 500; color: var(--text-subtle) !important; }
+.ben-qr-email { margin: 0 !important; padding: 10px 12px; border: 1px solid var(--border-default); border-radius: 8px; background: var(--bg-page); font-size: 14px !important; color: var(--text-default) !important; }
+.ben-qr-note { display: flex; align-items: flex-start; gap: 4px; margin: 0 !important; font-size: 12px !important; color: var(--text-subtle) !important; }
+.ben-qr-note .po-icon { font-size: 16px; flex: none; }
+.ben-qr-foot { margin: 0; font-size: 12px; line-height: 1.5; color: var(--text-subtle); }

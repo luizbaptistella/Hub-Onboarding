@@ -133,11 +133,36 @@
         voltarLogin ? h("div", { className: "est-actions" }, h(P.Button, { variant: "secondary", onClick: function () { go(screenPath("ENT-01-login", "padrao")); } }, "Voltar ao login")) : null));
   }
 
+  // Casca desktop (1440 × 950) das telas de cadastro e criação de senha: cabeçalho do fluxo, cartão com props.children,
+  // rodapé opcional e painel institucional à direita. Figma 2173:31712 e 1619:13586. As peças são de layout, fora do DS.
+  function Desk(props) {
+    var D = ROOT + "assets/desktop/", step = props.step || 1;
+    var back = props.back
+      ? h("a", { className: "est-desk-back", href: props.back, "aria-label": "Voltar" }, h("img", { src: D + "arrow-left.svg", alt: "" }))
+      : h("span", { className: "est-desk-back", "aria-hidden": "true" }, h("img", { src: D + "arrow-left.svg", alt: "" }));
+    return h("div", { className: "est-desk" },
+      h("div", { className: "est-desk-work" },
+        h("header", { className: "est-desk-nav" },
+          h("div", { className: "est-desk-nav-start" },
+            back,
+            h("div", { className: "est-desk-title" }, h("b", null, props.title || "Cadastro de Torcedor"), h("span", null, "Passo " + step + " de 4"))),
+          h("div", { className: "est-desk-steps", "aria-hidden": "true" }, [1, 2, 3, 4].map(function (i) { return h("i", { key: i, className: i <= step ? "is-on" : "" }); })),
+          h("div", { className: "est-desk-lang", "aria-hidden": "true" }, h("img", { src: D + "bandeira-br.png", alt: "" }), h("span", null, "PT-BR"), h("img", { src: D + "chevron-down.svg", alt: "" }))),
+        h("div", { className: "est-desk-body" }, h("div", { className: "est-desk-card" }, props.children)),
+        props.footer ? h("p", { className: "est-desk-legal" }, "© 2026 Ellena. Todos os direitos reservados.") : null),
+      h("aside", { className: "est-desk-brand" },
+        h("img", { className: "est-desk-photo", src: D + "escudo-camisa.jpg", alt: "" }),
+        h("div", { className: "est-desk-copy" },
+          h("p", { className: "est-desk-claim" }, "Onde quer que vá,", h("br"), "estamos juntos."),
+          h("p", { className: "est-desk-claim-sub" }, "Acesse benefícios exclusivos, compre ingressos de forma", h("br"), "prioritária e faça parte da maior família das Américas."))));
+  }
+
   window.Acesso = window.Acesso || {};
   Object.assign(window.Acesso, {
+    Desk: Desk,
     CodeScreen: CodeScreen,
     ASSETS: ASSETS, isEmbedded: isEmbedded, url: url, go: go, screenPath: screenPath, query: query, store: store, load: load,
-    Logo: Logo, cpfMask: cpfMask, looksLikeCpf: looksLikeCpf, identifierChange: identifierChange,
+    Logo: Logo, deskAssets: ROOT + "assets/desktop/", cpfMask: cpfMask, looksLikeCpf: looksLikeCpf, identifierChange: identifierChange,
     RULES: RULES, score: score, Strength: Strength, Rules: Rules
   });
 })();
