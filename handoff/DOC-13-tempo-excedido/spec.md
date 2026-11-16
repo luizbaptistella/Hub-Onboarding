@@ -61,6 +61,15 @@ Gerado do mapa do hub (`handoff/flow.json`).
 | DOC-09 | CRNM · upload da frente e do verso | Envio acima de 20 s | Erro ou nova tentativa | Sem resposta do servidor |
 | DOC-21 | DPRNM · upload da frente e do verso | Envio acima de 20 s (DPRNM) | Erro ou nova tentativa | Sem resposta do servidor |
 | DOC-31 | RNE · upload da frente e do verso | Envio acima de 20 s (RNE) | Erro ou nova tentativa | Sem resposta do servidor |
+| DOC-49 | CIN · confirmação da frente | Envio acima de 20 s | Erro ou nova tentativa | Sem resposta do servidor |
+| DOC-52 | CNH · confirmação da frente | Envio acima de 20 s | Erro ou nova tentativa | Sem resposta do servidor |
+| DOC-55 | RG · confirmação da frente | Envio acima de 20 s | Erro ou nova tentativa | Sem resposta do servidor |
+| DOC-58 | CIN · confirmação do verso | Envio acima de 20 s | Erro ou nova tentativa | Sem resposta do servidor |
+| DOC-65 | CIN · upload da frente e do verso | Envio acima de 20 s | Erro ou nova tentativa | Sem resposta do servidor |
+| DOC-61 | CNH · confirmação do verso | Envio acima de 20 s | Erro ou nova tentativa | Sem resposta do servidor |
+| DOC-66 | CNH · upload da frente e do verso | Envio acima de 20 s | Erro ou nova tentativa | Sem resposta do servidor |
+| DOC-64 | RG · confirmação do verso | Envio acima de 20 s | Erro ou nova tentativa | Sem resposta do servidor |
+| DOC-67 | RG · upload da frente e do verso | Envio acima de 20 s | Erro ou nova tentativa | Sem resposta do servidor |
 
 **Saídas (para onde se vai)**
 
@@ -69,6 +78,7 @@ Gerado do mapa do hub (`handoff/flow.json`).
 | DOC-09 | CRNM · upload da frente e do verso | Tentar novamente | Caminho alternativo | — |
 | DOC-21 | DPRNM · upload da frente e do verso | Tentar novamente | Caminho alternativo | Envio do DPRNM |
 | DOC-31 | RNE · upload da frente e do verso | Tentar novamente | Caminho alternativo | Envio do RNE |
+| DOC-01 | Seleção de documento | Tentar novamente | Caminho alternativo | Brasileiro |
 
 ## Pendências
 

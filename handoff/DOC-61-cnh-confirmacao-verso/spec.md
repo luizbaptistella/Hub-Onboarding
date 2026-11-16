@@ -31,15 +31,15 @@ Mostrar a foto do verso e permitir confirmar ou tirar outra. Confirmar leva à c
 
 ## 4. Entradas (de onde se chega)
 
-| De | Gatilho | Condição | Tipo |
+| Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [DOC-60 · câmera do verso](../DOC-60-cnh-camera-verso/spec.md) | Foto tirada | Captura automática ou Tirar foto | Caminho principal |
+| [DOC-60 · CNH · câmera do verso](../DOC-60-cnh-camera-verso/spec.md) | Foto tirada | Captura automática ou Tirar foto | Caminho principal |
 
 ## 5. Saídas (para onde se vai)
 
-| Para | Gatilho | Condição | Tipo |
+| Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [DOC-60 · câmera do verso](../DOC-60-cnh-camera-verso/spec.md) | Tirar outra foto ou Voltar | — | Caminho alternativo |
+| [DOC-60 · CNH · câmera do verso](../DOC-60-cnh-camera-verso/spec.md) | Tirar outra foto ou Voltar | — | Caminho alternativo |
 | [DOC-24 · Conclusão do fluxo de documento](../DOC-24-documento-em-analise/spec.md) | Continuar | Documento brasileiro aprovado | Caminho principal |
 | [DOC-11 · Falha na validação do documento](../DOC-11-falha-validacao-documento/spec.md) | Validação do documento reprovada | CNH · verso não validado | Erro ou nova tentativa |
 | [DOC-12 · Sem conexão ao enviar o documento](../DOC-12-sem-conexao/spec.md) | Sem conexão ao enviar o documento | Erro de conexão no envio | Erro ou nova tentativa |

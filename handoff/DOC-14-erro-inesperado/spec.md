@@ -61,6 +61,15 @@ Gerado do mapa do hub (`handoff/flow.json`).
 | DOC-09 | CRNM · upload da frente e do verso | Erro inesperado no envio | Erro ou nova tentativa | Falha de sistema não identificada |
 | DOC-21 | DPRNM · upload da frente e do verso | Erro inesperado no envio (DPRNM) | Erro ou nova tentativa | Falha de sistema não identificada |
 | DOC-31 | RNE · upload da frente e do verso | Erro inesperado no envio (RNE) | Erro ou nova tentativa | Falha de sistema não identificada |
+| DOC-49 | CIN · confirmação da frente | Erro inesperado no envio | Erro ou nova tentativa | Falha de sistema não identificada |
+| DOC-52 | CNH · confirmação da frente | Erro inesperado no envio | Erro ou nova tentativa | Falha de sistema não identificada |
+| DOC-55 | RG · confirmação da frente | Erro inesperado no envio | Erro ou nova tentativa | Falha de sistema não identificada |
+| DOC-58 | CIN · confirmação do verso | Erro inesperado no envio | Erro ou nova tentativa | Falha de sistema não identificada |
+| DOC-65 | CIN · upload da frente e do verso | Erro inesperado no envio | Erro ou nova tentativa | Falha de sistema não identificada |
+| DOC-61 | CNH · confirmação do verso | Erro inesperado no envio | Erro ou nova tentativa | Falha de sistema não identificada |
+| DOC-66 | CNH · upload da frente e do verso | Erro inesperado no envio | Erro ou nova tentativa | Falha de sistema não identificada |
+| DOC-64 | RG · confirmação do verso | Erro inesperado no envio | Erro ou nova tentativa | Falha de sistema não identificada |
+| DOC-67 | RG · upload da frente e do verso | Erro inesperado no envio | Erro ou nova tentativa | Falha de sistema não identificada |
 
 **Saídas (para onde se vai)**
 
@@ -70,6 +79,7 @@ Gerado do mapa do hub (`handoff/flow.json`).
 | DOC-02 | Seleção do documento · estrangeiro | Voltar | Voltar | — |
 | DOC-21 | DPRNM · upload da frente e do verso | Tentar novamente | Caminho alternativo | Envio do DPRNM |
 | DOC-31 | RNE · upload da frente e do verso | Tentar novamente | Caminho alternativo | Envio do RNE |
+| DOC-01 | Seleção de documento | Tentar novamente | Caminho alternativo | Brasileiro |
 
 ## Pendências
 

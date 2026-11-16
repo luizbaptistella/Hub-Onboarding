@@ -65,8 +65,8 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 
 | De | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
-| DEC-22 | Benefício disponível? | Sim · benefício aprovado e válido | Caminho principal | Meia-entrada já validada do público |
-| DEC-22 | Benefício disponível? | Um por público | Caminho principal | Estudante, Idoso, PCD, Professor, ID Jovem, Servidor e Aposentado |
+| DEC-09 | Veio com direcionamento direto para benefício específico? | Benefício disponível? Sim · benefício aprovado e válido | Caminho principal | Meia-entrada já validada do público |
+| DEC-09 | Veio com direcionamento direto para benefício específico? | Benefício disponível? Um por público | Caminho principal | Estudante, Idoso, PCD, Professor, ID Jovem, Servidor e Aposentado |
 
 **Saídas (para onde se vai)**
 

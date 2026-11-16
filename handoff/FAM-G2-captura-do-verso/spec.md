@@ -49,16 +49,14 @@ Os mesmos da captura da frente: `aligning` (enquadrando), `aligned` (enquadrado)
 
 ## 6. Entradas
 
-| De | Gatilho |
-|---|---|
-| [FAM-G2 · Confirmação da frente](../FAM-G2-confirmacao-da-frente/spec.md) | Salvar e continuar |
+_Nenhuma._
 
 ## 7. Saídas
 
-| Para | Gatilho |
-|---|---|
-| [FAM-G2 · Confirmação da frente](../FAM-G2-confirmacao-da-frente/spec.md) | Voltar |
-| [FAM-G2 · Confirmação do verso](../FAM-G2-confirmacao-do-verso/spec.md) | Foto tirada |
+| Tela | Gatilho | Condição | Tipo |
+|---|---|---|---|
+| [FAM-G2-3 · FAM-G2 · Confirmação da frente do documento](../FAM-G2-confirmacao-da-frente/spec.md) | Voltar | — | Voltar |
+| [FAM-G2-5 · FAM-G2 · Confirmação do verso](../FAM-G2-confirmacao-do-verso/spec.md) | Foto tirada | — | Caminho principal |
 
 ## 8. Dados
 

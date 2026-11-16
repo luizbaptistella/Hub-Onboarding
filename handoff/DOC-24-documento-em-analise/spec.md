@@ -56,6 +56,9 @@ Gerado do mapa do hub (`handoff/flow.json`).
 | De | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
 | DOC-10 | Status · documento recebido | Documento aprovado | Caminho principal | — |
+| DOC-58 | CIN · confirmação do verso | Continuar | Caminho principal | Documento brasileiro aprovado |
+| DOC-61 | CNH · confirmação do verso | Continuar | Caminho principal | Documento brasileiro aprovado |
+| DOC-64 | RG · confirmação do verso | Continuar | Caminho principal | Documento brasileiro aprovado |
 
 **Saídas (para onde se vai)**
 

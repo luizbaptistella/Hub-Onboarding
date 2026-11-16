@@ -54,7 +54,7 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 
 | De | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
-| DEC-13 | Cadastro concluído? | Sim | Caminho principal | — |
+| DEC-11 | Solicitação aprovada? | Cadastro concluído? Sim | Caminho principal | — |
 
 **Saídas (para onde se vai)**
 

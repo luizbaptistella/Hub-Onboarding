@@ -32,17 +32,17 @@ Preparar a pessoa para fotografar o verso do documento. Documento: Carteira de I
 
 ## 4. Entradas (de onde se chega)
 
-| De | Gatilho | Condição | Tipo |
+| Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [DOC-49 · confirmação da frente](../DOC-49-cin-confirmacao-frente/spec.md) | Continuar | Frente aprovada, segue para o verso | Caminho principal |
-| [DOC-57 · câmera do verso](../DOC-57-cin-camera-verso/spec.md) | Voltar | — | Voltar |
+| [DOC-49 · CIN · confirmação da frente](../DOC-49-cin-confirmacao-frente/spec.md) | Continuar | Frente aprovada, segue para o verso | Caminho principal |
+| [DOC-57 · CIN · câmera do verso](../DOC-57-cin-camera-verso/spec.md) | Voltar | — | Voltar |
 
 ## 5. Saídas (para onde se vai)
 
-| Para | Gatilho | Condição | Tipo |
+| Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [DOC-49 · confirmação da frente](../DOC-49-cin-confirmacao-frente/spec.md) | Voltar no passo 1 | — | Voltar |
-| [DOC-57 · câmera do verso](../DOC-57-cin-camera-verso/spec.md) | Abrir câmera ou Pular | — | Caminho principal |
+| [DOC-49 · CIN · confirmação da frente](../DOC-49-cin-confirmacao-frente/spec.md) | Voltar no passo 1 | — | Voltar |
+| [DOC-57 · CIN · câmera do verso](../DOC-57-cin-camera-verso/spec.md) | Abrir câmera ou Pular | — | Caminho principal |
 
 ---
 [Índice geral](../INDEX.md) · [Fluxo completo](../INDEX.md#fluxo-completo) · [flow.json](../flow.json)

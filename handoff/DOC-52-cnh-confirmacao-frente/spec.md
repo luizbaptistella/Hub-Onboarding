@@ -31,17 +31,17 @@ Mostrar a foto da frente e permitir confirmar ou tirar outra. Confirmar segue pa
 
 ## 4. Entradas (de onde se chega)
 
-| De | Gatilho | Condição | Tipo |
+| Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [DOC-51 · câmera da frente](../DOC-51-cnh-camera-frente/spec.md) | Foto tirada | Captura automática ou Tirar foto | Caminho principal |
-| [DOC-59 · tutorial do verso](../DOC-59-cnh-tutorial-verso/spec.md) | Voltar no passo 1 | — | Voltar |
+| [DOC-51 · CNH · câmera da frente](../DOC-51-cnh-camera-frente/spec.md) | Foto tirada | Captura automática ou Tirar foto | Caminho principal |
+| [DOC-59 · CNH · tutorial do verso](../DOC-59-cnh-tutorial-verso/spec.md) | Voltar no passo 1 | — | Voltar |
 
 ## 5. Saídas (para onde se vai)
 
-| Para | Gatilho | Condição | Tipo |
+| Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [DOC-51 · câmera da frente](../DOC-51-cnh-camera-frente/spec.md) | Tirar outra foto ou Voltar | — | Caminho alternativo |
-| [DOC-59 · tutorial do verso](../DOC-59-cnh-tutorial-verso/spec.md) | Continuar | Frente aprovada, segue para o verso | Caminho principal |
+| [DOC-51 · CNH · câmera da frente](../DOC-51-cnh-camera-frente/spec.md) | Tirar outra foto ou Voltar | — | Caminho alternativo |
+| [DOC-59 · CNH · tutorial do verso](../DOC-59-cnh-tutorial-verso/spec.md) | Continuar | Frente aprovada, segue para o verso | Caminho principal |
 | [DOC-11 · Falha na validação do documento](../DOC-11-falha-validacao-documento/spec.md) | Validação do documento reprovada | CNH · documento não validado | Erro ou nova tentativa |
 | [DOC-12 · Sem conexão ao enviar o documento](../DOC-12-sem-conexao/spec.md) | Sem conexão ao enviar o documento | Erro de conexão no envio | Erro ou nova tentativa |
 | [DOC-13 · Tempo excedido ao enviar o documento](../DOC-13-tempo-excedido/spec.md) | Envio acima de 20 s | Sem resposta do servidor | Erro ou nova tentativa |

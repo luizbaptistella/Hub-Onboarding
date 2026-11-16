@@ -57,7 +57,9 @@ _Sem campos._
 
 | Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [CAD-08 · Status · dados recebidos](../CAD-08-status-dados-recebidos/spec.md) | 10 s ou Continuar agora | Usuário brasileiro ou estrangeiro | Automática (timer) |
+| [CAD-08 · Status · dados recebidos](../CAD-08-status-dados-recebidos/spec.md) | 10 s ou Continuar agora | — | Automática (timer) |
+| [CAD-08 · Status · dados recebidos](../CAD-08-status-dados-recebidos/spec.md) | 10 s ou Continuar agora | Usuário estrangeiro (aba Estrangeiro no cadastro) | Automática (timer) |
+| [CAD-10 · Criação de senha](../CAD-10-criacao-de-senha/spec.md) | Voltar | — | Voltar |
 
 ## 8. Saídas (para onde se vai)
 

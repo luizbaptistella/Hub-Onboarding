@@ -66,7 +66,8 @@ As ações sem destino que dependem de script (envio de formulário, timers) est
 
 | Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [BEN-01 · Tipo de ingresso](../BEN-01-tipo-de-ingresso/spec.md) | 10 s ou Continuar agora | Etapa 4 de 4 do Palmeiras (decisão do produto, 2026-11-12). A consulta do último benefício é a entrada (DEC-09) | Automática (timer) |
+| DEC-10 · Possui solicitação de benefício cadastrada? | Próxima etapa do tenant → Veio com direcionamento direto para benefício específico? Não | O cliente não indicou um benefício específico | Caminho principal |
+| DEC-22 · Benefício disponível? | Próxima etapa do tenant → Veio com direcionamento direto para benefício específico? Sim · direcionamento direto pela API | A API responde direto com benefit APPROVED quando o benefício já está aprovado e válido, sem abrir jornada nova | Caminho principal |
 
 ## 9. Dados
 

@@ -62,7 +62,7 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 
 | De | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
-| DEC-22 | Benefício disponível? | Não · sem benefício aprovado | Caminho alternativo | Segue para a escolha da categoria |
+| DEC-09 | Veio com direcionamento direto para benefício específico? | Benefício disponível? Não · sem benefício aprovado | Caminho alternativo | Segue para a escolha da categoria |
 | BEN-01 | Tipo de ingresso | Comprar meia-entrada | Caminho principal | Comprar inteira sai do módulo e termina o fluxo. Sem conector no Figma |
 | BEN-30 | Benefício expirado | Enviar novo comprovante | Caminho principal | Volta à escolha da categoria (o protótipo não guarda a categoria anterior) |
 | BEN-24 | Benefício reprovado | Tentar novamente | Voltar | Decisão do produto: volta à escolha da categoria |

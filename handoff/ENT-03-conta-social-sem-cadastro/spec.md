@@ -25,7 +25,7 @@ Avisar que o provedor (Google, Apple ou Microsoft) autenticou a pessoa, mas não
 |---|---|---|---|---|
 | `Button` | 2 | `<Button variant="primary" onClick={() => {}}>Criar cadastro</Button>` | children, variant | — |
 | `LegalFooter` | 1 | `<LegalFooter className="est-legal">© 2026 Ellena. Todos os direitos reservados.</LegalFooter>` | — | — |
-| `AppHeader` | 3 | `<AppHeader back={{ label: "Voltar", href: "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/ENT-01-login/telas/padrao/screen.html" }} title="Entrar com Google…` | title | — |
+| `AppHeader` | 3 | `<AppHeader back={{ label: "Voltar", href: "../ENT-01-login/telas/padrao/screen.html" }} title="Entrar com Google…` | title | — |
 | `ResultHero` | 3 | `<ResultHero tone="warning" icon="person_search" title="Não encontramos seu cadastro" description="Não há cadastro do Palmeiras ligado a esta conta do Google. Crie um cadastro ou entre com…` | description | No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe. |
 
 Peças fora do DS (só implementadas ou propostas para o DS):
@@ -58,7 +58,7 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 
 | De | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
-| DEC-08 | Login social concluído? | Não · conta sem cadastro | Caminho alternativo | Autenticou, mas não há cadastro ligado a essa conta |
+| ENT-01 | Login | Login social concluído? Não · conta sem cadastro | Caminho alternativo | Autenticou, mas não há cadastro ligado a essa conta |
 
 **Saídas (para onde se vai)**
 

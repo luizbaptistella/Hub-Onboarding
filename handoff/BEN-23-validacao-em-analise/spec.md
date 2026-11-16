@@ -64,16 +64,18 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 
 | De | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
-| DEC-18 | Análise concluída? | Ainda não, demorou mais de 20 s | Caminho alternativo | Fica em "Avaliando as informações preenchidas..." até o resultado aparecer ali; o resultado também vai por e-mail, SMS e webhook |
-| DEC-21 | Já possui uma análise em andamento? | Não | Caminho principal | Em análise após a captura |
-| DEC-21 | Já possui uma análise em andamento? | Sim | Caminho alternativo | Já existe validação em andamento |
-| DEC-24 | Benefício expirado? | Não | Caminho alternativo | Resposta da consulta: em análise |
+| BEN-22 | Status · dados recebidos | Análise concluída? Ainda não, demorou mais de 20 s | Caminho alternativo | Fica em "Avaliando as informações preenchidas..." até o resultado aparecer ali; o resultado também vai por e-mail, SMS e webhook |
+| DEC-20 | Enviado para análise? | Já possui uma análise em andamento? Não | Caminho principal | Em análise após a captura |
+| DEC-20 | Enviado para análise? | Já possui uma análise em andamento? Sim | Caminho alternativo | Já existe validação em andamento |
+| DEC-12 | Reprovada? | Benefício expirado? Não | Caminho alternativo | Resposta da consulta: em análise |
 
 **Saídas (para onde se vai)**
 
 | Para | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
-| DEC-19 | Aprovado? | Resultado pronto | Automática (timer) | Variante processando: o resultado aparece na própria tela |
+| BEN-24 | Benefício reprovado | Resultado pronto → Aprovado? Reprovada | Erro ou nova tentativa | Falha na validação do documento estudantil |
+| BEN-24 | Benefício reprovado | Resultado pronto → Aprovado? Dados não conferem | Erro ou nova tentativa | Divergência entre OCR, cadastro e formulário (padrão DOC-22). Mostra a lista de divergências |
+| DEC-20 | Enviado para análise? | Resultado pronto → Aprovado? Aprovada | Caminho principal | — |
 | AREA-01 | Meu cadastro | Entendi ou Continuar | Caminho principal | Sai para a área do cliente; o resultado chega por e-mail e SMS (proposta do hub: o Figma não desenha a saída) |
 | BEN-28 | Cadastro concluído | Resultado aprovado (espera na página) | Automática (timer) | Proposta do hub: a espera termina em Cadastro concluído. Simulação: ?res=aprovado |
 | BEN-24 | Benefício reprovado | Resultado reprovado (espera na página) | Erro ou nova tentativa | Proposta do hub: a espera termina nos motivos da reprovação. Simulação: ?res=reprovado |

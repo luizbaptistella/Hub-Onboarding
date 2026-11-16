@@ -1,0 +1,320 @@
+{
+ "screen": "FAM-15",
+ "ds": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU",
+ "markup": "handoff/FAM-15-codigo-do-contato-do-familiar/screen.html",
+ "instances": [
+  {
+   "id": 1,
+   "component": "AppHeader",
+   "ds": true,
+   "local": false,
+   "selector": "#otp-contato-familiar > header:nth-of-type(1)",
+   "note": "Forma no protótipo: Verificação (classe po-header-module).",
+   "dsProps": {
+    "back": {
+     "label": "Voltar"
+    },
+    "title": "Cadastro do familiar",
+    "language": false,
+    "help": true
+   },
+   "behavior": {
+    "navega para": "familiar-cadastro"
+   },
+   "inDs": true,
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/AppHeader/README.md",
+   "jsx": "<AppHeader back={{ label: \"Voltar\" }} title=\"Cadastro do familiar\" language={false} help />",
+   "states": [],
+   "propOptions": {
+    "language": {
+     "options": [
+      "pt-BR",
+      "es",
+      "en"
+     ],
+     "used": "false"
+    },
+    "showBack": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "showHelp": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "back": {
+       "label": "Voltar"
+      },
+      "title": "Cadastro do familiar",
+      "language": false,
+      "help": {}
+     }
+    }
+   ],
+   "ficha": null
+  },
+  {
+   "id": 2,
+   "component": "PageHeading",
+   "ds": true,
+   "local": false,
+   "selector": "#otp-contato-familiar > div:nth-of-type(2) > div:nth-of-type(1)",
+   "dsProps": {
+    "title": "Insira o código",
+    "subtitle": "Enviamos um código de 6 dígitos para o e-mail do familiar.",
+    "tone": "neutral",
+    "spaced": true
+   },
+   "inDs": true,
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/PageHeading/README.md",
+   "jsx": "<PageHeading title=\"Insira o código\" subtitle=\"Enviamos um código de 6 dígitos para o e-mail do familiar.\" tone=\"neutral\" spaced />",
+   "states": [],
+   "propOptions": {
+    "tone": {
+     "options": [
+      "brand",
+      "neutral"
+     ],
+     "used": "neutral"
+    },
+    "size": {
+     "options": [
+      "md",
+      "sm"
+     ],
+     "used": null
+    },
+    "focusOnMount": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "spaced": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": "true"
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "title": "Insira o código",
+      "subtitle": "Enviamos um código de 6 dígitos para o e-mail do familiar.",
+      "tone": "neutral",
+      "spaced": true
+     }
+    }
+   ],
+   "ficha": null
+  },
+  {
+   "id": 3,
+   "component": "ContactRow",
+   "ds": true,
+   "local": false,
+   "selector": "#otp-contato-familiar > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+   "parent": 2,
+   "dsProps": {
+    "channel": "email",
+    "value": "=maskEmail(email)",
+    "editLabel": ""
+   },
+   "inDs": true,
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/ContactRow/README.md",
+   "jsx": "<ContactRow channel=\"email\" value={maskEmail(email)} editLabel=\"\" />",
+   "states": [],
+   "propOptions": {
+    "channel": {
+     "options": [
+      "sms",
+      "email"
+     ],
+     "used": "email"
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "channel": "email",
+      "value": "joao****@email.com",
+      "editLabel": ""
+     }
+    }
+   ],
+   "ficha": null
+  },
+  {
+   "id": 4,
+   "component": "OTPInput",
+   "ds": true,
+   "local": false,
+   "selector": "#otp-contato-familiar > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1)",
+   "dsProps": {
+    "length": 6,
+    "state": "default"
+   },
+   "inDs": true,
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/OTPInput/README.md",
+   "jsx": "<OTPInput length={6} state=\"default\" />",
+   "states": [
+    "padrão",
+    "erro (\"Tentativas restantes: n/3\")",
+    "sucesso",
+    "bloqueado (`disabled`, 3 erros)"
+   ],
+   "propOptions": {
+    "state": {
+     "options": [
+      "default",
+      "success",
+      "error"
+     ],
+     "used": "default"
+    },
+    "hideLabel": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "disabled": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "length": 6,
+      "state": "default"
+     }
+    },
+    {
+     "label": "Erro",
+     "props": {
+      "length": 6,
+      "state": "error",
+      "error": "Tentativas restantes: 2/3"
+     }
+    },
+    {
+     "label": "Sucesso",
+     "props": {
+      "length": 6,
+      "state": "success"
+     }
+    },
+    {
+     "label": "Bloqueado",
+     "props": {
+      "length": 6,
+      "state": "default",
+      "disabled": true
+     }
+    }
+   ],
+   "ficha": null
+  },
+  {
+   "id": 5,
+   "component": "ResendPrompt",
+   "ds": true,
+   "local": false,
+   "selector": "#otp-contato-familiar > p:nth-of-type(1)",
+   "dsProps": {
+    "question": "Não recebeu o código?",
+    "actionLabel": "Reenviar código",
+    "cooldown": 30
+   },
+   "inDs": true,
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/ResendPrompt/README.md",
+   "jsx": "<ResendPrompt question=\"Não recebeu o código?\" actionLabel=\"Reenviar código\" cooldown={30} />",
+   "states": [
+    "padrão",
+    "em espera (\"Reenviar código em 0:ss\", 30 s)",
+    "desativado (código bloqueado)"
+   ],
+   "propOptions": {
+    "disabled": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "question": "Não recebeu o código?",
+      "actionLabel": "Reenviar código",
+      "cooldown": 30
+     }
+    },
+    {
+     "label": "Desativado",
+     "props": {
+      "question": "Não recebeu o código?",
+      "actionLabel": "Reenviar código",
+      "cooldown": 30,
+      "disabled": true
+     }
+    }
+   ],
+   "ficha": null
+  },
+  {
+   "id": 6,
+   "component": "LegalFooter",
+   "ds": true,
+   "local": false,
+   "selector": "#otp-contato-familiar > footer:nth-of-type(1)",
+   "dsProps": {
+    "children": "© 2026 Ellena. Todos os direitos reservados."
+   },
+   "inDs": true,
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/LegalFooter/README.md",
+   "jsx": "<LegalFooter>© 2026 Ellena. Todos os direitos reservados.</LegalFooter>",
+   "states": [],
+   "propOptions": {},
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "children": "© 2026 Ellena. Todos os direitos reservados."
+     }
+    }
+   ],
+   "ficha": null
+  }
+ ],
+ "onlyInVariants": [],
+ "conditional": [],
+ "localClasses": {
+  "otp-block": 1,
+  "otp-feedback": 1
+ }
+}

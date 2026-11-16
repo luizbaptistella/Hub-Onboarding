@@ -89,6 +89,7 @@ As ações sem destino que dependem de script (envio de formulário, timers) est
 | Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
 | [AREA-01 · Meu cadastro](../AREA-01-meu-cadastro/spec.md) | Ajuda e atendimento | — | Caminho alternativo |
+| [BEN-26 · Falha de sistema (tela genérica)](../BEN-26-erro-de-sistema/spec.md) | Reportar problema | Abre o chamado de ajuda | Caminho alternativo |
 
 ## 8. Saídas (para onde se vai)
 

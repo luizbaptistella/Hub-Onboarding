@@ -56,14 +56,15 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 
 | De | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
-| DEC-04 | Preencheu corretamente? | Sim | Caminho principal | CPF ou e-mail válido e senha preenchida |
-| DEC-08 | Login social concluído? | Sim | Caminho principal | Provedor autenticou e a conta tem cadastro |
+| ENT-01 | Login | Preencheu corretamente? Sim | Caminho principal | CPF ou e-mail válido e senha preenchida |
+| ENT-01 | Login | Login social concluído? Sim | Caminho principal | Provedor autenticou e a conta tem cadastro |
 
 **Saídas (para onde se vai)**
 
 | Para | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
-| DEC-05 | Credenciais aceitas? | Resposta do servidor | Automática (timer) | — |
+| AREA-01 | Meu cadastro | Resposta do servidor → Credenciais aceitas? Sim | Caminho principal | Credenciais aceitas |
+| ENT-01 | Login | Resposta do servidor → Credenciais aceitas? Não · credenciais inválidas | Erro ou nova tentativa | Aviso no topo e campos em vermelho |
 
 ## Pendências
 

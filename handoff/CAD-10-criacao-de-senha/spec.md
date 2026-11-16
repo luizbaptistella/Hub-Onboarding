@@ -83,7 +83,9 @@ Cada estado é uma variante da tela, na pasta [telas/](telas/), com o mesmo padr
 
 | Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [CAD-09 · Primeiro acesso](../CAD-09-primeiro-acesso-criar-senha/spec.md) | Continuar | — | Caminho principal |
+| [DOC-01 · Seleção de documento](../DOC-01-selecao-de-documento/spec.md) | Voltar | — | Voltar |
+| [DOC-02 · Seleção do documento · estrangeiro](../DOC-02-selecao-documento-estrangeiro/spec.md) | Voltar | — | Voltar |
+| [CAD-09 · Primeiro acesso · criar senha](../CAD-09-primeiro-acesso-criar-senha/spec.md) | Continuar | — | Caminho principal |
 
 ## 8. Saídas (para onde se vai)
 
@@ -91,7 +93,7 @@ Cada estado é uma variante da tela, na pasta [telas/](telas/), com o mesmo padr
 |---|---|---|---|
 | [DOC-01 · Seleção de documento](../DOC-01-selecao-de-documento/spec.md) | Confirmar (carregando concluído) | Usuário brasileiro · 4 requisitos, confirmação igual e sem bloqueio | Caminho principal |
 | [DOC-02 · Seleção do documento · estrangeiro](../DOC-02-selecao-documento-estrangeiro/spec.md) | Confirmar (carregando concluído) | Usuário estrangeiro · 4 requisitos, confirmação igual e sem bloqueio | Caminho principal |
-| [CAD-09 · Primeiro acesso](../CAD-09-primeiro-acesso-criar-senha/spec.md) | Voltar | — | Voltar |
+| [CAD-09 · Primeiro acesso · criar senha](../CAD-09-primeiro-acesso-criar-senha/spec.md) | Voltar | — | Voltar |
 
 ## 9. Dados
 

@@ -57,6 +57,15 @@ Gerado do mapa do hub (`handoff/flow.json`).
 | DOC-09 | CRNM · upload da frente e do verso | Sessão expirada no envio | Erro ou nova tentativa | Token de sessão inválido |
 | DOC-21 | DPRNM · upload da frente e do verso | Sessão expirada no envio (DPRNM) | Erro ou nova tentativa | Token de sessão inválido |
 | DOC-31 | RNE · upload da frente e do verso | Sessão expirada no envio (RNE) | Erro ou nova tentativa | Token de sessão inválido |
+| DOC-49 | CIN · confirmação da frente | Sessão expirada no envio | Erro ou nova tentativa | Token de sessão inválido (CIN) |
+| DOC-52 | CNH · confirmação da frente | Sessão expirada no envio | Erro ou nova tentativa | Token de sessão inválido (CNH) |
+| DOC-55 | RG · confirmação da frente | Sessão expirada no envio | Erro ou nova tentativa | Token de sessão inválido (RG) |
+| DOC-58 | CIN · confirmação do verso | Sessão expirada no envio | Erro ou nova tentativa | Token de sessão inválido |
+| DOC-65 | CIN · upload da frente e do verso | Sessão expirada no envio | Erro ou nova tentativa | Token de sessão inválido |
+| DOC-61 | CNH · confirmação do verso | Sessão expirada no envio | Erro ou nova tentativa | Token de sessão inválido |
+| DOC-66 | CNH · upload da frente e do verso | Sessão expirada no envio | Erro ou nova tentativa | Token de sessão inválido |
+| DOC-64 | RG · confirmação do verso | Sessão expirada no envio | Erro ou nova tentativa | Token de sessão inválido |
+| DOC-67 | RG · upload da frente e do verso | Sessão expirada no envio | Erro ou nova tentativa | Token de sessão inválido |
 
 **Saídas (para onde se vai)**
 

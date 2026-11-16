@@ -56,13 +56,16 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 
 | De | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
-| DEC-16 | Rodou com sucesso? | Sim | Caminho principal | — |
+| BEN-07 | ID Jovem · código de validação | Rodou com sucesso? Sim | Caminho principal | — |
+| BEN-18 | Conferir a foto | Rodou com sucesso? Sim | Caminho principal | — |
+| BEN-21 | Conferir o arquivo enviado | Rodou com sucesso? Sim | Caminho principal | — |
 
 **Saídas (para onde se vai)**
 
 | Para | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
-| DEC-18 | Análise concluída? | Resposta do servidor | Automática (timer) | — |
+| DEC-19 | Aprovado? | Resposta do servidor → Análise concluída? Sim | Caminho principal | — |
+| BEN-23 | Validação em análise | Resposta do servidor → Análise concluída? Ainda não, demorou mais de 20 s | Caminho alternativo | Fica em "Avaliando as informações preenchidas..." até o resultado aparecer ali; o resultado também vai por e-mail, SMS e webhook |
 
 ## Pendências
 

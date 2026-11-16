@@ -64,16 +64,14 @@ As ações sem destino que dependem de script (envio de formulário, timers) est
 
 | Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [FAM-G2 · Captura do verso do documento do familiar](../FAM-G2-captura-do-verso/spec.md) | Foto tirada | RG ou CNH | Caminho principal |
-| [FAM-G2 · CIN · captura do verso do familiar](../FAM-G2-cin-captura-verso/spec.md) | Foto tirada | CIN | Caminho principal |
+| [FAM-G2-4 · FAM-G2 · Captura do verso do documento do familiar](../FAM-G2-captura-do-verso/spec.md) | Foto tirada | — | Caminho principal |
+| [FAM-G2-CIN-3 · FAM-G2 · CIN · captura do verso do familiar](../FAM-G2-cin-captura-verso/spec.md) | Foto tirada | Confirmação do verso | Caminho principal |
 
 ## 8. Saídas (para onde se vai)
 
 | Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| Próxima etapa do FAM-G2: captura facial do familiar (a desenhar) | Salvar e continuar | — | Caminho principal |
-| [FAM-G2 · Captura do verso do documento do familiar](../FAM-G2-captura-do-verso/spec.md) | Tirar outra foto ou Voltar | RG ou CNH | Caminho alternativo |
-| [FAM-G2 · CIN · captura do verso do familiar](../FAM-G2-cin-captura-verso/spec.md) | Tirar outra foto ou Voltar | CIN | Caminho alternativo |
+| [FAM-G2-1 · FAM-G2 · Captura facial do familiar (BIO-01)](../FAM-G2-1-captura-facial-do-familiar/spec.md) | Salvar e continuar | Documento antes da facial; reutiliza BIO-01 sem mudanças | Caminho principal |
 
 ## 9. Dados
 

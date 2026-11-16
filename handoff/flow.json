@@ -111,7 +111,7 @@
      "figma": "2643:35845"
     }
    ],
-   "inputs": 5,
+   "inputs": 6,
    "outputs": 6
   },
   {
@@ -551,7 +551,7 @@
      "figma": null
     }
    ],
-   "inputs": 2,
+   "inputs": 3,
    "outputs": 2
   },
   {
@@ -660,7 +660,7 @@
     }
    ],
    "inputs": 5,
-   "outputs": 1
+   "outputs": 2
   },
   {
    "code": "BEN-21",
@@ -746,7 +746,7 @@
      "figma": "2643:31677"
     }
    ],
-   "inputs": 3,
+   "inputs": 4,
    "outputs": 4
   },
   {
@@ -792,8 +792,8 @@
      "file": "handoff/BEN-24-reprovado/telas/divergencias/screen.html"
     }
    ],
-   "inputs": 4,
-   "outputs": 4
+   "inputs": 5,
+   "outputs": 5
   },
   {
    "code": "BEN-25",
@@ -1918,7 +1918,7 @@
      "file": "handoff/CAD-09-primeiro-acesso-criar-senha/screen.html"
     }
    ],
-   "components": null,
+   "components": "handoff/CAD-09-primeiro-acesso-criar-senha/components.json",
    "spec": "handoff/CAD-09-primeiro-acesso-criar-senha/spec.md",
    "inputs": 3,
    "outputs": 2
@@ -1982,7 +1982,7 @@
      "figma": "1676:35023"
     }
    ],
-   "components": null,
+   "components": "handoff/CAD-10-criacao-de-senha/components.json",
    "spec": "handoff/CAD-10-criacao-de-senha/spec.md",
    "inputs": 3,
    "outputs": 3
@@ -4230,7 +4230,8 @@
    ],
    "spec": "handoff/FAM-15-codigo-do-contato-do-familiar/spec.md",
    "inputs": 1,
-   "outputs": 3
+   "outputs": 3,
+   "components": "handoff/FAM-15-codigo-do-contato-do-familiar/components.json"
   },
   {
    "code": "FAM-18",
@@ -4250,7 +4251,8 @@
    ],
    "spec": "handoff/FAM-18-convite-indisponivel/spec.md",
    "inputs": 1,
-   "outputs": 1
+   "outputs": 1,
+   "components": "handoff/FAM-18-convite-indisponivel/components.json"
   },
   {
    "code": "FAM-19",
@@ -4270,7 +4272,8 @@
    ],
    "spec": "handoff/FAM-19-cancelar-convite/spec.md",
    "inputs": 1,
-   "outputs": 2
+   "outputs": 2,
+   "components": "handoff/FAM-19-cancelar-convite/components.json"
   },
   {
    "code": "FAM-G2-1",
@@ -4280,7 +4283,7 @@
    "row": 4,
    "type": "screen",
    "status": "desenhada",
-   "folder": "BIO-01-tutorial-da-captura",
+   "folder": "FAM-G2-1-captura-facial-do-familiar",
    "variants": [
     {
      "id": "liv-tutorial--permissao",
@@ -4307,8 +4310,8 @@
      "figma": "1774:46375"
     }
    ],
-   "components": "handoff/BIO-01-tutorial-da-captura/components.json",
-   "spec": "handoff/BIO-01-tutorial-da-captura/spec.md",
+   "components": "handoff/FAM-G2-1-captura-facial-do-familiar/components.json",
+   "spec": "handoff/FAM-G2-1-captura-facial-do-familiar/spec.md",
    "inputs": 1,
    "outputs": 0,
    "figma": "1774:46320",
@@ -4332,7 +4335,8 @@
    ],
    "spec": "handoff/FAM-G2-captura-do-documento/spec.md",
    "inputs": 0,
-   "outputs": 1
+   "outputs": 1,
+   "components": "handoff/FAM-G2-captura-do-documento/components.json"
   },
   {
    "code": "FAM-G2-3",
@@ -4352,7 +4356,8 @@
    ],
    "spec": "handoff/FAM-G2-confirmacao-da-frente/spec.md",
    "inputs": 4,
-   "outputs": 2
+   "outputs": 2,
+   "components": "handoff/FAM-G2-confirmacao-da-frente/components.json"
   },
   {
    "code": "FAM-G2-4",
@@ -4372,7 +4377,8 @@
    ],
    "spec": "handoff/FAM-G2-captura-do-verso/spec.md",
    "inputs": 0,
-   "outputs": 2
+   "outputs": 2,
+   "components": "handoff/FAM-G2-captura-do-verso/components.json"
   },
   {
    "code": "FAM-G2-5",
@@ -4392,7 +4398,8 @@
    ],
    "spec": "handoff/FAM-G2-confirmacao-do-verso/spec.md",
    "inputs": 2,
-   "outputs": 1
+   "outputs": 1,
+   "components": "handoff/FAM-G2-confirmacao-do-verso/components.json"
   },
   {
    "code": "FAM-G2-0",
@@ -4417,7 +4424,8 @@
    ],
    "spec": "handoff/FAM-G2-selecao-do-documento/spec.md",
    "inputs": 3,
-   "outputs": 3
+   "outputs": 3,
+   "components": "handoff/FAM-G2-selecao-do-documento/components.json"
   },
   {
    "code": "FAM-G2-CIN-1",
@@ -4437,7 +4445,8 @@
    ],
    "spec": "handoff/FAM-G2-cin-tutorial-frente/spec.md",
    "inputs": 2,
-   "outputs": 2
+   "outputs": 2,
+   "components": "handoff/FAM-G2-cin-tutorial-frente/components.json"
   },
   {
    "code": "FAM-G2-CIN-2",
@@ -4457,7 +4466,8 @@
    ],
    "spec": "handoff/FAM-G2-cin-captura-frente/spec.md",
    "inputs": 2,
-   "outputs": 2
+   "outputs": 2,
+   "components": "handoff/FAM-G2-cin-captura-frente/components.json"
   },
   {
    "code": "FAM-G2-CIN-3",
@@ -4477,7 +4487,8 @@
    ],
    "spec": "handoff/FAM-G2-cin-captura-verso/spec.md",
    "inputs": 1,
-   "outputs": 2
+   "outputs": 2,
+   "components": "handoff/FAM-G2-cin-captura-verso/components.json"
   },
   {
    "code": "FAM-20",
@@ -4497,7 +4508,8 @@
    ],
    "spec": "handoff/FAM-20-erro-ao-carregar-familiares/spec.md",
    "inputs": 1,
-   "outputs": 1
+   "outputs": 1,
+   "components": "handoff/FAM-20-erro-ao-carregar-familiares/components.json"
   },
   {
    "code": "DOC-47",

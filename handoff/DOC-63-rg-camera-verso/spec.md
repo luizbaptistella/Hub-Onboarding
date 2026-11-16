@@ -35,18 +35,18 @@ Capturar o verso do documento. A captura é automática quando o documento está
 
 ## 4. Entradas (de onde se chega)
 
-| De | Gatilho | Condição | Tipo |
+| Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [DOC-62 · tutorial do verso](../DOC-62-rg-tutorial-verso/spec.md) | Abrir câmera ou Pular | — | Caminho principal |
-| [DOC-64 · confirmação do verso](../DOC-64-rg-confirmacao-verso/spec.md) | Tirar outra foto ou Voltar | — | Caminho alternativo |
+| [DOC-62 · RG · tutorial do verso](../DOC-62-rg-tutorial-verso/spec.md) | Abrir câmera ou Pular | — | Caminho principal |
+| [DOC-64 · RG · confirmação do verso](../DOC-64-rg-confirmacao-verso/spec.md) | Tirar outra foto ou Voltar | — | Caminho alternativo |
 
 ## 5. Saídas (para onde se vai)
 
-| Para | Gatilho | Condição | Tipo |
+| Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [DOC-62 · tutorial do verso](../DOC-62-rg-tutorial-verso/spec.md) | Voltar | — | Voltar |
+| [DOC-62 · RG · tutorial do verso](../DOC-62-rg-tutorial-verso/spec.md) | Voltar | — | Voltar |
 | [DOC-01 · Seleção de documento](../DOC-01-selecao-de-documento/spec.md) | Voltar para a seleção | Sem acesso à câmera ou câmera indisponível | Caminho alternativo |
-| [DOC-64 · confirmação do verso](../DOC-64-rg-confirmacao-verso/spec.md) | Foto tirada | Captura automática ou Tirar foto | Caminho principal |
+| [DOC-64 · RG · confirmação do verso](../DOC-64-rg-confirmacao-verso/spec.md) | Foto tirada | Captura automática ou Tirar foto | Caminho principal |
 
 ---
 [Índice geral](../INDEX.md) · [Fluxo completo](../INDEX.md#fluxo-completo) · [flow.json](../flow.json)

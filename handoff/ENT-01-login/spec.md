@@ -25,7 +25,7 @@ Entrar com CPF ou e-mail e senha, recuperar a senha ou começar um cadastro novo
 |---|---|---|---|---|
 | `AppHeader` | 1 | `<AppHeader back={false} title="Login" language={{ defaultValue: "pt-BR" }} help={false} />` | — | — |
 | `PageHeading` | 1 | `<PageHeading title="Faça seu login" subtitle="Faça seu login para começar ou cadastre-se." tone="brand" />` | — | No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe. |
-| `TextLink` | 1 | `<TextLink variant="standalone" href="file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/REC-01-recuperar-senha/telas/celular-vazio/screen.html">Esqueceu sua sen…` | — | — |
+| `TextLink` | 1 | `<TextLink variant="standalone" href="../REC-01-recuperar-senha/telas/celular-vazio/screen.html">Esqueceu sua sen…` | — | — |
 | `Button` | 2 | `<Button variant="primary" type="submit">Entrar</Button>` | children, type, variant | — |
 | `LegalFooter` | 1 | `<LegalFooter className="est-legal">© 2026 Ellena. Todos os direitos reservados.</LegalFooter>` | — | — |
 | `TextField` | 12 | `<TextField label="Número do seu CPF ou E-Mail" name="identificador" placeholder="000.000.000-00" autoComplete="username" inputMode="text" value="" onChange={() => {}} />` | autoComplete, className, error, inputMode, label, name, placeholder, preset, value | — |
@@ -81,8 +81,8 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 | DOC-25 | Bloqueio por tentativas no documento | Sair e continuar depois | Sair do fluxo | Dados e documentos enviados ficam salvos |
 | FAM-18 | Convite indisponível (expirado, cancelado ou já usado) | Entrar na minha conta | Caminho principal | — |
 | ENT-00 | Splash | Cerca de 2 s | Automática (timer) | Ao abrir o app |
-| DEC-04 | Preencheu corretamente? | Não · erro no campo | Erro ou nova tentativa | CPF ou e-mail malformado, ou senha vazia |
-| DEC-05 | Credenciais aceitas? | Não · credenciais inválidas | Erro ou nova tentativa | Aviso no topo e campos em vermelho |
+| ENT-01 | Login | Preencheu corretamente? Não · erro no campo | Erro ou nova tentativa | CPF ou e-mail malformado, ou senha vazia |
+| ENT-02 | Carregando login | Credenciais aceitas? Não · credenciais inválidas | Erro ou nova tentativa | Aviso no topo e campos em vermelho |
 | ENT-03 | Login social · conta sem cadastro | Entrar com CPF ou e-mail, ou Voltar | Caminho alternativo | — |
 | ENT-04 | Login social · erro do provedor | Tentar novamente ou Voltar | Erro ou nova tentativa | — |
 | REC-01 | Recuperar senha | Voltar | Voltar | — |
@@ -96,10 +96,13 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 
 | Para | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
-| DEC-04 | Preencheu corretamente? | Entrar | Caminho principal | — |
+| ENT-02 | Carregando login | Entrar → Preencheu corretamente? Sim | Caminho principal | CPF ou e-mail válido e senha preenchida |
+| ENT-01 | Login | Entrar → Preencheu corretamente? Não · erro no campo | Erro ou nova tentativa | CPF ou e-mail malformado, ou senha vazia |
 | CAD-01 | Cadastro · Dados pessoais | Criar cadastro | Caminho principal | — |
 | REC-01 | Recuperar senha | Esqueceu sua senha? | Caminho alternativo | — |
-| DEC-08 | Login social concluído? | Entrar com Google, Apple ou Microsoft | Caminho alternativo | Abre o login do provedor (tela externa) |
+| ENT-02 | Carregando login | Entrar com Google, Apple ou Microsoft → Login social concluído? Sim | Caminho principal | Provedor autenticou e a conta tem cadastro |
+| ENT-03 | Login social · conta sem cadastro | Entrar com Google, Apple ou Microsoft → Login social concluído? Não · conta sem cadastro | Caminho alternativo | Autenticou, mas não há cadastro ligado a essa conta |
+| ENT-04 | Login social · erro do provedor | Entrar com Google, Apple ou Microsoft → Login social concluído? Não · cancelado ou erro do provedor | Erro ou nova tentativa | Pessoa cancelou ou o serviço não respondeu |
 
 ## Pendências
 

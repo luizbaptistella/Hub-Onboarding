@@ -23,7 +23,7 @@ Criar a nova senha depois do código validado, com os requisitos visíveis e a c
 
 | Componente | Instâncias | JSX (exemplo) | Varia entre variantes | Observação |
 |---|---|---|---|---|
-| `AppHeader` | 1 | `<AppHeader back={{ label: "Voltar", href: "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/ENT-01-login/telas/padrao/screen.html" }} title="Nova Senha" langu…` | — | — |
+| `AppHeader` | 1 | `<AppHeader back={{ label: "Voltar", href: "../ENT-01-login/telas/padrao/screen.html" }} title="Nova Senha" langu…` | — | — |
 | `PageHeading` | 1 | `<PageHeading title="Crie sua nova senha" subtitle="Sua nova senha deve ter pelo menos 8 caracteres." tone="neutral" />` | — | No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe. |
 | `Button` | 1 | `<Button variant="primary" onClick={() => {}}>Salvar senha</Button>` | — | — |
 | `LegalFooter` | 1 | `<LegalFooter className="est-legal">© 2026 Ellena. Todos os direitos reservados.</LegalFooter>` | — | — |
@@ -64,8 +64,8 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 
 | De | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
-| DEC-06 | Código SMS correto? | Sim | Caminho principal | Código correto e dentro da validade |
-| DEC-07 | Código e-mail correto? | Sim | Caminho principal | Código correto e dentro da validade |
+| REC-02 | Código por SMS (recuperação) | Código SMS correto? Sim | Caminho principal | Código correto e dentro da validade |
+| REC-04 | Código por e-mail (recuperação) | Código e-mail correto? Sim | Caminho principal | Código correto e dentro da validade |
 
 **Saídas (para onde se vai)**
 

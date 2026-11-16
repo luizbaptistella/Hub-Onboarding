@@ -94,9 +94,10 @@ As ações sem destino que dependem de script (envio de formulário, timers) est
 
 | Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [ENT-01 · Login](../ENT-01-login/spec.md) | Criar cadastro | — | Caminho principal |
 | [CAD-02 · Código por SMS](../CAD-02-codigo-por-sms/spec.md) | Voltar | — | Voltar |
 | [FAM-16 · Convite · entrada pelo link (sem conta)](../FAM-16-convite-entrada-pelo-link-sem-conta/spec.md) | Continuar | CPF igual ao do convite; reaproveita os dados pessoais | Caminho principal |
+| [ENT-01 · Login](../ENT-01-login/spec.md) | Criar cadastro | — | Caminho principal |
+| [ENT-03 · Login social · conta sem cadastro](../ENT-03-conta-social-sem-cadastro/spec.md) | Criar cadastro | — | Caminho principal |
 
 ## 8. Saídas (para onde se vai)
 

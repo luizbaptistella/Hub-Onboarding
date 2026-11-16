@@ -76,7 +76,7 @@ As ações sem destino que dependem de script (envio de formulário, timers) est
 |---|---|---|---|
 | [CAD-01 · Cadastro · Dados pessoais](../CAD-01-cadastro-dados-pessoais/spec.md) | Continuar | CPF igual ao do convite; reaproveita os dados pessoais | Caminho principal |
 | [ENT-01 · Login](../ENT-01-login/spec.md) | Já tenho conta | — | Caminho alternativo |
-| [FAM-18 · Convite indisponível](../FAM-18-convite-indisponivel/spec.md) | Link expirado, cancelado ou já usado | Servidor responde 410 ou 409 (spec §8.3) | Erro ou nova tentativa |
+| [FAM-18 · Convite indisponível (expirado, cancelado ou já usado)](../FAM-18-convite-indisponivel/spec.md) | Link expirado, cancelado ou já usado | Servidor responde 410 ou 409 (spec §8.3) | Erro ou nova tentativa |
 
 ## 9. Dados
 

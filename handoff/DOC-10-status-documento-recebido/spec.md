@@ -66,6 +66,9 @@ Gerado do mapa do hub (`handoff/flow.json`).
 | DOC-31 | RNE · upload da frente e do verso | Enviar documento | Caminho principal | Frente e verso escolhidos e código lido do verso |
 | DOC-38 | Cédula · confirmação do verso | Continuar | Caminho principal | — |
 | DOC-44 | Passaporte · confirmação do código | Continuar | Caminho principal | — |
+| DOC-65 | CIN · upload da frente e do verso | Enviar documento | Caminho principal | Frente e verso escolhidos |
+| DOC-66 | CNH · upload da frente e do verso | Enviar documento | Caminho principal | Frente e verso escolhidos |
+| DOC-67 | RG · upload da frente e do verso | Enviar documento | Caminho principal | Frente e verso escolhidos |
 
 **Saídas (para onde se vai)**
 

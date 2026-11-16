@@ -64,7 +64,7 @@ _Sem campos._
 
 | Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [FAM-17 · Área do convidado · Meus familiares e Sou familiar de](../FAM-17-area-do-convidado-meus-familiares-e-sou-familiar-de/spec.md) | Tentar novamente | Sucesso: lista carregada | Caminho principal |
+| [FAM-17 · Área do convidado · Meus familiares e Sou familiar de](../FAM-17-area-do-convidado-meus-familiares-e-sou-familiar-de/spec.md) | Tentar novamente | — | Caminho alternativo |
 
 ## 9. Dados
 

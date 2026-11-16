@@ -59,16 +59,13 @@ Os estados `aligning`, `aligned` e `capturing` vêm do `CameraCapture`. Os estad
 
 ## 6. Entradas
 
-| De | Gatilho |
-|---|---|
-| Sem entrada no fluxo atual: a captura genérica fica para RG e CNH (a desenhar). A CIN usa FAM-G2 · CIN · captura da frente | — |
+_Nenhuma._
 
 ## 7. Saídas
 
-| Para | Gatilho |
-|---|---|
-| FAM-G2 · Tutorial da captura do familiar | Voltar |
-| Confirmação da frente (a desenhar) | Foto tirada |
+| Tela | Gatilho | Condição | Tipo |
+|---|---|---|---|
+| [FAM-G2-3 · FAM-G2 · Confirmação da frente do documento](../FAM-G2-confirmacao-da-frente/spec.md) | Foto tirada | — | Caminho principal |
 
 ## 8. Dados
 

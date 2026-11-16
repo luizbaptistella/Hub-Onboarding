@@ -32,17 +32,17 @@ Preparar a pessoa para fotografar o verso do documento. Documento: Carteira Naci
 
 ## 4. Entradas (de onde se chega)
 
-| De | Gatilho | Condição | Tipo |
+| Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [DOC-52 · confirmação da frente](../DOC-52-cnh-confirmacao-frente/spec.md) | Continuar | Frente aprovada, segue para o verso | Caminho principal |
-| [DOC-60 · câmera do verso](../DOC-60-cnh-camera-verso/spec.md) | Voltar | — | Voltar |
+| [DOC-52 · CNH · confirmação da frente](../DOC-52-cnh-confirmacao-frente/spec.md) | Continuar | Frente aprovada, segue para o verso | Caminho principal |
+| [DOC-60 · CNH · câmera do verso](../DOC-60-cnh-camera-verso/spec.md) | Voltar | — | Voltar |
 
 ## 5. Saídas (para onde se vai)
 
-| Para | Gatilho | Condição | Tipo |
+| Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [DOC-52 · confirmação da frente](../DOC-52-cnh-confirmacao-frente/spec.md) | Voltar no passo 1 | — | Voltar |
-| [DOC-60 · câmera do verso](../DOC-60-cnh-camera-verso/spec.md) | Abrir câmera ou Pular | — | Caminho principal |
+| [DOC-52 · CNH · confirmação da frente](../DOC-52-cnh-confirmacao-frente/spec.md) | Voltar no passo 1 | — | Voltar |
+| [DOC-60 · CNH · câmera do verso](../DOC-60-cnh-camera-verso/spec.md) | Abrir câmera ou Pular | — | Caminho principal |
 
 ---
 [Índice geral](../INDEX.md) · [Fluxo completo](../INDEX.md#fluxo-completo) · [flow.json](../flow.json)

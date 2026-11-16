@@ -69,6 +69,12 @@ Gerado do mapa do hub (`handoff/flow.json`).
 | De | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
 | DOC-10 | Status · documento recebido | Validação do documento reprovada | Erro ou nova tentativa | — |
+| DOC-49 | CIN · confirmação da frente | Validação do documento reprovada | Erro ou nova tentativa | CIN · documento não validado |
+| DOC-52 | CNH · confirmação da frente | Validação do documento reprovada | Erro ou nova tentativa | CNH · documento não validado |
+| DOC-55 | RG · confirmação da frente | Validação do documento reprovada | Erro ou nova tentativa | RG · documento não validado |
+| DOC-58 | CIN · confirmação do verso | Validação do documento reprovada | Erro ou nova tentativa | CIN · verso não validado |
+| DOC-61 | CNH · confirmação do verso | Validação do documento reprovada | Erro ou nova tentativa | CNH · verso não validado |
+| DOC-64 | RG · confirmação do verso | Validação do documento reprovada | Erro ou nova tentativa | RG · verso não validado |
 
 **Saídas (para onde se vai)**
 
@@ -78,6 +84,7 @@ Gerado do mapa do hub (`handoff/flow.json`).
 | DOC-25 | Bloqueio por tentativas no documento | Terceira validação reprovada | Erro ou nova tentativa | Três tentativas esgotadas |
 | DOC-21 | DPRNM · upload da frente e do verso | Tentar novamente | Caminho alternativo | Envio do DPRNM |
 | DOC-31 | RNE · upload da frente e do verso | Tentar novamente | Caminho alternativo | Envio do RNE |
+| DOC-01 | Seleção de documento | Tentar novamente | Caminho alternativo | Brasileiro |
 
 ## Pendências
 

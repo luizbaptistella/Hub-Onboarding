@@ -63,14 +63,17 @@ As ações sem destino que dependem de script (envio de formulário, timers) est
 
 | Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [FAM-G2 · Captura da frente do documento do familiar](../FAM-G2-captura-do-documento/spec.md) | Foto tirada | — | Caminho principal |
+| [FAM-G2-2 · FAM-G2 · Captura da frente do documento do familiar](../FAM-G2-captura-do-documento/spec.md) | Foto tirada | — | Caminho principal |
+| [FAM-G2-4 · FAM-G2 · Captura do verso do documento do familiar](../FAM-G2-captura-do-verso/spec.md) | Voltar | — | Voltar |
+| [FAM-G2-CIN-2 · FAM-G2 · CIN · captura da frente do familiar](../FAM-G2-cin-captura-frente/spec.md) | Foto tirada | Confirmação da frente | Caminho principal |
+| [FAM-G2-CIN-3 · FAM-G2 · CIN · captura do verso do familiar](../FAM-G2-cin-captura-verso/spec.md) | Voltar | — | Voltar |
 
 ## 8. Saídas (para onde se vai)
 
 | Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [FAM-G2 · CIN · captura do verso](../FAM-G2-cin-captura-verso/spec.md) | Salvar e continuar | CIN | Caminho principal |
-| [FAM-G2 · CIN · captura da frente](../FAM-G2-cin-captura-frente/spec.md) | Tirar outra foto | — | Caminho alternativo |
+| [FAM-G2-CIN-2 · FAM-G2 · CIN · captura da frente do familiar](../FAM-G2-cin-captura-frente/spec.md) | Tirar outra foto | — | Caminho alternativo |
+| [FAM-G2-CIN-3 · FAM-G2 · CIN · captura do verso do familiar](../FAM-G2-cin-captura-verso/spec.md) | Salvar e continuar | CIN: captura do verso | Caminho principal |
 
 ## 9. Dados
 

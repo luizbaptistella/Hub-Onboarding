@@ -1,0 +1,316 @@
+{
+ "screen": "FAM-G2-3",
+ "ds": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU",
+ "markup": "handoff/FAM-G2-confirmacao-da-frente/screen.html",
+ "instances": [
+  {
+   "id": 1,
+   "component": "AppHeader",
+   "ds": true,
+   "local": false,
+   "selector": "#fam-g2-confirmacao-frente > header:nth-of-type(1)",
+   "note": "Forma no protótipo: Verificação (classe po-header-module).",
+   "dsProps": {
+    "back": {
+     "label": "Voltar"
+    },
+    "title": "Captura do documento",
+    "language": false,
+    "help": true
+   },
+   "inDs": true,
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/AppHeader/README.md",
+   "jsx": "<AppHeader back={{ label: \"Voltar\" }} title=\"Captura do documento\" language={false} help />",
+   "states": [],
+   "propOptions": {
+    "language": {
+     "options": [
+      "pt-BR",
+      "es",
+      "en"
+     ],
+     "used": "false"
+    },
+    "showBack": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "showHelp": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "back": {
+       "label": "Voltar"
+      },
+      "title": "Captura do documento",
+      "language": false,
+      "help": {}
+     }
+    }
+   ],
+   "ficha": null
+  },
+  {
+   "id": 2,
+   "component": "Image",
+   "ds": true,
+   "local": false,
+   "selector": "#fam-g2-confirmacao-frente > div:nth-of-type(2) > div:nth-of-type(1)",
+   "dsProps": {
+    "alt": "Foto da frente do documento de Ana Paula",
+    "rounded": true,
+    "height": 320,
+    "src": "=fotoCapturada"
+   },
+   "inDs": true,
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Image/README.md",
+   "jsx": "<Image alt=\"Foto da frente do documento de Ana Paula\" rounded height={320} src={fotoCapturada} />",
+   "states": [],
+   "propOptions": {
+    "fit": {
+     "options": [
+      "cover",
+      "contain"
+     ],
+     "used": null
+    },
+    "rounded": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": "true"
+    },
+    "loading": {
+     "options": [
+      "lazy",
+      "eager"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "alt": "Foto da frente do documento de Ana Paula",
+      "rounded": true,
+      "height": 320
+     }
+    }
+   ],
+   "ficha": null
+  },
+  {
+   "id": 3,
+   "component": "PageHeading",
+   "ds": true,
+   "local": false,
+   "selector": "#fam-g2-confirmacao-frente > div:nth-of-type(2) > div:nth-of-type(2)",
+   "dsProps": {
+    "title": "Confira se a frente do documento está legível.",
+    "subtitle": "Veja se as informações estão nítidas e se o documento aparece inteiro na foto.",
+    "tone": "neutral",
+    "spaced": true
+   },
+   "inDs": true,
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/PageHeading/README.md",
+   "jsx": "<PageHeading title=\"Confira se a frente do documento está legível.\" subtitle=\"Veja se as informações estão nítidas e se o documento aparece inteiro na foto.\" tone=\"neutral\" spaced />",
+   "states": [],
+   "propOptions": {
+    "tone": {
+     "options": [
+      "brand",
+      "neutral"
+     ],
+     "used": "neutral"
+    },
+    "size": {
+     "options": [
+      "md",
+      "sm"
+     ],
+     "used": null
+    },
+    "focusOnMount": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "spaced": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": "true"
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "title": "Confira se a frente do documento está legível.",
+      "subtitle": "Veja se as informações estão nítidas e se o documento aparece inteiro na foto.",
+      "tone": "neutral",
+      "spaced": true
+     }
+    }
+   ],
+   "ficha": null
+  },
+  {
+   "id": 4,
+   "component": "Button",
+   "ds": true,
+   "local": false,
+   "selector": "#fam-g2-confirmacao-frente > div:nth-of-type(2) > div:nth-of-type(3) > button:nth-of-type(1)",
+   "dsProps": {
+    "variant": "primary",
+    "fullWidth": true,
+    "children": "Salvar e continuar",
+    "iconEnd": "arrow_forward"
+   },
+   "inDs": true,
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Button/README.md",
+   "jsx": "<Button variant=\"primary\" fullWidth iconEnd=\"arrow_forward\">Salvar e continuar</Button>",
+   "states": [],
+   "propOptions": {
+    "variant": {
+     "options": [
+      "primary",
+      "secondary",
+      "tertiary",
+      "accent",
+      "danger"
+     ],
+     "used": "primary"
+    },
+    "size": {
+     "options": [
+      "md",
+      "sm"
+     ],
+     "used": null
+    },
+    "fullWidth": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": "true"
+    },
+    "disabled": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "loading": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "variant": "primary",
+      "fullWidth": true,
+      "children": "Salvar e continuar",
+      "iconEnd": "arrow_forward"
+     }
+    }
+   ],
+   "ficha": null
+  },
+  {
+   "id": 5,
+   "component": "Button",
+   "ds": true,
+   "local": false,
+   "selector": "#fam-g2-confirmacao-frente > div:nth-of-type(2) > div:nth-of-type(3) > button:nth-of-type(2)",
+   "dsProps": {
+    "variant": "secondary",
+    "fullWidth": true,
+    "children": "Tirar outra foto",
+    "iconEnd": "photo_camera"
+   },
+   "inDs": true,
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/Button/README.md",
+   "jsx": "<Button variant=\"secondary\" fullWidth iconEnd=\"photo_camera\">Tirar outra foto</Button>",
+   "states": [],
+   "propOptions": {
+    "variant": {
+     "options": [
+      "primary",
+      "secondary",
+      "tertiary",
+      "accent",
+      "danger"
+     ],
+     "used": "secondary"
+    },
+    "size": {
+     "options": [
+      "md",
+      "sm"
+     ],
+     "used": null
+    },
+    "fullWidth": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": "true"
+    },
+    "disabled": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "loading": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "variant": "secondary",
+      "fullWidth": true,
+      "children": "Tirar outra foto",
+      "iconEnd": "photo_camera"
+     }
+    }
+   ],
+   "ficha": null
+  }
+ ],
+ "onlyInVariants": [],
+ "conditional": [],
+ "localClasses": {}
+}

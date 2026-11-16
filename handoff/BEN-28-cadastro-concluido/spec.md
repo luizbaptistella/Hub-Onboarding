@@ -62,7 +62,7 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 
 | Para | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
-| DEC-23 | Entrou por jornada da API? | Fim da jornada | Automática (timer) | — |
+| AREA-01 | Meu cadastro | Fim da jornada → Entrou por jornada da API? Não · entrou pelo onboarding | Caminho principal | Vai para a área do cliente |
 | BEN-29 | SMS do resultado (apoio do protótipo) | Resultado da análise | Caminho alternativo | Aprovado ou reprovado: SMS ao usuário |
 
 ## Pendências

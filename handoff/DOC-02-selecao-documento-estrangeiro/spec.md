@@ -107,7 +107,6 @@ Gerado do mapa do hub (`handoff/flow.json`).
 
 | De | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
-| CAD-10 | Criação de senha | Confirmar (criação de senha) | Caminho principal | Usuário estrangeiro · senha válida |
 | DOC-03 | CRNM · tutorial da frente | Voltar no passo 1 | Voltar | — |
 | DOC-04 | CRNM · câmera da frente | Voltar para a seleção | Caminho alternativo | Sem acesso à câmera ou câmera indisponível |
 | DOC-07 | CRNM · câmera do verso (código) | Voltar para a seleção | Caminho alternativo | Sem acesso à câmera ou câmera indisponível |
@@ -130,6 +129,7 @@ Gerado do mapa do hub (`handoff/flow.json`).
 | DOC-43 | Passaporte · leitura do código MRZ | Voltar para a seleção | Caminho alternativo | Sem acesso à câmera ou câmera indisponível |
 | DOC-09 | CRNM · upload da frente e do verso | Voltar | Voltar | — |
 | AREA-01 | Meu cadastro | Concluir validação ou Tentar novamente | Caminho alternativo | Estrangeiro com cenário pendente ou reprovado |
+| CAD-10 | Criação de senha | Confirmar (carregando concluído) | Caminho principal | Usuário estrangeiro · 4 requisitos, confirmação igual e sem bloqueio |
 
 **Saídas (para onde se vai)**
 

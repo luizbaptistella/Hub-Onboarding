@@ -62,14 +62,15 @@ As ações sem destino que dependem de script (envio de formulário, timers) est
 
 | Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [FAM-15 · Código do contato do familiar](../FAM-15-codigo-do-contato-do-familiar/spec.md) | Último contato confirmado · após 1,8 s | Receita informou familiar menor de idade (spec §6.1) | Caminho principal |
+| [FAM-15 · Código do contato do familiar](../FAM-15-codigo-do-contato-do-familiar/spec.md) | Último contato confirmado · após 1,8 s | Receita informou familiar menor de idade | Caminho principal |
+| [FAM-G2-0 · FAM-G2 · Seleção do documento do familiar](../FAM-G2-selecao-do-documento/spec.md) | Voltar | Se veio de FAM-13 | Voltar |
 
 ## 8. Saídas (para onde se vai)
 
 | Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
 | [FAM-12 · Cadastro do familiar (sem conta)](../FAM-12-cadastro-do-familiar-sem-conta/spec.md) | Voltar | — | Voltar |
-| [FAM-G2 · Seleção do documento do familiar](../FAM-G2-selecao-do-documento/spec.md) | Aceitar termo | Obrigatório para menor (spec §6.2); CIN e RG | Caminho principal |
+| [FAM-G2-0 · FAM-G2 · Seleção do documento do familiar](../FAM-G2-selecao-do-documento/spec.md) | Aceitar termo | Obrigatório para menor (spec §6.2); variante de menor (CIN e RG) | Caminho principal |
 
 ## 9. Dados
 

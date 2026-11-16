@@ -64,15 +64,16 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 
 | De | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
-| DEC-14 | Conexão com a internet está ok? | Sim | Caminho principal | Scanner lendo |
-| DEC-14 | Conexão com a internet está ok? | Não | Erro ou nova tentativa | Aviso de rede no scanner |
-| DEC-15 | QR Code identificado com sucesso? | Não · QR não lido na câmera | Erro ou nova tentativa | Nova tentativa na própria câmera. A reprovação por QR não identificado vem do backend, depois do envio (DEC-19) |
+| BEN-15 | Tutorial da captura do comprovante | Conexão com a internet está ok? Sim | Caminho principal | Scanner lendo |
+| BEN-15 | Tutorial da captura do comprovante | Conexão com a internet está ok? Não | Erro ou nova tentativa | Aviso de rede no scanner |
+| BEN-17 | Câmera do QR Code | QR Code identificado com sucesso? Não · QR não lido na câmera | Erro ou nova tentativa | Nova tentativa na própria câmera. A reprovação por QR não identificado vem do backend, depois do envio (DEC-19) |
 
 **Saídas (para onde se vai)**
 
 | Para | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
-| DEC-15 | QR Code identificado com sucesso? | QR Code lido | Automática (timer) | — |
+| BEN-15 | Tutorial da captura do comprovante | QR Code lido → QR Code identificado com sucesso? Sim | Caminho principal | Estudante: tutorial da foto da carteirinha |
+| BEN-17 | Câmera do QR Code | QR Code lido → QR Code identificado com sucesso? Não · QR não lido na câmera | Erro ou nova tentativa | Nova tentativa na própria câmera. A reprovação por QR não identificado vem do backend, depois do envio (DEC-19) |
 | BEN-20 | Upload do documento | Enviar arquivo | Caminho alternativo | Sem acesso à câmera (proposta sem Figma): upload de PDF, carteirinha para o estudante e documento para os demais |
 
 ## Pendências

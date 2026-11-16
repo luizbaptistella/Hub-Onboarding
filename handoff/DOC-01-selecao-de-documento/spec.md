@@ -72,17 +72,37 @@ As ações sem destino que dependem de script (envio de formulário, timers) est
 
 | Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [CAD-10 · Criação de senha](../CAD-10-criacao-de-senha/spec.md) | Confirmar (criação de senha) | Senha válida · usuário brasileiro | Caminho principal |
 | [BIO-01 · Tutorial da captura](../BIO-01-tutorial-da-captura/spec.md) | Voltar no 1º passo | — | Voltar |
 | [AREA-01 · Meu cadastro](../AREA-01-meu-cadastro/spec.md) | Concluir validação ou Tentar novamente | Cenário pendente ou reprovado | Caminho alternativo |
+| [CAD-10 · Criação de senha](../CAD-10-criacao-de-senha/spec.md) | Confirmar (carregando concluído) | Usuário brasileiro · 4 requisitos, confirmação igual e sem bloqueio | Caminho principal |
+| [DOC-47 · CIN · tutorial da frente](../DOC-47-cin-tutorial-frente/spec.md) | Voltar no passo 1 | — | Voltar |
+| [DOC-48 · CIN · câmera da frente](../DOC-48-cin-camera-frente/spec.md) | Voltar para a seleção | Sem acesso à câmera ou câmera indisponível | Caminho alternativo |
+| [DOC-50 · CNH · tutorial da frente](../DOC-50-cnh-tutorial-frente/spec.md) | Voltar no passo 1 | — | Voltar |
+| [DOC-51 · CNH · câmera da frente](../DOC-51-cnh-camera-frente/spec.md) | Voltar para a seleção | Sem acesso à câmera ou câmera indisponível | Caminho alternativo |
+| [DOC-53 · RG · tutorial da frente](../DOC-53-rg-tutorial-frente/spec.md) | Voltar no passo 1 | — | Voltar |
+| [DOC-54 · RG · câmera da frente](../DOC-54-rg-camera-frente/spec.md) | Voltar para a seleção | Sem acesso à câmera ou câmera indisponível | Caminho alternativo |
+| [DOC-57 · CIN · câmera do verso](../DOC-57-cin-camera-verso/spec.md) | Voltar para a seleção | Sem acesso à câmera ou câmera indisponível | Caminho alternativo |
+| [DOC-65 · CIN · upload da frente e do verso](../DOC-65-cin-upload/spec.md) | Voltar | — | Voltar |
+| [DOC-60 · CNH · câmera do verso](../DOC-60-cnh-camera-verso/spec.md) | Voltar para a seleção | Sem acesso à câmera ou câmera indisponível | Caminho alternativo |
+| [DOC-66 · CNH · upload da frente e do verso](../DOC-66-cnh-upload/spec.md) | Voltar | — | Voltar |
+| [DOC-63 · RG · câmera do verso](../DOC-63-rg-camera-verso/spec.md) | Voltar para a seleção | Sem acesso à câmera ou câmera indisponível | Caminho alternativo |
+| [DOC-67 · RG · upload da frente e do verso](../DOC-67-rg-upload/spec.md) | Voltar | — | Voltar |
+| [DOC-11 · Falha na validação do documento](../DOC-11-falha-validacao-documento/spec.md) | Tentar novamente | Brasileiro | Caminho alternativo |
+| [DOC-12 · Sem conexão ao enviar o documento](../DOC-12-sem-conexao/spec.md) | Tentar novamente | Brasileiro | Caminho alternativo |
+| [DOC-13 · Tempo excedido ao enviar o documento](../DOC-13-tempo-excedido/spec.md) | Tentar novamente | Brasileiro | Caminho alternativo |
+| [DOC-14 · Erro inesperado ao enviar o documento](../DOC-14-erro-inesperado/spec.md) | Tentar novamente | Brasileiro | Caminho alternativo |
 
 ## 8. Saídas (para onde se vai)
 
 | Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
 | [CAD-10 · Criação de senha](../CAD-10-criacao-de-senha/spec.md) | Voltar | — | Voltar |
-| [DOC-47](../DOC-47-cin-tutorial-frente/spec.md) · [DOC-50](../DOC-50-cnh-tutorial-frente/spec.md) · [DOC-53](../DOC-53-rg-tutorial-frente/spec.md) | Tirar foto do documento | CIN, CNH ou RG escolhido | Caminho principal |
-| [DOC-65](../DOC-65-cin-upload/spec.md) · [DOC-66](../DOC-66-cnh-upload/spec.md) · [DOC-67](../DOC-67-rg-upload/spec.md) | Fazer upload do documento | CIN, CNH ou RG escolhido | Caminho principal |
+| [DOC-47 · CIN · tutorial da frente](../DOC-47-cin-tutorial-frente/spec.md) | CIN · Tirar foto do documento | CIN escolhido | Caminho principal |
+| [DOC-50 · CNH · tutorial da frente](../DOC-50-cnh-tutorial-frente/spec.md) | CNH · Tirar foto do documento | CNH escolhido | Caminho principal |
+| [DOC-53 · RG · tutorial da frente](../DOC-53-rg-tutorial-frente/spec.md) | RG · Tirar foto do documento | RG escolhido | Caminho principal |
+| [DOC-65 · CIN · upload da frente e do verso](../DOC-65-cin-upload/spec.md) | Fazer upload do documento | CIN escolhido | Caminho principal |
+| [DOC-66 · CNH · upload da frente e do verso](../DOC-66-cnh-upload/spec.md) | Fazer upload do documento | CNH escolhido | Caminho principal |
+| [DOC-67 · RG · upload da frente e do verso](../DOC-67-rg-upload/spec.md) | Fazer upload do documento | RG escolhido | Caminho principal |
 
 ## 9. Dados
 

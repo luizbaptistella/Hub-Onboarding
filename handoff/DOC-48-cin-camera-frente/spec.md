@@ -35,18 +35,18 @@ Capturar a frente do documento. A captura é automática quando o documento est�
 
 ## 4. Entradas (de onde se chega)
 
-| De | Gatilho | Condição | Tipo |
+| Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [DOC-47 · tutorial da frente](../DOC-47-cin-tutorial-frente/spec.md) | Abrir câmera ou Pular | — | Caminho principal |
-| [DOC-49 · confirmação da frente](../DOC-49-cin-confirmacao-frente/spec.md) | Tirar outra foto ou Voltar | — | Caminho alternativo |
+| [DOC-47 · CIN · tutorial da frente](../DOC-47-cin-tutorial-frente/spec.md) | Abrir câmera ou Pular | — | Caminho principal |
+| [DOC-49 · CIN · confirmação da frente](../DOC-49-cin-confirmacao-frente/spec.md) | Tirar outra foto ou Voltar | — | Caminho alternativo |
 
 ## 5. Saídas (para onde se vai)
 
-| Para | Gatilho | Condição | Tipo |
+| Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [DOC-47 · tutorial da frente](../DOC-47-cin-tutorial-frente/spec.md) | Voltar | — | Voltar |
+| [DOC-47 · CIN · tutorial da frente](../DOC-47-cin-tutorial-frente/spec.md) | Voltar | — | Voltar |
 | [DOC-01 · Seleção de documento](../DOC-01-selecao-de-documento/spec.md) | Voltar para a seleção | Sem acesso à câmera ou câmera indisponível | Caminho alternativo |
-| [DOC-49 · confirmação da frente](../DOC-49-cin-confirmacao-frente/spec.md) | Foto tirada | Captura automática ou Tirar foto | Caminho principal |
+| [DOC-49 · CIN · confirmação da frente](../DOC-49-cin-confirmacao-frente/spec.md) | Foto tirada | Captura automática ou Tirar foto | Caminho principal |
 
 ---
 [Índice geral](../INDEX.md) · [Fluxo completo](../INDEX.md#fluxo-completo) · [flow.json](../flow.json)

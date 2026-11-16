@@ -55,7 +55,7 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 
 | De | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
-| DEC-24 | Benefício expirado? | Sim | Caminho principal | Validade do benefício acabou (status expirado) |
+| DEC-12 | Reprovada? | Benefício expirado? Sim | Caminho principal | Validade do benefício acabou (status expirado) |
 
 **Saídas (para onde se vai)**
 

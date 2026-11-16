@@ -169,8 +169,11 @@ As ações sem destino que dependem de script (envio de formulário, timers) est
 |---|---|---|---|
 | [FAM-11 · Confirmação de contatos e convite](../FAM-11-confirmacao-de-contatos-e-convite/spec.md) | Enviar convite | Pelo menos um canal marcado (spec §5 e §7) | Caminho principal |
 | [AREA-01 · Meu cadastro](../AREA-01-meu-cadastro/spec.md) | Aba Meus familiares | Com familiares ou convites | Caminho alternativo |
-| [AREA-02 · Notificações](../AREA-02-notificacoes/spec.md) | Notificação de convite recebido | — | Caminho alternativo |
 | [FAM-03 · Adicionar familiar · introdução](../FAM-03-adicionar-familiar-introducao/spec.md) | Voltar | Sempre volta para a lista, mesmo vindo do estado vazio | Voltar |
+| [FAM-19 · Cancelar convite (modal)](../FAM-19-cancelar-convite/spec.md) | Cancelar convite | Confirmado no modal; convite sai da lista | Caminho principal |
+| [FAM-19 · Cancelar convite (modal)](../FAM-19-cancelar-convite/spec.md) | Manter convite | — | Voltar |
+| [AREA-02 · Notificações](../AREA-02-notificacoes/spec.md) | Notificação de convite recebido | Abre direto em Sou familiar de, com a seção expandida | Caminho alternativo |
+| [FAM-20 · Meus familiares · erro ao carregar](../FAM-20-erro-ao-carregar-familiares/spec.md) | Tentar novamente | — | Caminho alternativo |
 
 ## 8. Saídas (para onde se vai)
 
@@ -178,8 +181,9 @@ As ações sem destino que dependem de script (envio de formulário, timers) est
 |---|---|---|---|
 | [FAM-03 · Adicionar familiar · introdução](../FAM-03-adicionar-familiar-introducao/spec.md) | Incluir novo familiar | — | Caminho principal |
 | [FAM-01 · Meus familiares · vazio](../FAM-01-meus-familiares-vazio/spec.md) | Desvincular o último familiar | — | Automática (timer) |
-| [FAM-19 · Cancelar convite (modal)](../FAM-19-cancelar-convite/spec.md) | Cancelar convite | Convite enviado, pendente ou expirado | Caminho alternativo |
 | [AREA-01 · Meu cadastro](../AREA-01-meu-cadastro/spec.md) | Aba Meu cadastro | — | Caminho alternativo |
+| [FAM-19 · Cancelar convite (modal)](../FAM-19-cancelar-convite/spec.md) | Cancelar convite | Convite enviado, pendente ou expirado | Caminho alternativo |
+| [FAM-20 · Meus familiares · erro ao carregar](../FAM-20-erro-ao-carregar-familiares/spec.md) | Falha ao carregar a lista | Rede, 5xx ou timeout | Erro ou nova tentativa |
 
 ## 9. Dados
 

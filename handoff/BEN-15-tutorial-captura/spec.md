@@ -66,7 +66,7 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 | BEN-05 | ID Jovem · método de validação | Capturar cartão e QR Code pela câmera | Caminho principal | Caminho 1: foto do cartão ID Jovem, depois o QR Code (câmera) |
 | BEN-31 | PcD · como enviar o laudo | Tirar foto do laudo | Caminho principal | Câmera do celular: tutorial "Abra o laudo médico" |
 | BEN-11 | Dados funcionais | Continuar | Caminho principal | Foto: tutorial do holerite ou da carteira funcional |
-| DEC-15 | QR Code identificado com sucesso? | Sim | Caminho principal | Estudante: tutorial da foto da carteirinha |
+| BEN-17 | Câmera do QR Code | QR Code identificado com sucesso? Sim | Caminho principal | Estudante: tutorial da foto da carteirinha |
 | BEN-18 | Conferir a foto | Continuar | Caminho principal | ID Jovem: depois da foto do cartão, a captura do QR Code |
 | BEN-24 | Benefício reprovado | Veja como tirar uma boa foto | Caminho alternativo | Falha do documento estudantil: tutorial da carteirinha |
 
@@ -74,7 +74,8 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 
 | Para | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
-| DEC-14 | Conexão com a internet está ok? | Continuar | Caminho principal | Tutorial do QR Code |
+| BEN-17 | Câmera do QR Code | Continuar → Conexão com a internet está ok? Sim | Caminho principal | Scanner lendo |
+| BEN-17 | Câmera do QR Code | Continuar → Conexão com a internet está ok? Não | Erro ou nova tentativa | Aviso de rede no scanner |
 | BEN-16 | Câmera do documento | Continuar | Caminho principal | Tutorial de foto do documento ou da carteirinha |
 
 ## Pendências

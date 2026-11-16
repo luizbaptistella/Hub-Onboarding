@@ -33,17 +33,17 @@ Preparar a pessoa para fotografar a frente do documento. Documento: Carteira de 
 
 ## 4. Entradas (de onde se chega)
 
-| De | Gatilho | Condição | Tipo |
+| Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
 | [DOC-01 · Seleção de documento](../DOC-01-selecao-de-documento/spec.md) | CIN · Tirar foto do documento | CIN escolhido | Caminho principal |
-| [DOC-48 · câmera da frente](../DOC-48-cin-camera-frente/spec.md) | Voltar | — | Voltar |
+| [DOC-48 · CIN · câmera da frente](../DOC-48-cin-camera-frente/spec.md) | Voltar | — | Voltar |
 
 ## 5. Saídas (para onde se vai)
 
-| Para | Gatilho | Condição | Tipo |
+| Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
 | [DOC-01 · Seleção de documento](../DOC-01-selecao-de-documento/spec.md) | Voltar no passo 1 | — | Voltar |
-| [DOC-48 · câmera da frente](../DOC-48-cin-camera-frente/spec.md) | Abrir câmera ou Pular | — | Caminho principal |
+| [DOC-48 · CIN · câmera da frente](../DOC-48-cin-camera-frente/spec.md) | Abrir câmera ou Pular | — | Caminho principal |
 
 ---
 [Índice geral](../INDEX.md) · [Fluxo completo](../INDEX.md#fluxo-completo) · [flow.json](../flow.json)

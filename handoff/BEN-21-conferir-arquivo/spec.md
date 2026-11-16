@@ -63,7 +63,8 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 | Para | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
 | BEN-20 | Upload do documento | Enviar outro arquivo | Voltar | — |
-| DEC-16 | Rodou com sucesso? | Continuar | Caminho principal | — |
+| BEN-22 | Status · dados recebidos | Continuar → Rodou com sucesso? Sim | Caminho principal | — |
+| BEN-26 | Falha de sistema (tela genérica) | Continuar → Rodou com sucesso? Não | Erro ou nova tentativa | Falha de sistema (tela genérica) |
 
 ## Pendências
 

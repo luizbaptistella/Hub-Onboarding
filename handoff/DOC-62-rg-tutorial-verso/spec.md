@@ -32,17 +32,17 @@ Preparar a pessoa para fotografar o verso do documento. Documento: Registro Gera
 
 ## 4. Entradas (de onde se chega)
 
-| De | Gatilho | Condição | Tipo |
+| Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [DOC-55 · confirmação da frente](../DOC-55-rg-confirmacao-frente/spec.md) | Continuar | Frente aprovada, segue para o verso | Caminho principal |
-| [DOC-63 · câmera do verso](../DOC-63-rg-camera-verso/spec.md) | Voltar | — | Voltar |
+| [DOC-55 · RG · confirmação da frente](../DOC-55-rg-confirmacao-frente/spec.md) | Continuar | Frente aprovada, segue para o verso | Caminho principal |
+| [DOC-63 · RG · câmera do verso](../DOC-63-rg-camera-verso/spec.md) | Voltar | — | Voltar |
 
 ## 5. Saídas (para onde se vai)
 
-| Para | Gatilho | Condição | Tipo |
+| Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [DOC-55 · confirmação da frente](../DOC-55-rg-confirmacao-frente/spec.md) | Voltar no passo 1 | — | Voltar |
-| [DOC-63 · câmera do verso](../DOC-63-rg-camera-verso/spec.md) | Abrir câmera ou Pular | — | Caminho principal |
+| [DOC-55 · RG · confirmação da frente](../DOC-55-rg-confirmacao-frente/spec.md) | Voltar no passo 1 | — | Voltar |
+| [DOC-63 · RG · câmera do verso](../DOC-63-rg-camera-verso/spec.md) | Abrir câmera ou Pular | — | Caminho principal |
 
 ---
 [Índice geral](../INDEX.md) · [Fluxo completo](../INDEX.md#fluxo-completo) · [flow.json](../flow.json)

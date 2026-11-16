@@ -1,0 +1,672 @@
+{
+ "screen": "FAM-G2-0",
+ "ds": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU",
+ "markup": "handoff/FAM-G2-selecao-do-documento/screen.html",
+ "instances": [
+  {
+   "id": 1,
+   "component": "AppHeader",
+   "ds": true,
+   "local": false,
+   "selector": "#fam-g2-documento > header:nth-of-type(1)",
+   "note": "Forma no protótipo: Verificação (classe po-header-module).",
+   "dsProps": {
+    "back": {
+     "label": "Voltar"
+    },
+    "title": "Cadastro do familiar",
+    "language": false,
+    "help": true
+   },
+   "inDs": true,
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/AppHeader/README.md",
+   "jsx": "<AppHeader back={{ label: \"Voltar\" }} title=\"Cadastro do familiar\" language={false} help />",
+   "states": [],
+   "propOptions": {
+    "language": {
+     "options": [
+      "pt-BR",
+      "es",
+      "en"
+     ],
+     "used": "false"
+    },
+    "showBack": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "showHelp": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "back": {
+       "label": "Voltar"
+      },
+      "title": "Cadastro do familiar",
+      "language": false,
+      "help": {}
+     }
+    }
+   ],
+   "ficha": null
+  },
+  {
+   "id": 2,
+   "component": "PageHeading",
+   "ds": true,
+   "local": false,
+   "selector": "#fam-g2-documento > div:nth-of-type(2) > div:nth-of-type(1)",
+   "dsProps": {
+    "title": "Escolha um documento",
+    "subtitle": "Selecione o documento de identidade de Ana Paula e escolha como enviá-lo.",
+    "tone": "neutral"
+   },
+   "inDs": true,
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/PageHeading/README.md",
+   "jsx": "<PageHeading title=\"Escolha um documento\" subtitle=\"Selecione o documento de identidade de Ana Paula e escolha como enviá-lo.\" tone=\"neutral\" />",
+   "states": [],
+   "propOptions": {
+    "tone": {
+     "options": [
+      "brand",
+      "neutral"
+     ],
+     "used": "neutral"
+    },
+    "size": {
+     "options": [
+      "md",
+      "sm"
+     ],
+     "used": null
+    },
+    "focusOnMount": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "spaced": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "title": "Escolha um documento",
+      "subtitle": "Selecione o documento de identidade de Ana Paula e escolha como enviá-lo.",
+      "tone": "neutral"
+     }
+    }
+   ],
+   "ficha": null
+  },
+  {
+   "id": 3,
+   "component": "DocumentOption",
+   "ds": true,
+   "local": false,
+   "selector": "#fam-g2-documento > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1)",
+   "note": "Dentro de um RadioGroup (name=\"documento\").",
+   "dsProps": {
+    "title": "CIN",
+    "badge": "<Badge tone=\"success\">Aprovação mais rápida</Badge>",
+    "description": "Carteira de Identidade Nacional",
+    "value": "cin",
+    "name": "documento",
+    "expanded": true
+   },
+   "behavior": {
+    "tom do badge": "success"
+   },
+   "inDs": true,
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/DocumentOption/README.md",
+   "jsx": "<DocumentOption title=\"CIN\" badge=\"<Badge tone=\\\"success\\\">Aprovação mais rápida</Badge>\" description=\"Carteira de Identidade Nacional\" value=\"cin\" name=\"documento\" expanded />",
+   "states": [
+    "não escolhido",
+    "escolhido e aberto (mostra as ActionRow)"
+   ],
+   "propOptions": {
+    "selected": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "expanded": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": "true"
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "title": "CIN",
+      "badge": "Aprovação mais rápida",
+      "description": "Carteira de Identidade Nacional",
+      "value": "cin",
+      "name": "documento",
+      "expanded": true
+     }
+    },
+    {
+     "label": "Escolhido e aberto",
+     "props": {
+      "title": "CIN",
+      "badge": "Aprovação mais rápida",
+      "description": "Carteira de Identidade Nacional",
+      "value": "cin",
+      "name": "documento",
+      "expanded": true,
+      "selected": true
+     }
+    }
+   ],
+   "ficha": null
+  },
+  {
+   "id": 4,
+   "component": "ActionRow",
+   "ds": true,
+   "local": false,
+   "selector": "#fam-g2-documento > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > button:nth-of-type(1)",
+   "parent": 3,
+   "hidden": true,
+   "dsProps": {
+    "icon": "camera",
+    "children": "Tirar foto do documento"
+   },
+   "inDs": true,
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/ActionRow/README.md",
+   "jsx": "<ActionRow icon=\"camera\">Tirar foto do documento</ActionRow>",
+   "states": [],
+   "propOptions": {
+    "icon": {
+     "options": [
+      "camera",
+      "upload"
+     ],
+     "used": "camera"
+    },
+    "disabled": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "icon": "camera",
+      "children": "Tirar foto do documento"
+     }
+    }
+   ],
+   "ficha": null
+  },
+  {
+   "id": 5,
+   "component": "ActionRow",
+   "ds": true,
+   "local": false,
+   "selector": "#fam-g2-documento > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > button:nth-of-type(2)",
+   "parent": 3,
+   "hidden": true,
+   "dsProps": {
+    "icon": "upload",
+    "children": "Fazer upload do documento"
+   },
+   "inDs": true,
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/ActionRow/README.md",
+   "jsx": "<ActionRow icon=\"upload\">Fazer upload do documento</ActionRow>",
+   "states": [],
+   "propOptions": {
+    "icon": {
+     "options": [
+      "camera",
+      "upload"
+     ],
+     "used": "upload"
+    },
+    "disabled": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "icon": "upload",
+      "children": "Fazer upload do documento"
+     }
+    }
+   ],
+   "ficha": null
+  },
+  {
+   "id": 6,
+   "component": "DocumentOption",
+   "ds": true,
+   "local": false,
+   "selector": "#fam-g2-documento > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2)",
+   "note": "Dentro de um RadioGroup (name=\"documento\").",
+   "dsProps": {
+    "title": "CNH",
+    "badge": "<Badge tone=\"success\">Aprovação mais rápida</Badge>",
+    "description": "Carteira Nacional de Habilitação",
+    "value": "cnh",
+    "name": "documento",
+    "expanded": true
+   },
+   "behavior": {
+    "tom do badge": "success"
+   },
+   "inDs": true,
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/DocumentOption/README.md",
+   "jsx": "<DocumentOption title=\"CNH\" badge=\"<Badge tone=\\\"success\\\">Aprovação mais rápida</Badge>\" description=\"Carteira Nacional de Habilitação\" value=\"cnh\" name=\"documento\" expanded />",
+   "states": [
+    "não escolhido",
+    "escolhido e aberto (mostra as ActionRow)"
+   ],
+   "propOptions": {
+    "selected": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "expanded": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": "true"
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "title": "CNH",
+      "badge": "Aprovação mais rápida",
+      "description": "Carteira Nacional de Habilitação",
+      "value": "cnh",
+      "name": "documento",
+      "expanded": true
+     }
+    },
+    {
+     "label": "Escolhido e aberto",
+     "props": {
+      "title": "CNH",
+      "badge": "Aprovação mais rápida",
+      "description": "Carteira Nacional de Habilitação",
+      "value": "cnh",
+      "name": "documento",
+      "expanded": true,
+      "selected": true
+     }
+    }
+   ],
+   "ficha": null
+  },
+  {
+   "id": 7,
+   "component": "ActionRow",
+   "ds": true,
+   "local": false,
+   "selector": "#fam-g2-documento > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(1)",
+   "parent": 6,
+   "hidden": true,
+   "dsProps": {
+    "icon": "camera",
+    "children": "Tirar foto do documento"
+   },
+   "inDs": true,
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/ActionRow/README.md",
+   "jsx": "<ActionRow icon=\"camera\">Tirar foto do documento</ActionRow>",
+   "states": [],
+   "propOptions": {
+    "icon": {
+     "options": [
+      "camera",
+      "upload"
+     ],
+     "used": "camera"
+    },
+    "disabled": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "icon": "camera",
+      "children": "Tirar foto do documento"
+     }
+    }
+   ],
+   "ficha": null
+  },
+  {
+   "id": 8,
+   "component": "ActionRow",
+   "ds": true,
+   "local": false,
+   "selector": "#fam-g2-documento > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > button:nth-of-type(2)",
+   "parent": 6,
+   "hidden": true,
+   "dsProps": {
+    "icon": "upload",
+    "children": "Fazer upload do documento"
+   },
+   "inDs": true,
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/ActionRow/README.md",
+   "jsx": "<ActionRow icon=\"upload\">Fazer upload do documento</ActionRow>",
+   "states": [],
+   "propOptions": {
+    "icon": {
+     "options": [
+      "camera",
+      "upload"
+     ],
+     "used": "upload"
+    },
+    "disabled": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "icon": "upload",
+      "children": "Fazer upload do documento"
+     }
+    }
+   ],
+   "ficha": null
+  },
+  {
+   "id": 9,
+   "component": "DocumentOption",
+   "ds": true,
+   "local": false,
+   "selector": "#fam-g2-documento > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3)",
+   "note": "Dentro de um RadioGroup (name=\"documento\").",
+   "dsProps": {
+    "title": "RG",
+    "badge": "<Badge tone=\"warning\">Aprovação pode demorar mais</Badge>",
+    "description": "Registro Geral",
+    "value": "rg",
+    "name": "documento",
+    "expanded": true
+   },
+   "behavior": {
+    "tom do badge": "warning"
+   },
+   "inDs": true,
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/DocumentOption/README.md",
+   "jsx": "<DocumentOption title=\"RG\" badge=\"<Badge tone=\\\"warning\\\">Aprovação pode demorar mais</Badge>\" description=\"Registro Geral\" value=\"rg\" name=\"documento\" expanded />",
+   "states": [
+    "não escolhido",
+    "escolhido e aberto (mostra as ActionRow)"
+   ],
+   "propOptions": {
+    "selected": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "expanded": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": "true"
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "title": "RG",
+      "badge": "Aprovação pode demorar mais",
+      "description": "Registro Geral",
+      "value": "rg",
+      "name": "documento",
+      "expanded": true
+     }
+    },
+    {
+     "label": "Escolhido e aberto",
+     "props": {
+      "title": "RG",
+      "badge": "Aprovação pode demorar mais",
+      "description": "Registro Geral",
+      "value": "rg",
+      "name": "documento",
+      "expanded": true,
+      "selected": true
+     }
+    }
+   ],
+   "ficha": null
+  },
+  {
+   "id": 10,
+   "component": "ActionRow",
+   "ds": true,
+   "local": false,
+   "selector": "#fam-g2-documento > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > button:nth-of-type(1)",
+   "parent": 9,
+   "hidden": true,
+   "dsProps": {
+    "icon": "camera",
+    "children": "Tirar foto do documento"
+   },
+   "inDs": true,
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/ActionRow/README.md",
+   "jsx": "<ActionRow icon=\"camera\">Tirar foto do documento</ActionRow>",
+   "states": [],
+   "propOptions": {
+    "icon": {
+     "options": [
+      "camera",
+      "upload"
+     ],
+     "used": "camera"
+    },
+    "disabled": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "icon": "camera",
+      "children": "Tirar foto do documento"
+     }
+    }
+   ],
+   "ficha": null
+  },
+  {
+   "id": 11,
+   "component": "ActionRow",
+   "ds": true,
+   "local": false,
+   "selector": "#fam-g2-documento > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > button:nth-of-type(2)",
+   "parent": 9,
+   "hidden": true,
+   "dsProps": {
+    "icon": "upload",
+    "children": "Fazer upload do documento"
+   },
+   "inDs": true,
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/ActionRow/README.md",
+   "jsx": "<ActionRow icon=\"upload\">Fazer upload do documento</ActionRow>",
+   "states": [],
+   "propOptions": {
+    "icon": {
+     "options": [
+      "camera",
+      "upload"
+     ],
+     "used": "upload"
+    },
+    "disabled": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "icon": "upload",
+      "children": "Fazer upload do documento"
+     }
+    }
+   ],
+   "ficha": null
+  },
+  {
+   "id": 12,
+   "component": "LegalFooter",
+   "ds": true,
+   "local": false,
+   "selector": "#fam-g2-documento > footer:nth-of-type(1)",
+   "dsProps": {
+    "children": "© 2026 Ellena. Todos os direitos reservados."
+   },
+   "inDs": true,
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/LegalFooter/README.md",
+   "jsx": "<LegalFooter>© 2026 Ellena. Todos os direitos reservados.</LegalFooter>",
+   "states": [],
+   "propOptions": {},
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "children": "© 2026 Ellena. Todos os direitos reservados."
+     }
+    }
+   ],
+   "ficha": null
+  }
+ ],
+ "onlyInVariants": [
+  {
+   "id": 101,
+   "component": "PageHeading",
+   "ds": true,
+   "local": false,
+   "selector": "#fam-g2-documento > div:nth-of-type(2) > div:nth-of-type(1)",
+   "dsProps": {
+    "title": "Escolha um documento",
+    "subtitle": "Para menor de idade, a CNH não é aceita. Selecione CIN ou RG e escolha como enviá-lo.",
+    "tone": "neutral"
+   },
+   "inDs": true,
+   "readme": "https://claude.ai/artifact/SK7jtbwnYjaiwT9tKd3ynU · project/components/PageHeading/README.md",
+   "jsx": "<PageHeading title=\"Escolha um documento\" subtitle=\"Para menor de idade, a CNH não é aceita. Selecione CIN ou RG e escolha como enviá-lo.\" tone=\"neutral\" />",
+   "states": [],
+   "propOptions": {
+    "tone": {
+     "options": [
+      "brand",
+      "neutral"
+     ],
+     "used": "neutral"
+    },
+    "size": {
+     "options": [
+      "md",
+      "sm"
+     ],
+     "used": null
+    },
+    "focusOnMount": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    },
+    "spaced": {
+     "options": [
+      "true",
+      "false"
+     ],
+     "used": null
+    }
+   },
+   "renderStates": [
+    {
+     "label": "Nesta tela",
+     "props": {
+      "title": "Escolha um documento",
+      "subtitle": "Para menor de idade, a CNH não é aceita. Selecione CIN ou RG e escolha como enviá-lo.",
+      "tone": "neutral"
+     }
+    }
+   ],
+   "variant": "Menor de idade (CIN e RG)",
+   "ficha": null
+  }
+ ],
+ "conditional": [],
+ "localClasses": {
+  "doc-list": 1
+ }
+}

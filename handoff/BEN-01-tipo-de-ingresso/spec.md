@@ -58,7 +58,7 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 
 | De | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
-| DEC-10 | Possui solicitação de benefício cadastrada? | Não | Lacuna (a desenhar) | Sem conector no Figma |
+| DEC-09 | Veio com direcionamento direto para benefício específico? | Possui solicitação de benefício cadastrada? Não | Lacuna (a desenhar) | Sem conector no Figma |
 | BEN-25 | Benefício aprovado | Continuar | Caminho principal | Fecha a validação cadastral; aqui a pessoa escolhe comprar inteira (termina o fluxo) ou meia-entrada (BEN-02) |
 
 **Saídas (para onde se vai)**

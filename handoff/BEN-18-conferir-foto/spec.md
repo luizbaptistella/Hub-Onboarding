@@ -66,7 +66,8 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 | Para | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
 | BEN-16 | Câmera do documento | Tirar outra foto | Voltar | — |
-| DEC-16 | Rodou com sucesso? | Continuar | Caminho principal | Foto da carteirinha ou do documento |
+| BEN-22 | Status · dados recebidos | Continuar → Rodou com sucesso? Sim | Caminho principal | — |
+| BEN-26 | Falha de sistema (tela genérica) | Continuar → Rodou com sucesso? Não | Erro ou nova tentativa | Falha de sistema (tela genérica) |
 | BEN-15 | Tutorial da captura do comprovante | Continuar | Caminho principal | ID Jovem: depois da foto do cartão, a captura do QR Code |
 
 ## Pendências

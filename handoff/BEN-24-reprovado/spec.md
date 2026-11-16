@@ -62,10 +62,12 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 
 | De | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
-| DEC-19 | Aprovado? | Reprovada | Erro ou nova tentativa | Falha na validação do documento estudantil |
-| DEC-19 | Aprovado? | Dados não conferem | Erro ou nova tentativa | Divergência entre OCR, cadastro e formulário (padrão DOC-22). Mostra a lista de divergências |
-| DEC-20 | Enviado para análise? | Não | Erro ou nova tentativa | Benefício reprovado com vários motivos |
-| DEC-12 | Reprovada? | Sim | Erro ou nova tentativa | Resposta da consulta: reprovado |
+| DEC-18 | Análise concluída? | Aprovado? Reprovada | Erro ou nova tentativa | Falha na validação do documento estudantil |
+| BEN-23 | Validação em análise | Aprovado? Reprovada | Erro ou nova tentativa | Falha na validação do documento estudantil |
+| DEC-18 | Análise concluída? | Aprovado? Dados não conferem | Erro ou nova tentativa | Divergência entre OCR, cadastro e formulário (padrão DOC-22). Mostra a lista de divergências |
+| BEN-23 | Validação em análise | Aprovado? Dados não conferem | Erro ou nova tentativa | Divergência entre OCR, cadastro e formulário (padrão DOC-22). Mostra a lista de divergências |
+| DEC-19 | Aprovado? | Enviado para análise? Não | Erro ou nova tentativa | Benefício reprovado com vários motivos |
+| DEC-11 | Solicitação aprovada? | Reprovada? Sim | Erro ou nova tentativa | Resposta da consulta: reprovado |
 | BEN-23 | Validação em análise | Resultado reprovado (espera na página) | Erro ou nova tentativa | Proposta do hub: a espera termina nos motivos da reprovação. Simulação: ?res=reprovado |
 
 **Saídas (para onde se vai)**

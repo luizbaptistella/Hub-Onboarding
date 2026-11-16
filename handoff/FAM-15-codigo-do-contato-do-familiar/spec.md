@@ -91,14 +91,12 @@ As ações sem destino que dependem de script (envio de formulário, timers) est
 
 | Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [FAM-12 · Cadastro do familiar (sem conta)](../FAM-12-cadastro-do-familiar-sem-conta/spec.md) | Continuar | Contatos preenchidos. Primeiro o e-mail, depois o celular (premissa, seção 10). | Caminho principal |
-| [FAM-15 · Código do contato do familiar](../FAM-15-codigo-do-contato-do-familiar/spec.md) | Confirmação do e-mail · avança para o celular | E-mail confirmado (mesma tela, outro canal) | Caminho principal |
+| [FAM-12 · Cadastro do familiar (sem conta)](../FAM-12-cadastro-do-familiar-sem-conta/spec.md) | Continuar | Contatos do familiar informados (e-mail e celular) | Caminho principal |
 
 ## 8. Saídas (para onde se vai)
 
 | Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| FAM-15 (canal celular) | Código do e-mail confirmado · após 1,8 s | Há um segundo contato a confirmar | Caminho principal |
 | [FAM-13 · Termo de responsabilidade · menor](../FAM-13-termo-de-responsabilidade-menor/spec.md) | Último contato confirmado · após 1,8 s | Receita informou familiar menor de idade | Caminho principal |
 | [FAM-14 · Decisão do titular · maior de idade](../FAM-14-decisao-do-titular-maior-de-idade/spec.md) | Último contato confirmado · após 1,8 s | Receita informou familiar maior de idade | Caminho principal |
 | [FAM-12 · Cadastro do familiar (sem conta)](../FAM-12-cadastro-do-familiar-sem-conta/spec.md) | Voltar | Trocar o contato zera tentativas e bloqueio | Voltar |

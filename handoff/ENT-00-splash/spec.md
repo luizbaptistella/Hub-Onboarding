@@ -52,9 +52,7 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 
 **Entradas (de onde se chega)**
 
-| De | Tela | Gatilho | Tipo | Condição |
-|---|---|---|---|---|
-| — | | | | |
+_Nenhuma._
 
 **Saídas (para onde se vai)**
 

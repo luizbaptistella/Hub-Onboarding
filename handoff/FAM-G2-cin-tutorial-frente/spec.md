@@ -72,14 +72,15 @@ Os textos vêm de DOC-03, trocando "CRNM" por "CIN" e em terceira pessoa, com o 
 
 | Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [FAM-G2 · Seleção do documento do familiar](../FAM-G2-selecao-do-documento/spec.md) | Tirar foto ou Fazer upload | CIN escolhida | Caminho principal |
+| [FAM-G2-CIN-2 · FAM-G2 · CIN · captura da frente do familiar](../FAM-G2-cin-captura-frente/spec.md) | Voltar | — | Voltar |
+| [FAM-G2-0 · FAM-G2 · Seleção do documento do familiar](../FAM-G2-selecao-do-documento/spec.md) | Tirar foto ou Fazer upload | CIN escolhida | Caminho principal |
 
 ## 8. Saídas (para onde se vai)
 
 | Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [FAM-G2 · CIN · captura da frente](../FAM-G2-cin-captura-frente/spec.md) | Abrir câmera ou Pular | — | Caminho principal |
-| [FAM-G2 · Seleção do documento do familiar](../FAM-G2-selecao-do-documento/spec.md) | Voltar no 1º passo | — | Voltar |
+| [FAM-G2-0 · FAM-G2 · Seleção do documento do familiar](../FAM-G2-selecao-do-documento/spec.md) | Voltar | No 1º passo | Voltar |
+| [FAM-G2-CIN-2 · FAM-G2 · CIN · captura da frente do familiar](../FAM-G2-cin-captura-frente/spec.md) | Abrir câmera ou Pular | Captura da frente da CIN | Caminho principal |
 
 ## 9. Dados
 

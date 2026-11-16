@@ -24,7 +24,7 @@ Receber o código de 6 dígitos enviado por SMS ao celular informado e validá-l
 | Componente | Instâncias | JSX (exemplo) | Varia entre variantes | Observação |
 |---|---|---|---|---|
 | `PageHeading` | 1 | `<PageHeading title="Insira o seu código" subtitle="Enviamos um código de verificação via SMS para o seu celular. Pode levar alguns segundos." tone="neutral" />` | — | No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe. |
-| `AppHeader` | 5 | `<AppHeader back={{ label: "Voltar", href: "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/REC-01-recuperar-senha/telas/celular-vazio/screen.html" }} title="…` | back | — |
+| `AppHeader` | 5 | `<AppHeader back={{ label: "Voltar", href: "../REC-01-recuperar-senha/telas/celular-vazio/screen.html" }} title="…` | back | — |
 | `OTPInput` | 5 | `<OTPInput value="" disabled={false} state="default" onChange={() => {}} onComplete={() => {}} />` | disabled, error, state, value | — |
 | `ResendPrompt` | 5 | `<ResendPrompt cooldown={0} disabled={false} onResend={() => {}} />` | disabled | — |
 | `Alert` | 3 | `<Alert tone="danger" title="Código incorreto">O código que você inseriu está incorreto, verifique e tente novamente.</Alert>` | children, title | — |
@@ -68,16 +68,19 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 |---|---|---|---|---|
 | REC-01 | Recuperar senha | Continuar | Caminho principal | Aba Celular; celular e data válidos |
 | REC-03 | SMS recebido (apoio do protótipo) | Voltar ao app | Voltar | — |
-| DEC-06 | Código SMS correto? | Não · código incorreto | Erro ou nova tentativa | Mostra tentativas; digitar de novo limpa o erro |
-| DEC-06 | Código SMS correto? | Não · o código expirou | Erro ou nova tentativa | Pede novo código em Reenviar código |
-| DEC-06 | Código SMS correto? | Não · excesso de tentativas | Erro ou nova tentativa | 3º erro: campos desativados por 30 minutos |
+| REC-02 | Código por SMS (recuperação) | Código SMS correto? Não · código incorreto | Erro ou nova tentativa | Mostra tentativas; digitar de novo limpa o erro |
+| REC-02 | Código por SMS (recuperação) | Código SMS correto? Não · o código expirou | Erro ou nova tentativa | Pede novo código em Reenviar código |
+| REC-02 | Código por SMS (recuperação) | Código SMS correto? Não · excesso de tentativas | Erro ou nova tentativa | 3º erro: campos desativados por 30 minutos |
 
 **Saídas (para onde se vai)**
 
 | Para | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
 | REC-03 | SMS recebido (apoio do protótipo) | SMS enviado | Automática (timer) | Apoio do protótipo: mostra a mensagem recebida |
-| DEC-06 | Código SMS correto? | 6º dígito digitado | Caminho principal | — |
+| REC-06 | Nova senha | 6º dígito digitado → Código SMS correto? Sim | Caminho principal | Código correto e dentro da validade |
+| REC-02 | Código por SMS (recuperação) | 6º dígito digitado → Código SMS correto? Não · código incorreto | Erro ou nova tentativa | Mostra tentativas; digitar de novo limpa o erro |
+| REC-02 | Código por SMS (recuperação) | 6º dígito digitado → Código SMS correto? Não · o código expirou | Erro ou nova tentativa | Pede novo código em Reenviar código |
+| REC-02 | Código por SMS (recuperação) | 6º dígito digitado → Código SMS correto? Não · excesso de tentativas | Erro ou nova tentativa | 3º erro: campos desativados por 30 minutos |
 | REC-01 | Recuperar senha | Editar celular ou Voltar | Caminho alternativo | — |
 | ENT-01 | Login | Voltar ao login | Sair do fluxo | Só no bloqueio por tentativas |
 

@@ -13,7 +13,7 @@
 | Figma | Estrutura de referência: DOC-04, [`2788:34617`](https://www.figma.com/design/apbNVzymCikALAJtrz0Zjp/?node-id=2788-34617) |
 | Status | Aprovada |
 | Marcação | [screen.html](screen.html) (Padrão, enquadrando), com [tela.js](tela.js) |
-| Entradas / saídas | 1 / 2 |
+| Entradas / saídas | 2 / 2 |
 
 ## 1. Objetivo
 
@@ -46,9 +46,19 @@ Os mesmos da captura genérica: `aligning`, `aligned`, `capturing`, `denied` e `
 
 ## 6. Entradas e saídas
 
-| De | Gatilho |
-|---|---|
-| [FAM-G2 · CIN · tutorial da frente](../FAM-G2-cin-tutorial-frente/spec.md) | Abrir câmera (passo 3) |
+**Entradas (de onde se chega)**
+
+| De | Tela | Gatilho | Tipo | Condição |
+|---|---|---|---|---|
+| FAM-G2-3 | FAM-G2 · Confirmação da frente do documento | Tirar outra foto | Caminho alternativo | — |
+| FAM-G2-CIN-1 | FAM-G2 · CIN · tutorial da frente do familiar | Abrir câmera ou Pular | Caminho principal | Captura da frente da CIN |
+
+**Saídas (para onde se vai)**
+
+| Para | Tela | Gatilho | Tipo | Condição |
+|---|---|---|---|---|
+| FAM-G2-CIN-1 | FAM-G2 · CIN · tutorial da frente do familiar | Voltar | Voltar | — |
+| FAM-G2-3 | FAM-G2 · Confirmação da frente do documento | Foto tirada | Caminho principal | Confirmação da frente |
 
 ## 7. Premissas e lacunas
 

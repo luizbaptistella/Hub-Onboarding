@@ -64,7 +64,7 @@ As ações sem destino que dependem de script (envio de formulário, timers) est
 
 | Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [FAM-16 · Convite · entrada pelo link (sem conta)](../FAM-16-convite-entrada-pelo-link-sem-conta/spec.md) | Convidado abre o link | Link expirado, cancelado ou já usado | Erro ou nova tentativa |
+| [FAM-16 · Convite · entrada pelo link (sem conta)](../FAM-16-convite-entrada-pelo-link-sem-conta/spec.md) | Link expirado, cancelado ou já usado | Servidor responde 410 ou 409 (spec §8.3) | Erro ou nova tentativa |
 
 ## 8. Saídas (para onde se vai)
 

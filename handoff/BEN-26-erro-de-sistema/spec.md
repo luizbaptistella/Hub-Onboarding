@@ -57,7 +57,9 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 
 | De | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
-| DEC-16 | Rodou com sucesso? | Não | Erro ou nova tentativa | Falha de sistema (tela genérica) |
+| BEN-07 | ID Jovem · código de validação | Rodou com sucesso? Não | Erro ou nova tentativa | Falha de sistema (tela genérica) |
+| BEN-18 | Conferir a foto | Rodou com sucesso? Não | Erro ou nova tentativa | Falha de sistema (tela genérica) |
+| BEN-21 | Conferir o arquivo enviado | Rodou com sucesso? Não | Erro ou nova tentativa | Falha de sistema (tela genérica) |
 
 **Saídas (para onde se vai)**
 

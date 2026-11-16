@@ -24,7 +24,7 @@ Receber o código de 6 dígitos enviado por e-mail ao endereço informado e vali
 | Componente | Instâncias | JSX (exemplo) | Varia entre variantes | Observação |
 |---|---|---|---|---|
 | `PageHeading` | 1 | `<PageHeading title="Insira o seu código" subtitle="Enviamos um e-mail com o código de verificação. Pode levar alguns segundos para chegar." tone="neutral" />` | — | No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe. |
-| `AppHeader` | 5 | `<AppHeader back={{ label: "Voltar", href: "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/REC-01-recuperar-senha/telas/email-vazio/screen.html" }} title="Va…` | back | — |
+| `AppHeader` | 5 | `<AppHeader back={{ label: "Voltar", href: "../REC-01-recuperar-senha/telas/email-vazio/screen.html" }} title="Va…` | back | — |
 | `OTPInput` | 5 | `<OTPInput value="" disabled={false} state="default" onChange={() => {}} onComplete={() => {}} />` | disabled, error, state, value | — |
 | `ResendPrompt` | 5 | `<ResendPrompt cooldown={0} disabled={false} onResend={() => {}} />` | disabled | — |
 | `Alert` | 3 | `<Alert tone="danger" title="Código incorreto">O código que você inseriu está incorreto, verifique e tente novamente.</Alert>` | children, title | — |
@@ -65,16 +65,19 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 |---|---|---|---|---|
 | REC-01 | Recuperar senha | Continuar | Caminho principal | Aba E-mail; e-mail e data válidos |
 | REC-05 | E-mail recebido (apoio do protótipo) | Acessar minha conta | Voltar | Volta ao app; o código é digitado, não preenche sozinho |
-| DEC-07 | Código e-mail correto? | Não · código incorreto | Erro ou nova tentativa | Mostra tentativas; digitar de novo limpa o erro |
-| DEC-07 | Código e-mail correto? | Não · o código expirou | Erro ou nova tentativa | Pede novo código em Reenviar código |
-| DEC-07 | Código e-mail correto? | Não · excesso de tentativas | Erro ou nova tentativa | 3º erro: campos desativados por 30 minutos |
+| REC-04 | Código por e-mail (recuperação) | Código e-mail correto? Não · código incorreto | Erro ou nova tentativa | Mostra tentativas; digitar de novo limpa o erro |
+| REC-04 | Código por e-mail (recuperação) | Código e-mail correto? Não · o código expirou | Erro ou nova tentativa | Pede novo código em Reenviar código |
+| REC-04 | Código por e-mail (recuperação) | Código e-mail correto? Não · excesso de tentativas | Erro ou nova tentativa | 3º erro: campos desativados por 30 minutos |
 
 **Saídas (para onde se vai)**
 
 | Para | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
 | REC-05 | E-mail recebido (apoio do protótipo) | E-mail enviado | Automática (timer) | Apoio do protótipo: mostra a mensagem recebida |
-| DEC-07 | Código e-mail correto? | 6º dígito digitado | Caminho principal | — |
+| REC-06 | Nova senha | 6º dígito digitado → Código e-mail correto? Sim | Caminho principal | Código correto e dentro da validade |
+| REC-04 | Código por e-mail (recuperação) | 6º dígito digitado → Código e-mail correto? Não · código incorreto | Erro ou nova tentativa | Mostra tentativas; digitar de novo limpa o erro |
+| REC-04 | Código por e-mail (recuperação) | 6º dígito digitado → Código e-mail correto? Não · o código expirou | Erro ou nova tentativa | Pede novo código em Reenviar código |
+| REC-04 | Código por e-mail (recuperação) | 6º dígito digitado → Código e-mail correto? Não · excesso de tentativas | Erro ou nova tentativa | 3º erro: campos desativados por 30 minutos |
 | REC-01 | Recuperar senha | Editar e-mail ou Voltar | Caminho alternativo | — |
 | ENT-01 | Login | Voltar ao login | Sair do fluxo | Só no bloqueio por tentativas |
 

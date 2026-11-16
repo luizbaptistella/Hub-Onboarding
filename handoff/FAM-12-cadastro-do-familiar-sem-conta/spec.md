@@ -87,13 +87,14 @@ As ações sem destino que dependem de script (envio de formulário, timers) est
 | [FAM-09 · Buscar familiar](../FAM-09-buscar-familiar/spec.md) | Cadastrar novo familiar | Sem conta ativa, o titular cadastra o familiar (spec §6) | Caminho alternativo |
 | [FAM-13 · Termo de responsabilidade · menor](../FAM-13-termo-de-responsabilidade-menor/spec.md) | Voltar | — | Voltar |
 | [FAM-14 · Decisão do titular · maior de idade](../FAM-14-decisao-do-titular-maior-de-idade/spec.md) | Voltar | — | Voltar |
+| [FAM-15 · Código do contato do familiar](../FAM-15-codigo-do-contato-do-familiar/spec.md) | Voltar | Trocar o contato zera tentativas e bloqueio | Voltar |
 
 ## 8. Saídas (para onde se vai)
 
 | Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
 | [FAM-09 · Buscar familiar](../FAM-09-buscar-familiar/spec.md) | Voltar | — | Voltar |
-| [FAM-15 · Código do contato do familiar](../FAM-15-codigo-do-contato-do-familiar/spec.md) | Continuar | Contatos do familiar informados (e-mail e celular). Depois, FAM-13 (menor) ou FAM-14 (maior), conforme a Receita (spec §6.1) | Caminho principal |
+| [FAM-15 · Código do contato do familiar](../FAM-15-codigo-do-contato-do-familiar/spec.md) | Continuar | Contatos do familiar informados (e-mail e celular) | Caminho principal |
 
 ## 9. Dados
 

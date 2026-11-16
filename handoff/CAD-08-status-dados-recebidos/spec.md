@@ -61,13 +61,14 @@ As ações sem destino que dependem de script (envio de formulário, timers) est
 | Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
 | [CAD-07 · Endereço](../CAD-07-endereco/spec.md) | Continuar | CEP, rua, número, estado e cidade preenchidos | Caminho principal |
-| [DOC-01 · Seleção de documento](../DOC-01-selecao-de-documento/spec.md) | Voltar | — | Voltar |
+| [CAD-09 · Primeiro acesso · criar senha](../CAD-09-primeiro-acesso-criar-senha/spec.md) | Voltar | — | Voltar |
 
 ## 8. Saídas (para onde se vai)
 
 | Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
 | [CAD-09 · Primeiro acesso · criar senha](../CAD-09-primeiro-acesso-criar-senha/spec.md) | 10 s ou Continuar agora | — | Automática (timer) |
+| [CAD-09 · Primeiro acesso · criar senha](../CAD-09-primeiro-acesso-criar-senha/spec.md) | 10 s ou Continuar agora | Usuário estrangeiro (aba Estrangeiro no cadastro) | Automática (timer) |
 
 ## 9. Dados
 

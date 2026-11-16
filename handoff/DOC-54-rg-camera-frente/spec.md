@@ -35,18 +35,18 @@ Capturar a frente do documento. A captura é automática quando o documento est�
 
 ## 4. Entradas (de onde se chega)
 
-| De | Gatilho | Condição | Tipo |
+| Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [DOC-53 · tutorial da frente](../DOC-53-rg-tutorial-frente/spec.md) | Abrir câmera ou Pular | — | Caminho principal |
-| [DOC-55 · confirmação da frente](../DOC-55-rg-confirmacao-frente/spec.md) | Tirar outra foto ou Voltar | — | Caminho alternativo |
+| [DOC-53 · RG · tutorial da frente](../DOC-53-rg-tutorial-frente/spec.md) | Abrir câmera ou Pular | — | Caminho principal |
+| [DOC-55 · RG · confirmação da frente](../DOC-55-rg-confirmacao-frente/spec.md) | Tirar outra foto ou Voltar | — | Caminho alternativo |
 
 ## 5. Saídas (para onde se vai)
 
-| Para | Gatilho | Condição | Tipo |
+| Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [DOC-53 · tutorial da frente](../DOC-53-rg-tutorial-frente/spec.md) | Voltar | — | Voltar |
+| [DOC-53 · RG · tutorial da frente](../DOC-53-rg-tutorial-frente/spec.md) | Voltar | — | Voltar |
 | [DOC-01 · Seleção de documento](../DOC-01-selecao-de-documento/spec.md) | Voltar para a seleção | Sem acesso à câmera ou câmera indisponível | Caminho alternativo |
-| [DOC-55 · confirmação da frente](../DOC-55-rg-confirmacao-frente/spec.md) | Foto tirada | Captura automática ou Tirar foto | Caminho principal |
+| [DOC-55 · RG · confirmação da frente](../DOC-55-rg-confirmacao-frente/spec.md) | Foto tirada | Captura automática ou Tirar foto | Caminho principal |
 
 ---
 [Índice geral](../INDEX.md) · [Fluxo completo](../INDEX.md#fluxo-completo) · [flow.json](../flow.json)

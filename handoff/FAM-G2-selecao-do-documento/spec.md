@@ -67,15 +67,17 @@ As ações sem destino que dependem de script (envio de formulário, timers) est
 
 | Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [FAM-13 · Termo de responsabilidade · menor](../FAM-13-termo-de-responsabilidade-menor/spec.md) | Aceitar termo | Variante de menor (CIN e RG) | Caminho principal |
-| [FAM-14 · Decisão do titular · maior de idade](../FAM-14-decisao-do-titular-maior-de-idade/spec.md) | Cadastrar agora | Variante de maior (CIN, CNH e RG) | Caminho alternativo |
+| [FAM-13 · Termo de responsabilidade · menor](../FAM-13-termo-de-responsabilidade-menor/spec.md) | Aceitar termo | Obrigatório para menor (spec §6.2); variante de menor (CIN e RG) | Caminho principal |
+| [FAM-14 · Decisão do titular · maior de idade](../FAM-14-decisao-do-titular-maior-de-idade/spec.md) | Cadastrar agora | Mesmo fluxo do menor, sem termo; variante de maior (CIN, CNH e RG) | Caminho principal |
+| [FAM-G2-CIN-1 · FAM-G2 · CIN · tutorial da frente do familiar](../FAM-G2-cin-tutorial-frente/spec.md) | Voltar | No 1º passo | Voltar |
 
 ## 8. Saídas (para onde se vai)
 
 | Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [FAM-G2 · CIN · tutorial da frente](../FAM-G2-cin-tutorial-frente/spec.md) | Tirar foto do documento ou Fazer upload do documento | CIN escolhida (CNH e RG: a desenhar) | Caminho principal |
-| [FAM-13](../FAM-13-termo-de-responsabilidade-menor/spec.md) ou [FAM-14](../FAM-14-decisao-do-titular-maior-de-idade/spec.md) | Voltar | Conforme a origem | Voltar |
+| [FAM-G2-CIN-1 · FAM-G2 · CIN · tutorial da frente do familiar](../FAM-G2-cin-tutorial-frente/spec.md) | Tirar foto ou Fazer upload | CIN escolhida | Caminho principal |
+| [FAM-13 · Termo de responsabilidade · menor](../FAM-13-termo-de-responsabilidade-menor/spec.md) | Voltar | Se veio de FAM-13 | Voltar |
+| [FAM-14 · Decisão do titular · maior de idade](../FAM-14-decisao-do-titular-maior-de-idade/spec.md) | Voltar | Se veio de FAM-14 | Voltar |
 
 ## 9. Dados
 

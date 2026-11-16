@@ -137,14 +137,17 @@ Estados por acordeão: Concluído, Validado, Ação necessária, Reprovado, Em a
 
 | Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
-| [ENT-01 · Login](../ENT-01-login/spec.md) | Entrar | CPF válido e senha preenchida | Caminho principal |
-| [BIO-07 · Status · identidade enviada](../BIO-07-status-identidade-enviada/spec.md) | 10 s ou Continuar agora | Provisório até existir a validação de benefícios | Automática (timer) |
 | [AREA-02 · Notificações](../AREA-02-notificacoes/spec.md) | Voltar | — | Voltar |
 | [AJD-01 · Ajuda · abrir chamado](../AJD-01-ajuda-abrir-chamado/spec.md) | Voltar ou Alterar contato | — | Voltar |
 | [AJD-02 · Ajuda · chamado aberto](../AJD-02-ajuda-chamado-aberto/spec.md) | Voltar para a área logada ou Fechar | — | Caminho principal |
 | [AREA-03 · Segurança](../AREA-03-seguranca/spec.md) | Voltar | — | Voltar |
 | [FAM-01 · Meus familiares · vazio](../FAM-01-meus-familiares-vazio/spec.md) | Aba Meu cadastro | — | Caminho alternativo |
 | [FAM-17 · Área do convidado · Meus familiares e Sou familiar de](../FAM-17-area-do-convidado-meus-familiares-e-sou-familiar-de/spec.md) | Aba Meu cadastro | — | Caminho alternativo |
+| [ENT-02 · Carregando login](../ENT-02-carregando-login/spec.md) | Credenciais aceitas? Sim | Credenciais aceitas | Caminho principal |
+| [BEN-28 · Cadastro concluído](../BEN-28-cadastro-concluido/spec.md) | Entrou por jornada da API? Não · entrou pelo onboarding | Vai para a área do cliente | Caminho principal |
+| [BEN-23 · Validação em análise](../BEN-23-validacao-em-analise/spec.md) | Entendi ou Continuar | Sai para a área do cliente; o resultado chega por e-mail e SMS (proposta do hub: o Figma não desenha a saída) | Caminho principal |
+| [BEN-24 · Benefício reprovado](../BEN-24-reprovado/spec.md) | Continuar | Variante consulta: sai para a área do cliente | Caminho alternativo |
+| [BEN-01 · Tipo de ingresso](../BEN-01-tipo-de-ingresso/spec.md) | Comprar inteira | Inteira não pede comprovante: sai do módulo para a área do cliente (proposta do hub) | Caminho principal |
 
 ## 8. Saídas (para onde se vai)
 
@@ -157,6 +160,7 @@ Estados por acordeão: Concluído, Validado, Ação necessária, Reprovado, Em a
 | [FAM-01 · Meus familiares · vazio](../FAM-01-meus-familiares-vazio/spec.md) | Aba Meus familiares | Sem familiares nem convites | Caminho alternativo |
 | [FAM-17 · Área do convidado · Meus familiares e Sou familiar de](../FAM-17-area-do-convidado-meus-familiares-e-sou-familiar-de/spec.md) | Aba Meus familiares | Com familiares ou convites | Caminho alternativo |
 | [DOC-01 · Seleção de documento](../DOC-01-selecao-de-documento/spec.md) | Concluir validação ou Tentar novamente | Cenário pendente ou reprovado | Caminho alternativo |
+| [DOC-02 · Seleção do documento · estrangeiro](../DOC-02-selecao-documento-estrangeiro/spec.md) | Concluir validação ou Tentar novamente | Estrangeiro com cenário pendente ou reprovado | Caminho alternativo |
 
 ## 9. Dados
 

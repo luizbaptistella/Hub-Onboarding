@@ -78,7 +78,7 @@ As ações sem destino que dependem de script (envio de formulário, timers) est
 | Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
 | [AREA-01 · Meu cadastro](../AREA-01-meu-cadastro/spec.md) | Voltar | — | Voltar |
-| [FAM-17 · Área do convidado · Meus familiares e Sou familiar de](../FAM-17-area-do-convidado-meus-familiares-e-sou-familiar-de/spec.md) | Tocar em notificação de convite recebido | Abre em Sou familiar de, com a seção expandida | Caminho alternativo |
+| [FAM-17 · Área do convidado · Meus familiares e Sou familiar de](../FAM-17-area-do-convidado-meus-familiares-e-sou-familiar-de/spec.md) | Notificação de convite recebido | Abre direto em Sou familiar de, com a seção expandida | Caminho alternativo |
 
 ## 9. Dados
 

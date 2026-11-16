@@ -25,7 +25,7 @@ Avisar que o login com o provedor foi cancelado ou falhou e deixar tentar de nov
 |---|---|---|---|---|
 | `Button` | 1 | `<Button variant="primary" onClick={() => {}}>Tentar novamente</Button>` | — | — |
 | `LegalFooter` | 1 | `<LegalFooter className="est-legal">© 2026 Ellena. Todos os direitos reservados.</LegalFooter>` | — | — |
-| `AppHeader` | 3 | `<AppHeader back={{ label: "Voltar", href: "file:///Users/baptistella/Projetos/Onboarding-Palmeiras/ellena-hub/handoff/ENT-01-login/telas/padrao/screen.html" }} title="Entrar com Google…` | title | — |
+| `AppHeader` | 3 | `<AppHeader back={{ label: "Voltar", href: "../ENT-01-login/telas/padrao/screen.html" }} title="Entrar com Google…` | title | — |
 | `ResultHero` | 3 | `<ResultHero tone="danger" title="Não foi possível entrar com o Google" description="O login foi cancelado ou o serviço não respondeu. Tente de novo ou entre com seu CPF ou e-mail." />` | title | No app, use o padrão de focusOnMount e documentTitle. No hub ficam desligados para não roubar o foco do iframe. |
 
 Peças fora do DS (só implementadas ou propostas para o DS):
@@ -58,7 +58,7 @@ Gerado do mapa do hub (`handoff/flow.json`). Decisões (DEC-…) são avaliaçõ
 
 | De | Tela | Gatilho | Tipo | Condição |
 |---|---|---|---|---|
-| DEC-08 | Login social concluído? | Não · cancelado ou erro do provedor | Erro ou nova tentativa | Pessoa cancelou ou o serviço não respondeu |
+| ENT-01 | Login | Login social concluído? Não · cancelado ou erro do provedor | Erro ou nova tentativa | Pessoa cancelou ou o serviço não respondeu |
 
 **Saídas (para onde se vai)**
 

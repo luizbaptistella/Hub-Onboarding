@@ -40,16 +40,16 @@ Enviar o arquivo da frente e do verso (PDF ou imagem), em vez de fotografar. Doc
 
 ## 4. Entradas (de onde se chega)
 
-| De | Gatilho | Condição | Tipo |
+| Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
 | [DOC-01 · Seleção de documento](../DOC-01-selecao-de-documento/spec.md) | Fazer upload do documento | CIN escolhido | Caminho principal |
 
 ## 5. Saídas (para onde se vai)
 
-| Para | Gatilho | Condição | Tipo |
+| Tela | Gatilho | Condição | Tipo |
 |---|---|---|---|
 | [DOC-01 · Seleção de documento](../DOC-01-selecao-de-documento/spec.md) | Voltar | — | Voltar |
-| [DOC-10 · documento recebido](../DOC-10-status-documento-recebido/spec.md) | Enviar documento | Frente e verso escolhidos | Caminho principal |
+| [DOC-10 · Status · documento recebido](../DOC-10-status-documento-recebido/spec.md) | Enviar documento | Frente e verso escolhidos | Caminho principal |
 | [DOC-12 · Sem conexão ao enviar o documento](../DOC-12-sem-conexao/spec.md) | Sem conexão ao enviar o documento | Erro de conexão no envio | Erro ou nova tentativa |
 | [DOC-13 · Tempo excedido ao enviar o documento](../DOC-13-tempo-excedido/spec.md) | Envio acima de 20 s | Sem resposta do servidor | Erro ou nova tentativa |
 | [DOC-14 · Erro inesperado ao enviar o documento](../DOC-14-erro-inesperado/spec.md) | Erro inesperado no envio | Falha de sistema não identificada | Erro ou nova tentativa |

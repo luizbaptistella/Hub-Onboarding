@@ -46,9 +46,18 @@ Os mesmos da captura genérica: `aligning`, `aligned`, `capturing`, `denied` e `
 
 ## 6. Entradas e saídas
 
-| De | Gatilho |
-|---|---|
-| [FAM-G2 · Confirmação da frente](../FAM-G2-confirmacao-da-frente/spec.md) | Salvar e continuar |
+**Entradas (de onde se chega)**
+
+| De | Tela | Gatilho | Tipo | Condição |
+|---|---|---|---|---|
+| FAM-G2-3 | FAM-G2 · Confirmação da frente do documento | Salvar e continuar | Caminho principal | CIN: captura do verso |
+
+**Saídas (para onde se vai)**
+
+| Para | Tela | Gatilho | Tipo | Condição |
+|---|---|---|---|---|
+| FAM-G2-3 | FAM-G2 · Confirmação da frente do documento | Voltar | Voltar | — |
+| FAM-G2-5 | FAM-G2 · Confirmação do verso | Foto tirada | Caminho principal | Confirmação do verso |
 
 ## 7. Premissas e lacunas
 
