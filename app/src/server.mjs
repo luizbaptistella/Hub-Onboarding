@@ -20,7 +20,7 @@ const PUBLIC_ASSETS = new Set(['/styles.css', '/app.js', '/login.js', '/logo-pal
 const LOOPBACK = new Set(['127.0.0.1', 'localhost', '::1']);
 // Raiz do hub (ellena-hub/) servida em /hub/. Pastas internas e do servidor ficam fora.
 const hubRoot = path.resolve(here, '../..');
-const DENIED_HUB_DIRS = new Set(['app', 'mcp-server', 'node_modules']);
+const DENIED_HUB_DIRS = new Set(['app', 'mcp-server', 'e2e', 'node_modules']);
 const HUB_TYPES = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
   '.json': 'application/json; charset=utf-8', '.md': 'text/markdown; charset=utf-8', '.txt': 'text/plain; charset=utf-8',

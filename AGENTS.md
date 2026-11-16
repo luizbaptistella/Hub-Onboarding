@@ -16,6 +16,8 @@ npm --prefix mcp-server install   # uma vez; a app usa o SDK MCP desta pasta
 node app/src/server.mjs           # http://127.0.0.1:8800 (login desligado sem APP_PASSWORD); hub em /hub/
 npm --prefix app test             # testes da app (node --test)
 npm --prefix mcp-server test      # testes do MCP (node --test)
+npm --prefix e2e install          # uma vez; testes de navegador (Playwright), ver e2e/README.md
+npm --prefix e2e test             # sobe a app em 8801 e roda fumaça e acessibilidade de todas as telas
 ```
 
 Rode os dois `test` antes de dar uma mudança em `app/` ou `mcp-server/` por concluída. Se um teste já falhava antes
@@ -86,7 +88,7 @@ Boa parte do `handoff/` (specs, `screen.html`, `components.json`, `INDEX.md`, `h
 - Segredos (`APP_PASSWORD`, `MCP_TOKEN`, `GITHUB_TOKEN`) nunca entram no repositório, em testes ou em logs.
 - `/hub/` tem CSP própria (scripts só de `self` e `cdnjs.cloudflare.com`, fontes do Google). Novas libs externas
   precisam caber nela ou ajustar `HUB_HEADERS` em `app/src/server.mjs` de propósito.
-- `sendHubFile` bloqueia `app/`, `mcp-server/`, `node_modules/` e pastas com ponto. Mantenha esse bloqueio.
+- `sendHubFile` bloqueia `app/`, `mcp-server/`, `e2e/`, `node_modules/` e pastas com ponto. Mantenha esse bloqueio.
 
 ## Propostas do modo de edição
 

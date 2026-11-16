@@ -40,6 +40,8 @@ test('/hub serve o fluxograma e o protótipo com sessão', async () => {
 test('/hub não expõe código do servidor, dotfiles nem tipos fora da lista', async () => {
   assert.equal((await authed('/hub/app/src/server.mjs')).status, 404);
   assert.equal((await authed('/hub/mcp-server/src/hub.mjs')).status, 404);
+  assert.equal((await authed('/hub/e2e/package.json')).status, 404);
+  assert.equal((await authed('/hub/e2e/tests/smoke.spec.mjs')).status, 404);
   assert.equal((await authed('/hub/render.yaml')).status, 404);
   assert.equal((await authed('/hub/.gitignore')).status, 404);
   assert.equal((await authed('/hub/..%2Fpackage.json')).status, 404);
