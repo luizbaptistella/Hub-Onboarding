@@ -49,7 +49,9 @@ Os mesmos da captura da frente: `aligning` (enquadrando), `aligned` (enquadrado)
 
 ## 6. Entradas
 
-_Nenhuma._
+| Tela | Gatilho | Condição | Tipo |
+|---|---|---|---|
+| [FAM-G2-3 · FAM-G2 · Confirmação da frente do documento](../FAM-G2-confirmacao-da-frente/spec.md) | Salvar e continuar | RG ou CNH: captura do verso | Caminho principal |
 
 ## 7. Saídas
 

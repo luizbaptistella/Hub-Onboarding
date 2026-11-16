@@ -59,7 +59,9 @@ Os estados `aligning`, `aligned` e `capturing` vêm do `CameraCapture`. Os estad
 
 ## 6. Entradas
 
-_Nenhuma._
+| Tela | Gatilho | Condição | Tipo |
+|---|---|---|---|
+| [FAM-G2-0 · FAM-G2 · Seleção do documento do familiar](../FAM-G2-selecao-do-documento/spec.md) | Tirar foto ou Fazer upload | RG ou CNH escolhida | Caminho principal |
 
 ## 7. Saídas
 

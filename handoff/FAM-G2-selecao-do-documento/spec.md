@@ -78,6 +78,7 @@ As ações sem destino que dependem de script (envio de formulário, timers) est
 | [FAM-G2-CIN-1 · FAM-G2 · CIN · tutorial da frente do familiar](../FAM-G2-cin-tutorial-frente/spec.md) | Tirar foto ou Fazer upload | CIN escolhida | Caminho principal |
 | [FAM-13 · Termo de responsabilidade · menor](../FAM-13-termo-de-responsabilidade-menor/spec.md) | Voltar | Se veio de FAM-13 | Voltar |
 | [FAM-14 · Decisão do titular · maior de idade](../FAM-14-decisao-do-titular-maior-de-idade/spec.md) | Voltar | Se veio de FAM-14 | Voltar |
+| [FAM-G2-2 · FAM-G2 · Captura da frente do documento do familiar](../FAM-G2-captura-do-documento/spec.md) | Tirar foto ou Fazer upload | RG ou CNH escolhida | Caminho principal |
 
 ## 9. Dados
 

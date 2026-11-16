@@ -4334,7 +4334,7 @@
     }
    ],
    "spec": "handoff/FAM-G2-captura-do-documento/spec.md",
-   "inputs": 0,
+   "inputs": 1,
    "outputs": 1,
    "components": "handoff/FAM-G2-captura-do-documento/components.json"
   },
@@ -4356,7 +4356,7 @@
    ],
    "spec": "handoff/FAM-G2-confirmacao-da-frente/spec.md",
    "inputs": 4,
-   "outputs": 2,
+   "outputs": 3,
    "components": "handoff/FAM-G2-confirmacao-da-frente/components.json"
   },
   {
@@ -4376,7 +4376,7 @@
     }
    ],
    "spec": "handoff/FAM-G2-captura-do-verso/spec.md",
-   "inputs": 0,
+   "inputs": 1,
    "outputs": 2,
    "components": "handoff/FAM-G2-captura-do-verso/components.json"
   },
@@ -4424,7 +4424,7 @@
    ],
    "spec": "handoff/FAM-G2-selecao-do-documento/spec.md",
    "inputs": 3,
-   "outputs": 3,
+   "outputs": 4,
    "components": "handoff/FAM-G2-selecao-do-documento/components.json"
   },
   {
@@ -8920,6 +8920,22 @@
    "kind": "alternativa",
    "trigger": "Enviar arquivo",
    "cond": "Sem acesso à câmera: upload de PDF do tipo do envio (carteirinha, laudo ou documento)"
+  },
+  {
+   "src": "FAM-G2-0",
+   "dst": "FAM-G2-2",
+   "kind": "principal",
+   "trigger": "Tirar foto ou Fazer upload",
+   "cond": "RG ou CNH escolhida",
+   "id": "E1135"
+  },
+  {
+   "src": "FAM-G2-3",
+   "dst": "FAM-G2-4",
+   "kind": "principal",
+   "trigger": "Salvar e continuar",
+   "cond": "RG ou CNH: captura do verso",
+   "id": "E1136"
   }
  ],
  "decisions": {
